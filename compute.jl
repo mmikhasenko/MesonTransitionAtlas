@@ -447,7 +447,8 @@ function strong_parent(secid, kp, rp)
         end
         res === nothing && continue
         w, basis = res
-        (rs.sector, rs.real, rs.key) == (re.sector, re.real, re.key) && (w /= 2)   # identical daughters
+        # Identical daughters (π⁰π⁰, ηη): S and E are the same state, so the
+        # amplitude already carries 1/√2 and the width ½. No further factor.
         w > 0 || continue
         sname = sidx > 0 ? emitted[sidx][3] : rs.key
         k = (rs.sector, rs.key, species)
