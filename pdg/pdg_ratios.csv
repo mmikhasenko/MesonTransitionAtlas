@@ -1,0 +1,81 @@
+parent,panel,level,flavor,node,desc,num_d1,num_d2,den_d1,den_d2,cls,ratio,ratio_err,gi_row
+a_0(980),light isovector,1^3P_0,n,M036R2,G(a_0(980) --> K Kbar)/G(a_0(980) --> eta pi),K,Kbar,eta,pi,strong/strong,0.1719127516778524,0.01915021109156216,1
+a_2(1320),light isovector,1^3P_2,n,M012R00,G(a_2(1320) --> rho(770) pi)/G(a_2(1320) --> f_2(1270) pi),rho(770),pi,f_2(1270),pi,strong/strong,16.5,1.7999999999999998,1
+a_2(1320),light isovector,1^3P_2,n,M012R13,G(a_2(1320) --> eta'(958) pi)/G(a_2(1320) --> eta pi),eta'(958),pi,eta,pi,strong/strong,0.03767057861907862,0.00536810153354501,0
+a_0(1450),light isovector,2^3P_0,n,M149R1,G(a_0(1450) --> pi eta'(958))/G(a_0(1450) --> pi eta),pi,eta'(958),pi,eta,strong/strong,0.35,0.16,0
+a_0(1450),light isovector,2^3P_0,n,M149R2,G(a_0(1450) --> K Kbar)/G(a_0(1450) --> pi eta),K,Kbar,pi,eta,strong/strong,0.88,0.23,0
+rho(1450),light isovector,2^3S_1,n,M105R08,G(rho(1450) --> K+ K-)/G(rho(1450) --> pi+ pi-),K+,K-,pi+,pi-,strong/strong,0.307,0.1173882447266335,1
+a_1(1640),light isovector,2^3P_1,n,M161R1,G(a_1(1640) --> f_2(1270) pi)/G(a_1(1640) --> sigma pi),f_2(1270),pi,sigma,pi,strong/strong,0.24,0.07,0
+pi_2(1670),light isovector,1^1D_2,n,M034R15,G(pi_2(1670) --> sigma pi)/G(pi_2(1670) --> f_2(1270) pi),sigma,pi,f_2(1270),pi,strong/strong,0.17,0.07280109889280519,0
+rho_3(1690),light isovector,1^3D_3,n,M015R4,G(rho_3(1690) --> K Kbar)/G(rho_3(1690) --> pi pi),K,Kbar,pi,pi,strong/strong,0.06688512436477265,0.011120444273970345,0
+rho_3(1690),light isovector,1^3D_3,n,M015R18,G(rho_3(1690) --> a_2(1320) pi)/G(rho_3(1690) --> rho(770) eta),a_2(1320),pi,rho(770),eta,strong/strong,5.5,2.0,0
+pi(1800),light isovector,3^1S_0,n,M075R11,G(pi(1800) --> f_0(980) pi-)/G(pi(1800) --> f_0(500) pi-),f_0(980),pi-,f_0(500),pi-,strong/strong,0.44,0.388329756778952,0
+a_4(1970),light isovector,1^3F_4,n,M017R4,G(a_4(1970) --> rho pi)/G(a_4(1970) --> f_2(1270) pi),rho,pi,f_2(1270),pi,strong/strong,1.7,0.8942737433221077,1
+a_4(1970),light isovector,1^3F_4,n,M017R01,G(a_4(1970) --> eta'(958) pi)/G(a_4(1970) --> eta pi),eta'(958),pi,eta,pi,strong/strong,0.23,0.07,1
+omega(782),light isoscalar,1^3S_1,n,M001R33,G(omega(782) --> pi+ pi-)/G(omega(782) --> pi0 gamma),pi+,pi-,pi0,gamma,strong/radiative,0.2,0.04,0
+phi(1020),light isoscalar,1^3S_1,s,M004R19,G(phi(1020) --> K0L K0S)/G(phi(1020) --> K+ K-),K0L,K0S,K+,K-,strong/strong,0.671027431116415,0.01437495888522207,0
+phi(1020),light isoscalar,1^3S_1,s,M004R5,G(phi(1020) --> K0L K0S)/G(phi(1020) --> K Kbar),K0L,K0S,K,Kbar,strong/strong,0.4015657784074203,0.005121930292923994,0
+phi(1020),light isoscalar,1^3S_1,s,M004R44,G(phi(1020) --> f_0(980) gamma)/G(phi(1020) --> eta gamma),f_0(980),gamma,eta,gamma,radiative/radiative,0.02467577820552933,0.0015459283389014115,0
+phi(1020),light isoscalar,1^3S_1,s,M004R47,G(phi(1020) --> f_0(980) gamma)/G(phi(1020) --> a_0(980) gamma),f_0(980),gamma,a_0(980),gamma,radiative/radiative,6.1,0.6,0
+phi(1020),light isoscalar,1^3S_1,s,M004R43,G(phi(1020) --> eta'(958) gamma)/G(phi(1020) --> K0L K0S),eta'(958),gamma,K0L,K0S,radiative/strong,0.0001853947430263875,6.319610153389427e-06,1
+phi(1020),light isoscalar,1^3S_1,s,M004R34,G(phi(1020) --> eta'(958) gamma)/G(phi(1020) --> eta gamma),eta'(958),gamma,eta,gamma,radiative/radiative,0.004772094448808625,0.0001538871789517637,1
+f_2(1270),light isoscalar,1^3P_2,n,M005R3,G(f_2(1270) --> K Kbar)/G(f_2(1270) --> pi pi),K,Kbar,pi,pi,strong/strong,0.05427264888964855,0.005617326187065552,0
+f_2(1270),light isoscalar,1^3P_2,n,M005R6,G(f_2(1270) --> eta eta)/G(f_2(1270) --> pi pi),eta,eta,pi,pi,strong/strong,0.003,0.001,0
+eta(1295),light isoscalar,2^1S_0,n,M037R5,G(eta(1295) --> a_0(980) pi)/G(eta(1295) --> sigma eta),a_0(980),pi,sigma,eta,strong/strong,0.48,0.22,0
+f_2'(1525),light isoscalar,1^3P_2,s,M013R3,G(f_2'(1525) --> eta eta)/G(f_2'(1525) --> K Kbar),eta,eta,K,Kbar,strong/strong,0.1162943716815978,0.02792400544518161,0
+f_2'(1525),light isoscalar,1^3P_2,s,M013R7,G(f_2'(1525) --> pi pi)/G(f_2'(1525) --> K Kbar),pi,pi,K,Kbar,strong/strong,0.009216879893403364,0.001777616210636833,0
+eta_2(1645),light isoscalar,1^1D_2,n,M154R3,G(eta_2(1645) --> a_2(1320) pi)/G(eta_2(1645) --> a_0(980) pi),a_2(1320),pi,a_0(980),pi,strong/strong,13.12811950790861,2.328522616315428,0
+f_0(1710),light isoscalar,2^3P_0,s,M068R7,G(f_0(1710) --> eta eta)/G(f_0(1710) --> K Kbar),eta,eta,K,Kbar,strong/strong,0.48,0.15,1
+f_0(1710),light isoscalar,2^3P_0,s,M068R6,G(f_0(1710) --> pi pi)/G(f_0(1710) --> K Kbar),pi,pi,K,Kbar,strong/strong,0.2335906711843166,0.04735922816781658,1
+eta_2(1870),light isoscalar,1^1D_2,s,M101R2,G(eta_2(1870) --> a_2(1320) pi)/G(eta_2(1870) --> f_2(1270) eta),a_2(1320),pi,f_2(1270),eta,strong/strong,1.739922534631922,0.3933840674975544,0
+eta_2(1870),light isoscalar,1^1D_2,s,M101R4,G(eta_2(1870) --> a_2(1320) pi)/G(eta_2(1870) --> a_0(980) pi),a_2(1320),pi,a_0(980),pi,strong/strong,32.6,12.6,0
+eta_2(1870),light isoscalar,1^1D_2,s,M101R01,G(eta_2(1870) --> a_0(980) pi)/G(eta_2(1870) --> f_2(1270) eta),a_0(980),pi,f_2(1270),eta,strong/strong,0.48,0.45,0
+f_2(1950),light isoscalar,2^3P_2,n,M135R6,G(f_2(1950) --> eta eta)/G(f_2(1950) --> pi+ pi-),eta,eta,pi+,pi-,strong/strong,0.14,0.05,0
+f_4(2050),light isoscalar,1^3F_4,n,M016R2,G(f_4(2050) --> K Kbar)/G(f_4(2050) --> pi pi),K,Kbar,pi,pi,strong/strong,0.04,0.015,1
+f_2(2150),light isoscalar,1^3F_2,s,M042R1,G(f_2(2150) --> K Kbar)/G(f_2(2150) --> eta eta),K,Kbar,eta,eta,strong/strong,1.28,0.23,0
+f_2(2150),light isoscalar,1^3F_2,s,M042R3,G(f_2(2150) --> f_2(1270) eta)/G(f_2(2150) --> a_2(1320) pi),f_2(1270),eta,a_2(1320),pi,strong/strong,0.79,0.11,0
+chi_c0(1P),charmonium,1^3P_0,,M056R18,G(chi_c0(1P) --> gamma gamma)/G(chi_c0(1P) --> gamma J/psi(1S)),gamma,gamma,gamma,J/psi(1S),two-photon/radiative,0.014482490288695,0.001219778617191305,0
+chi_c2(1P),charmonium,1^3P_2,,M057R23,G(chi_c2(1P) --> gamma gamma)/G(chi_c2(1P) --> gamma J/psi(1S)),gamma,gamma,gamma,J/psi(1S),two-photon/radiative,0.00152100558200953,6.982953813671258e-05,0
+chi_c2(1P),charmonium,1^3P_2,,M057B06,G(chi_c2(1P) --> gamma gamma)/G(chi_c0(1P) --> gamma gamma),gamma,gamma,gamma,gamma,two-photon/two-photon,0.2915117252931323,0.02790898104160325,0
+psi_2(3823),charmonium,1^3D_2,,M212R03,G(psi_2(3823) --> chi_c2 gamma)/G(psi_2(3823) --> chi_c1 gamma),chi_c2,gamma,chi_c1,gamma,radiative/radiative,0.28,0.1266123775561495,0
+chi_c1(3872),charmonium,2^3P_1,,M176R11,G(chi_c1(3872) --> gamma psi(2S))/G(chi_c1(3872) --> gamma J/psi),gamma,psi(2S),gamma,J/psi,radiative/radiative,1.67,0.2469817807045694,0
+K_1(1270),kaons,1^1P_1,,M028R00,G(K_1(1270) --> K*(892) pi)/G(K_1(1270) --> K rho),K*(892),pi,K,rho,strong/strong,0.3387424844494152,0.0826045201334306,0
+K_0^*(1430),kaons,2^3P_0,,M019R01,G(K_0*(1430) --> K eta)/G(K_0*(1430) --> K pi),K,eta,K,pi,strong/strong,0.092,0.031140581547499952,0
+K_0^*(1430),kaons,2^3P_0,,M019R02,G(K_0*(1430) --> K eta'(958))/G(K_0*(1430) --> K pi),K,eta'(958),K,pi,strong/strong,0.397,0.08373768566183329,1
+K_2^*(1430),kaons,1^3P_2,,M022R4,G(K_2*(1430) --> K*(892) pi)/G(K_2*(1430) --> K pi),K*(892),pi,K,pi,strong/strong,0.4955702002679053,0.03362984550705887,0
+K_2^*(1430),kaons,1^3P_2,,M022R5,G(K_2*(1430) --> K omega)/G(K_2*(1430) --> K pi),K,omega,K,pi,strong/strong,0.05860595040651558,0.0170244635426904,0
+K_2^*(1430),kaons,1^3P_2,,M022R6,G(K_2*(1430) --> K rho)/G(K_2*(1430) --> K pi),K,rho,K,pi,strong/strong,0.1736636738210612,0.01676914954356891,0
+K_2^*(1430),kaons,1^3P_2,,M022R7,G(K_2*(1430) --> K rho)/G(K_2*(1430) --> K*(892) pi),K,rho,K*(892),pi,strong/strong,0.3504320351126411,0.0310464686567948,0
+K_2^*(1430),kaons,1^3P_2,,M022R8,G(K_2*(1430) --> K omega)/G(K_2*(1430) --> K*(892) pi),K,omega,K*(892),pi,strong/strong,0.1182596338012923,0.03437108075328973,0
+K_2^*(1430),kaons,1^3P_2,,M022R9,G(K_2*(1430) --> K eta)/G(K_2*(1430) --> K*(892) pi),K,eta,K*(892),pi,strong/strong,0.005984548503824508,0.008792483301348526,0
+K_2^*(1430),kaons,1^3P_2,,M022R10,G(K_2*(1430) --> K eta)/G(K_2*(1430) --> K pi),K,eta,K,pi,strong/strong,0.002965763900553304,0.004403606650021168,0
+K^*(1680),kaons,1^3D_1,,M095R2,G(K*(1680) --> K pi)/G(K*(1680) --> K*(892) pi),K,pi,K*(892),pi,strong/strong,1.296090224495359,0.18666924099733978,1
+K^*(1680),kaons,1^3D_1,,M095R3,G(K*(1680) --> K rho)/G(K*(1680) --> K pi),K,rho,K,pi,strong/strong,0.8125773034003295,0.11756888084539702,1
+K^*(1680),kaons,1^3D_1,,M095R1,G(K*(1680) --> K rho)/G(K*(1680) --> K*(892) pi),K,rho,K*(892),pi,strong/strong,1.053173499583966,0.1903136462491905,1
+K^*(1680),kaons,1^3D_1,,M095R02,G(K*(1680) --> K eta)/G(K*(1680) --> K pi),K,eta,K,pi,strong/strong,0.037,0.02215660395791398,1
+K_3^*(1780),kaons,1^3D_3,,M060R5,G(K_3*(1780) --> K rho)/G(K_3*(1780) --> K*(892) pi),K,rho,K*(892),pi,strong/strong,1.52,0.2325940669922603,0
+K_3^*(1780),kaons,1^3D_3,,M060R7,G(K_3*(1780) --> K*(892) pi)/G(K_3*(1780) --> K pi),K*(892),pi,K,pi,strong/strong,1.09,0.260000000000001,0
+K_3^*(1780),kaons,1^3D_3,,M060R8,G(K_3*(1780) --> K eta)/G(K_3*(1780) --> K pi),K,eta,K,pi,strong/strong,1.580076513317192,0.7370146481048168,0
+K_2^*(1980),kaons,2^3P_2,,M104R1,G(K_2*(1980) --> K rho)/G(K_2*(1980) --> K*(892) pi),K,rho,K*(892),pi,strong/strong,1.49,0.2563201123595259,0
+D^*,D,1^3S_1,,M061R3,G(D*(2007)0 --> D0 pi0)/G(D*(2007)0 --> D0 gamma),D0,pi0,D0,gamma,strong/radiative,1.8306037804049,0.07143777360389328,1
+D_2^*(2460),D,1^3P_2,,M254R3,G(D_2*(2460) --> D pi-)/G(D_2*(2460) --> D*(2010) pi-),D,pi-,D*(2010),pi-,strong/strong,1.515267974318789,0.13781940080393434,1
+D_1^*(2600),D,2^3S_1,,M199R01,G(D_J*(2600) --> D+ pi-)/G(D_J*(2600) --> D*+ pi-),D+,pi-,D*+,pi-,strong/strong,0.32,0.09219544457292887,0
+D_3^*(2750),D,1^3D_3,,M203R01,G(D_3*(2750) --> D+ pi-)/G(D_3*(2750) --> D*+ pi-),D+,pi-,D*+,pi-,strong/strong,0.42,0.1208304597359457,0
+D_s^*,Ds,1^3S_1,,S074R2,G(D_s*+ --> D_s+ pi0)/G(D_s*+ --> D_s+ gamma),D_s+,pi0,D_s+,gamma,strong/radiative,0.06171055718286594,0.004002794261532453,1
+D_s1(2460),Ds,1^1P_1,,M173R2,G(D_s1(2460)+ --> D_s+ gamma)/G(D_s1(2460)+ --> D_s*+ pi0),D_s+,gamma,D_s*+,pi0,radiative/strong,0.3753523825450649,0.0523791314430209,0
+D_s1(2536),Ds,1^3P_1,,M121R00,G(D_s1(2536)+ --> K0S D*(2010)+)/G(D_s1(2536)+ --> D*(2007)0 K+),K0S,D*(2010)+,D*(2007)0,K+,strong/strong,0.48,0.07280109889280519,0
+D_s1(2536),Ds,1^3P_1,,M121R6,G(D_s1(2536)+ --> D*(2007)0 K+)/G(D_s1(2536)+ --> D*(2010)+ K0),D*(2007)0,K+,D*(2010)+,K0,strong/strong,1.175778211923611,0.15920183564019375,0
+D_s2^*(2573),Ds,1^3P_2,,M148R01,G(D_s2(2573)+ --> D+ K0S)/G(D_s2(2573)+ --> D0 K+),D+,K0S,D0,K+,strong/strong,0.49,0.1019803902718557,0
+D_s2^*(2573),Ds,1^3P_2,,M148R00,G(D_s2(2573)+ --> D*+ K0S)/G(D_s2(2573)+ --> D+ K0S),D*+,K0S,D+,K0S,strong/strong,0.044,0.01208304597359457,0
+D_s1^*(2700),Ds,2^3S_1,,M182R01,G(D_s1*(2700)+- --> D* K)/G(D_s1*(2700)+- --> D K),D*,K,D,K,strong/strong,0.91,0.1769180601295413,0
+D_s1^*(2700),Ds,2^3S_1,,M182R02,G(D_s1*(2700)+- --> D*0 K+)/G(D_s1*(2700)+- --> D0 K+),D*0,K+,D0,K+,strong/strong,0.88,0.1979898987322333,0
+D_s1^*(2700),Ds,2^3S_1,,M182R03,G(D_s1*(2700)+- --> D*+ K0S)/G(D_s1*(2700)+- --> D+ K0S),D*+,K0S,D+,K0S,strong/strong,1.14,0.4527692569068709,0
+D_s3^*(2860),Ds,1^3D_3,,M226R01,G(D_s3*(2860)+- --> D* K)/G(D_s3*(2860)+- --> D K),D*,K,D,K,strong/strong,1.1,0.2420743687382041,0
+D_s3^*(2860),Ds,1^3D_3,,M226R02,G(D_s3*(2860)+- --> D*0 K+)/G(D_s3*(2860)+- --> D0 K+),D*0,K+,D0,K+,strong/strong,1.04,0.2624880949681337,0
+D_s3^*(2860),Ds,1^3D_3,,M226R03,G(D_s3*(2860)+- --> D*+ K0S)/G(D_s3*(2860)+- --> D+ K0S),D*+,K0S,D+,K0S,strong/strong,1.38,0.6021627686929839,0
+B_2^*(5747),B,1^3P_2,,M245R03,G(B_2*(5747) --> B* pi)/G(B_2*(5747) --> B pi),B*,pi,B,pi,strong/strong,0.8362473137172747,0.268053092814459,0
+B_s1(5830),Bs,1^3P_1,,M187R00,G(B_s1(5830)0 --> B*0 K0S)/G(B_s1(5830)0 --> B*+ K-),B*0,K0S,B*+,K-,strong/strong,0.49,0.138924439894498,0
+B_s2^*(5840),Bs,1^3P_2,,M186R02,G(B_s2*(5840)0 --> B*+ K-)/G(B_s2*(5840)0 --> B+ K-),B*+,K-,B+,K-,strong/strong,0.093,0.01769180601295413,0
+B_s2^*(5840),Bs,1^3P_2,,M186R00,G(B_s2*(5840)0 --> B*0 K0S)/G(B_s2*(5840)0 --> B0 K0S),B*0,K0S,B0,K0S,strong/strong,0.093,0.08713208364316785,0
+B_s2^*(5840),Bs,1^3P_2,,M186R03,G(B_s2*(5840)0 --> B0 K0S)/G(B_s2*(5840)0 --> B+ K-),B0,K0S,B+,K-,strong/strong,0.432,0.1096038320497965,0
+B_s2^*(5840),Bs,1^3P_2,,M186R04,G(B_s2*(5840)0 --> B*+ K-)/G(B_s2*(5840)0 --> B+ K-),B*+,K-,B+,K-,strong/strong,0.081,0.02580697580112788,0
