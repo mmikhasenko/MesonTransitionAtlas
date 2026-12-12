@@ -1,0 +1,11197 @@
+[
+ {
+  "kind": "strong",
+  "parent": {
+   "sector": "ud",
+   "key": "1^3S_1",
+   "real": "+",
+   "mass": 775.3
+  },
+  "daughters": [
+   {
+    "sector": "ud",
+    "key": "1^1S_0",
+    "reals": [
+     "+",
+     "0",
+     "-"
+    ],
+    "charge": null,
+    "mass": 139.57039,
+    "factor": 1.0,
+    "name": "pi"
+   },
+   {
+    "sector": "ud",
+    "key": "1^1S_0",
+    "reals": [
+     "+",
+     "0",
+     "-"
+    ],
+    "charge": null,
+    "mass": 139.57039,
+    "factor": 1.0,
+    "name": "pi"
+   }
+  ],
+  "id": "M0",
+  "desc": "rho(770) --> pi pi",
+  "cls": "strong",
+  "gi_row": 0,
+  "parent_name": "rho(770)",
+  "data": 147.3913338702872,
+  "data_err": 0.8209632421126449,
+  "quantity": "width"
+ },
+ {
+  "kind": "strong",
+  "parent": {
+   "sector": "ud",
+   "key": "1^3S_1",
+   "real": "+",
+   "mass": 775.3
+  },
+  "daughters": [
+   {
+    "sector": "ud",
+    "key": "1^1S_0",
+    "reals": [
+     "+"
+    ],
+    "charge": 1,
+    "mass": 139.57039,
+    "factor": 1.0,
+    "name": "pi+-"
+   },
+   {
+    "sector": "ud",
+    "key": "1^1S_0",
+    "reals": [
+     "0"
+    ],
+    "charge": 0,
+    "mass": 134.9768,
+    "factor": 1.0,
+    "name": "pi0"
+   }
+  ],
+  "id": "M1",
+  "desc": "rho(770) --> pi+- pi0",
+  "cls": "strong",
+  "gi_row": 1,
+  "parent_name": "rho(770)",
+  "data": 147.3250143789107,
+  "data_err": 0.8206226600289698,
+  "quantity": "width"
+ },
+ {
+  "kind": "radiative",
+  "parent": {
+   "sector": "ud",
+   "key": "1^3S_1",
+   "real": "+",
+   "mass": 775.3
+  },
+  "daughters": [
+   {
+    "sector": "ud",
+    "key": "1^1S_0",
+    "reals": [
+     "+"
+    ],
+    "charge": 1,
+    "mass": 139.57039,
+    "factor": 1.0,
+    "name": "pi+-"
+   }
+  ],
+  "id": "M2",
+  "desc": "rho(770) --> pi+- gamma",
+  "cls": "radiative",
+  "gi_row": 1,
+  "parent_name": "rho(770)",
+  "data": 0.066319491376514,
+  "data_err": 0.006886754840030609,
+  "quantity": "width"
+ },
+ {
+  "kind": "strong",
+  "parent": {
+   "sector": "ud",
+   "key": "1^3S_1",
+   "real": "0",
+   "mass": 775.3
+  },
+  "daughters": [
+   {
+    "sector": "ud",
+    "key": "1^1S_0",
+    "reals": [
+     "+"
+    ],
+    "charge": 1,
+    "mass": 139.57039,
+    "factor": 1.0,
+    "name": "pi+"
+   },
+   {
+    "sector": "ud",
+    "key": "1^1S_0",
+    "reals": [
+     "-"
+    ],
+    "charge": -1,
+    "mass": 139.57039,
+    "factor": 1.0,
+    "name": "pi-"
+   }
+  ],
+  "id": "M3",
+  "desc": "rho(770) --> pi+ pi-",
+  "cls": "strong",
+  "gi_row": 0,
+  "parent_name": "rho(770)",
+  "data": 145.79628127296692,
+  "data_err": 0.8457116194737362,
+  "quantity": "width"
+ },
+ {
+  "kind": "radiative",
+  "parent": {
+   "sector": "ud",
+   "key": "1^3S_1",
+   "real": "0",
+   "mass": 775.3
+  },
+  "daughters": [
+   {
+    "sector": "ud",
+    "key": "1^1S_0",
+    "reals": [
+     "0"
+    ],
+    "charge": 0,
+    "mass": 134.9768,
+    "factor": 1.0,
+    "name": "pi0"
+   }
+  ],
+  "id": "M4",
+  "desc": "rho(770) --> pi0 gamma",
+  "cls": "radiative",
+  "gi_row": 0,
+  "parent_name": "rho(770)",
+  "data": 0.06882204258938864,
+  "data_err": 0.011592501250439969,
+  "quantity": "width"
+ },
+ {
+  "kind": "radiative",
+  "parent": {
+   "sector": "ud",
+   "key": "1^3S_1",
+   "real": "+",
+   "mass": 775.3
+  },
+  "daughters": [
+   {
+    "sector": "iso",
+    "key": "1^1S_0:q",
+    "reals": [
+     "0"
+    ],
+    "charge": null,
+    "mass": 547.86,
+    "factor": 1.0,
+    "name": "eta"
+   }
+  ],
+  "id": "M5",
+  "desc": "rho(770) --> eta gamma",
+  "cls": "radiative",
+  "gi_row": 1,
+  "parent_name": "rho(770)",
+  "data": 0.04417344677677302,
+  "data_err": 0.0031432157017501935,
+  "quantity": "width"
+ },
+ {
+  "kind": "strong",
+  "parent": {
+   "sector": "ud",
+   "key": "1^1P_1",
+   "real": "+",
+   "mass": 1229.483446980134
+  },
+  "daughters": [
+   {
+    "sector": "iso",
+    "key": "1^3S_1:q",
+    "reals": [
+     "0"
+    ],
+    "charge": null,
+    "mass": 782.66,
+    "factor": 1.0,
+    "name": "omega"
+   },
+   {
+    "sector": "ud",
+    "key": "1^1S_0",
+    "reals": [
+     "+",
+     "0",
+     "-"
+    ],
+    "charge": null,
+    "mass": 139.57039,
+    "factor": 1.0,
+    "name": "pi"
+   }
+  ],
+  "id": "M6",
+  "desc": "b_1(1235) --> omega pi",
+  "cls": "strong",
+  "gi_row": 1,
+  "parent_name": "b_1(1235)",
+  "data": 142.3751707362683,
+  "data_err": 8.50576301057597,
+  "quantity": "width"
+ },
+ {
+  "kind": "radiative",
+  "parent": {
+   "sector": "ud",
+   "key": "1^1P_1",
+   "real": "+",
+   "mass": 1229.483446980134
+  },
+  "daughters": [
+   {
+    "sector": "ud",
+    "key": "1^1S_0",
+    "reals": [
+     "+"
+    ],
+    "charge": 1,
+    "mass": 139.57039,
+    "factor": 1.0,
+    "name": "pi+-"
+   }
+  ],
+  "id": "M7",
+  "desc": "b_1(1235) --> pi+- gamma",
+  "cls": "radiative",
+  "gi_row": 1,
+  "parent_name": "b_1(1235)",
+  "data": 0.23000000000000007,
+  "data_err": 0.06306829783966877,
+  "quantity": "width"
+ },
+ {
+  "kind": "strong",
+  "parent": {
+   "sector": "ud",
+   "key": "1^3P_2",
+   "real": "+",
+   "mass": 1318.202926499983
+  },
+  "daughters": [
+   {
+    "sector": "iso",
+    "key": "1^1S_0:q",
+    "reals": [
+     "0"
+    ],
+    "charge": null,
+    "mass": 547.86,
+    "factor": 1.0,
+    "name": "eta"
+   },
+   {
+    "sector": "ud",
+    "key": "1^1S_0",
+    "reals": [
+     "+",
+     "0",
+     "-"
+    ],
+    "charge": null,
+    "mass": 139.57039,
+    "factor": 1.0,
+    "name": "pi"
+   }
+  ],
+  "id": "M8",
+  "desc": "a_2(1320) --> eta pi",
+  "cls": "strong",
+  "gi_row": 1,
+  "parent_name": "a_2(1320)",
+  "data": 15.497052170674234,
+  "data_err": 1.4834713517976768,
+  "quantity": "width"
+ },
+ {
+  "kind": "strong",
+  "parent": {
+   "sector": "ud",
+   "key": "1^3P_2",
+   "real": "+",
+   "mass": 1318.202926499983
+  },
+  "daughters": [
+   {
+    "sector": "K",
+    "key": "1^1S_0",
+    "reals": [
+     "+",
+     "0"
+    ],
+    "charge": null,
+    "mass": 493.677,
+    "factor": 1.0,
+    "name": "K"
+   },
+   {
+    "sector": "K",
+    "key": "1^1S_0",
+    "reals": [
+     "-",
+     "0bar"
+    ],
+    "charge": null,
+    "mass": 493.677,
+    "factor": 1.0,
+    "name": "Kbar"
+   }
+  ],
+  "id": "M9",
+  "desc": "a_2(1320) --> K Kbar",
+  "cls": "strong",
+  "gi_row": 1,
+  "parent_name": "a_2(1320)",
+  "data": 5.213783465403769,
+  "data_err": 0.8955814589315167,
+  "quantity": "width"
+ },
+ {
+  "kind": "strong",
+  "parent": {
+   "sector": "ud",
+   "key": "1^3P_2",
+   "real": "+",
+   "mass": 1318.202926499983
+  },
+  "daughters": [
+   {
+    "sector": "iso",
+    "key": "1^1S_0:s",
+    "reals": [
+     "0"
+    ],
+    "charge": null,
+    "mass": 957.78,
+    "factor": 1.0,
+    "name": "eta^'(958)"
+   },
+   {
+    "sector": "ud",
+    "key": "1^1S_0",
+    "reals": [
+     "+",
+     "0",
+     "-"
+    ],
+    "charge": null,
+    "mass": 139.57039,
+    "factor": 1.0,
+    "name": "pi"
+   }
+  ],
+  "id": "M10",
+  "desc": "a_2(1320) --> eta^'(958) pi",
+  "cls": "strong",
+  "gi_row": 1,
+  "parent_name": "a_2(1320)",
+  "data": 0.5837829221593467,
+  "data_err": 0.10021711017191452,
+  "quantity": "width"
+ },
+ {
+  "kind": "radiative",
+  "parent": {
+   "sector": "ud",
+   "key": "1^3P_2",
+   "real": "+",
+   "mass": 1318.202926499983
+  },
+  "daughters": [
+   {
+    "sector": "ud",
+    "key": "1^1S_0",
+    "reals": [
+     "+"
+    ],
+    "charge": 1,
+    "mass": 139.57039,
+    "factor": 1.0,
+    "name": "pi+-"
+   }
+  ],
+  "id": "M11",
+  "desc": "a_2(1320) --> pi+- gamma",
+  "cls": "radiative",
+  "gi_row": 1,
+  "parent_name": "a_2(1320)",
+  "data": 0.3110408163265307,
+  "data_err": 0.032167609713250764,
+  "quantity": "width"
+ },
+ {
+  "kind": "two-photon",
+  "parent": {
+   "sector": "ud",
+   "key": "1^3P_2",
+   "real": "0",
+   "mass": 1318.202926499983
+  },
+  "daughters": [],
+  "id": "M12",
+  "desc": "a_2(1320) --> gamma gamma",
+  "cls": "two-photon",
+  "gi_row": 0,
+  "parent_name": "a_2(1320)",
+  "data": 0.001000890276686662,
+  "data_err": 9.046905381435926e-05,
+  "quantity": "width"
+ },
+ {
+  "kind": "strong",
+  "parent": {
+   "sector": "ud",
+   "key": "2^3P_0",
+   "real": "+",
+   "mass": 1438.688524590164
+  },
+  "daughters": [
+   {
+    "sector": "ud",
+    "key": "1^1S_0",
+    "reals": [
+     "+",
+     "0",
+     "-"
+    ],
+    "charge": null,
+    "mass": 139.57039,
+    "factor": 1.0,
+    "name": "pi"
+   },
+   {
+    "sector": "iso",
+    "key": "1^1S_0:q",
+    "reals": [
+     "0"
+    ],
+    "charge": null,
+    "mass": 547.86,
+    "factor": 1.0,
+    "name": "eta"
+   }
+  ],
+  "id": "M13",
+  "desc": "a_0(1450) --> pi eta",
+  "cls": "strong",
+  "gi_row": 1,
+  "parent_name": "a_0(1450)",
+  "data": 24.112149532710283,
+  "data_err": 5.345584881836811,
+  "quantity": "width"
+ },
+ {
+  "kind": "strong",
+  "parent": {
+   "sector": "ud",
+   "key": "2^3P_0",
+   "real": "+",
+   "mass": 1438.688524590164
+  },
+  "daughters": [
+   {
+    "sector": "ud",
+    "key": "1^1S_0",
+    "reals": [
+     "+",
+     "0",
+     "-"
+    ],
+    "charge": null,
+    "mass": 139.57039,
+    "factor": 1.0,
+    "name": "pi"
+   },
+   {
+    "sector": "iso",
+    "key": "1^1S_0:s",
+    "reals": [
+     "0"
+    ],
+    "charge": null,
+    "mass": 957.78,
+    "factor": 1.0,
+    "name": "eta^'(958)"
+   }
+  ],
+  "id": "M14",
+  "desc": "a_0(1450) --> pi eta^'(958)",
+  "cls": "strong",
+  "gi_row": 1,
+  "parent_name": "a_0(1450)",
+  "data": 8.439252336448599,
+  "data_err": 4.287680357960485,
+  "quantity": "width"
+ },
+ {
+  "kind": "strong",
+  "parent": {
+   "sector": "ud",
+   "key": "2^3P_0",
+   "real": "+",
+   "mass": 1438.688524590164
+  },
+  "daughters": [
+   {
+    "sector": "K",
+    "key": "1^1S_0",
+    "reals": [
+     "+",
+     "0"
+    ],
+    "charge": null,
+    "mass": 493.677,
+    "factor": 1.0,
+    "name": "K"
+   },
+   {
+    "sector": "K",
+    "key": "1^1S_0",
+    "reals": [
+     "-",
+     "0bar"
+    ],
+    "charge": null,
+    "mass": 493.677,
+    "factor": 1.0,
+    "name": "Kbar"
+   }
+  ],
+  "id": "M15",
+  "desc": "a_0(1450) --> K Kbar",
+  "cls": "strong",
+  "gi_row": 1,
+  "parent_name": "a_0(1450)",
+  "data": 21.21869158878505,
+  "data_err": 7.272175088473944,
+  "quantity": "width"
+ },
+ {
+  "kind": "radiative",
+  "parent": {
+   "sector": "ud",
+   "key": "1^1D_2",
+   "real": "+",
+   "mass": 1670.628482324409
+  },
+  "daughters": [
+   {
+    "sector": "ud",
+    "key": "1^1S_0",
+    "reals": [
+     "+"
+    ],
+    "charge": 1,
+    "mass": 139.57039,
+    "factor": 1.0,
+    "name": "pi+-"
+   }
+  ],
+  "id": "M16",
+  "desc": "pi_2(1670) --> pi+- gamma",
+  "cls": "radiative",
+  "gi_row": 0,
+  "parent_name": "pi_2(1670)",
+  "data": 0.181,
+  "data_err": 0.03036008376059147,
+  "quantity": "width"
+ },
+ {
+  "kind": "strong",
+  "parent": {
+   "sector": "ud",
+   "key": "1^1D_2",
+   "real": "+",
+   "mass": 1670.628482324409
+  },
+  "daughters": [
+   {
+    "sector": "iso",
+    "key": "1^3P_2:q",
+    "reals": [
+     "0"
+    ],
+    "charge": null,
+    "mass": 1275.4,
+    "factor": 1.0,
+    "name": "f_2(1270)"
+   },
+   {
+    "sector": "ud",
+    "key": "1^1S_0",
+    "reals": [
+     "+",
+     "0",
+     "-"
+    ],
+    "charge": null,
+    "mass": 139.57039,
+    "factor": 1.0,
+    "name": "pi"
+   }
+  ],
+  "id": "M17",
+  "desc": "pi_2(1670) --> f_2(1270) pi",
+  "cls": "strong",
+  "gi_row": 0,
+  "parent_name": "pi_2(1670)",
+  "data": 144.94334008149744,
+  "data_err": 9.533330879131775,
+  "quantity": "width"
+ },
+ {
+  "kind": "strong",
+  "parent": {
+   "sector": "ud",
+   "key": "1^1D_2",
+   "real": "+",
+   "mass": 1670.628482324409
+  },
+  "daughters": [
+   {
+    "sector": "ud",
+    "key": "1^3S_1",
+    "reals": [
+     "+",
+     "0",
+     "-"
+    ],
+    "charge": null,
+    "mass": 775.3,
+    "factor": 1.0,
+    "name": "rho"
+   },
+   {
+    "sector": "ud",
+    "key": "1^1S_0",
+    "reals": [
+     "+",
+     "0",
+     "-"
+    ],
+    "charge": null,
+    "mass": 139.57039,
+    "factor": 1.0,
+    "name": "pi"
+   }
+  ],
+  "id": "M18",
+  "desc": "pi_2(1670) --> rho pi",
+  "cls": "strong",
+  "gi_row": 1,
+  "parent_name": "pi_2(1670)",
+  "data": 79.37722871666539,
+  "data_err": 10.571465964011981,
+  "quantity": "width"
+ },
+ {
+  "kind": "strong",
+  "parent": {
+   "sector": "ud",
+   "key": "1^1D_2",
+   "real": "+",
+   "mass": 1670.628482324409
+  },
+  "daughters": [
+   {
+    "sector": "iso",
+    "key": "1^3P_0:q",
+    "reals": [
+     "0"
+    ],
+    "charge": null,
+    "mass": 475.0,
+    "factor": 1.0,
+    "name": "sigma"
+   },
+   {
+    "sector": "ud",
+    "key": "1^1S_0",
+    "reals": [
+     "+",
+     "0",
+     "-"
+    ],
+    "charge": null,
+    "mass": 139.57039,
+    "factor": 1.0,
+    "name": "pi"
+   }
+  ],
+  "id": "M19",
+  "desc": "pi_2(1670) --> sigma pi",
+  "cls": "strong",
+  "gi_row": 0,
+  "parent_name": "pi_2(1670)",
+  "data": 24.640367813854567,
+  "data_err": 10.67576647422617,
+  "quantity": "width"
+ },
+ {
+  "kind": "strong",
+  "parent": {
+   "sector": "ud",
+   "key": "1^3D_3",
+   "real": "+",
+   "mass": 1688.802403008791
+  },
+  "daughters": [
+   {
+    "sector": "ud",
+    "key": "1^1S_0",
+    "reals": [
+     "+",
+     "0",
+     "-"
+    ],
+    "charge": null,
+    "mass": 139.57039,
+    "factor": 1.0,
+    "name": "pi"
+   },
+   {
+    "sector": "ud",
+    "key": "1^1S_0",
+    "reals": [
+     "+",
+     "0",
+     "-"
+    ],
+    "charge": null,
+    "mass": 139.57039,
+    "factor": 1.0,
+    "name": "pi"
+   }
+  ],
+  "id": "M20",
+  "desc": "rho_3(1690) --> pi pi",
+  "cls": "strong",
+  "gi_row": 1,
+  "parent_name": "rho_3(1690)",
+  "data": 37.88856511159968,
+  "data_err": 3.075128127296774,
+  "quantity": "width"
+ },
+ {
+  "kind": "strong",
+  "parent": {
+   "sector": "ud",
+   "key": "1^3D_3",
+   "real": "+",
+   "mass": 1688.802403008791
+  },
+  "daughters": [
+   {
+    "sector": "K",
+    "key": "1^1S_0",
+    "reals": [
+     "+",
+     "0"
+    ],
+    "charge": null,
+    "mass": 493.677,
+    "factor": 1.0,
+    "name": "K"
+   },
+   {
+    "sector": "K",
+    "key": "1^1S_0",
+    "reals": [
+     "-",
+     "0bar"
+    ],
+    "charge": null,
+    "mass": 493.677,
+    "factor": 1.0,
+    "name": "Kbar"
+   }
+  ],
+  "id": "M21",
+  "desc": "rho_3(1690) --> K Kbar",
+  "cls": "strong",
+  "gi_row": 1,
+  "parent_name": "rho_3(1690)",
+  "data": 2.5341813894921303,
+  "data_err": 0.44287635852454244,
+  "quantity": "width"
+ },
+ {
+  "kind": "strong",
+  "parent": {
+   "sector": "ud",
+   "key": "1^3D_3",
+   "real": "+",
+   "mass": 1688.802403008791
+  },
+  "daughters": [
+   {
+    "sector": "iso",
+    "key": "1^3S_1:q",
+    "reals": [
+     "0"
+    ],
+    "charge": null,
+    "mass": 782.66,
+    "factor": 1.0,
+    "name": "omega"
+   },
+   {
+    "sector": "ud",
+    "key": "1^1S_0",
+    "reals": [
+     "+",
+     "0",
+     "-"
+    ],
+    "charge": null,
+    "mass": 139.57039,
+    "factor": 1.0,
+    "name": "pi"
+   }
+  ],
+  "id": "M22",
+  "desc": "rho_3(1690) --> omega pi",
+  "cls": "strong",
+  "gi_row": 1,
+  "parent_name": "rho_3(1690)",
+  "data": 25.246934566214556,
+  "data_err": 9.828625046112105,
+  "quantity": "width"
+ },
+ {
+  "kind": "strong",
+  "parent": {
+   "sector": "ud",
+   "key": "2^3P_2",
+   "real": "+",
+   "mass": 1705.709688763372
+  },
+  "daughters": [
+   {
+    "sector": "iso",
+    "key": "1^1S_0:q",
+    "reals": [
+     "0"
+    ],
+    "charge": null,
+    "mass": 547.86,
+    "factor": 1.0,
+    "name": "eta"
+   },
+   {
+    "sector": "ud",
+    "key": "1^1S_0",
+    "reals": [
+     "+",
+     "0",
+     "-"
+    ],
+    "charge": null,
+    "mass": 139.57039,
+    "factor": 1.0,
+    "name": "pi"
+   }
+  ],
+  "id": "M23",
+  "desc": "a_2(1700) --> eta pi",
+  "cls": "strong",
+  "gi_row": 0,
+  "parent_name": "a_2(1700)",
+  "data": 9.499999999999998,
+  "data_err": 2.7569412278615344,
+  "quantity": "width"
+ },
+ {
+  "kind": "two-photon",
+  "parent": {
+   "sector": "ud",
+   "key": "2^3P_2",
+   "real": "0",
+   "mass": 1705.709688763372
+  },
+  "daughters": [],
+  "id": "M24",
+  "desc": "a_2(1700) --> gamma gamma",
+  "cls": "two-photon",
+  "gi_row": 0,
+  "parent_name": "a_2(1700)",
+  "data": 0.0003,
+  "data_err": 7.803813070933825e-05,
+  "quantity": "width"
+ },
+ {
+  "kind": "strong",
+  "parent": {
+   "sector": "ud",
+   "key": "2^3P_2",
+   "real": "+",
+   "mass": 1705.709688763372
+  },
+  "daughters": [
+   {
+    "sector": "K",
+    "key": "1^1S_0",
+    "reals": [
+     "+",
+     "0"
+    ],
+    "charge": null,
+    "mass": 493.677,
+    "factor": 1.0,
+    "name": "K"
+   },
+   {
+    "sector": "K",
+    "key": "1^1S_0",
+    "reals": [
+     "-",
+     "0bar"
+    ],
+    "charge": null,
+    "mass": 493.677,
+    "factor": 1.0,
+    "name": "Kbar"
+   }
+  ],
+  "id": "M25",
+  "desc": "a_2(1700) --> K Kbar",
+  "cls": "strong",
+  "gi_row": 0,
+  "parent_name": "a_2(1700)",
+  "data": 5.0,
+  "data_err": 3.161955691391457,
+  "quantity": "width"
+ },
+ {
+  "kind": "radiative",
+  "parent": {
+   "sector": "iso",
+   "key": "1^3S_1:q",
+   "real": "0",
+   "mass": 782.655723752181
+  },
+  "daughters": [
+   {
+    "sector": "ud",
+    "key": "1^1S_0",
+    "reals": [
+     "0"
+    ],
+    "charge": 0,
+    "mass": 134.9768,
+    "factor": 1.0,
+    "name": "pi0"
+   }
+  ],
+  "id": "M26",
+  "desc": "omega(782) --> pi0 gamma",
+  "cls": "radiative",
+  "gi_row": 1,
+  "parent_name": "omega(782)",
+  "data": 0.7227329435289961,
+  "data_err": 0.02470802044256719,
+  "quantity": "width"
+ },
+ {
+  "kind": "strong",
+  "parent": {
+   "sector": "iso",
+   "key": "1^3S_1:q",
+   "real": "0",
+   "mass": 782.655723752181
+  },
+  "daughters": [
+   {
+    "sector": "ud",
+    "key": "1^1S_0",
+    "reals": [
+     "+"
+    ],
+    "charge": 1,
+    "mass": 139.57039,
+    "factor": 1.0,
+    "name": "pi+"
+   },
+   {
+    "sector": "ud",
+    "key": "1^1S_0",
+    "reals": [
+     "-"
+    ],
+    "charge": -1,
+    "mass": 139.57039,
+    "factor": 1.0,
+    "name": "pi-"
+   }
+  ],
+  "id": "M27",
+  "desc": "omega(782) --> pi+ pi-",
+  "cls": "strong",
+  "gi_row": 0,
+  "parent_name": "omega(782)",
+  "data": 0.1332268985938536,
+  "data_err": 0.010887247199524459,
+  "quantity": "width"
+ },
+ {
+  "kind": "radiative",
+  "parent": {
+   "sector": "iso",
+   "key": "1^3S_1:q",
+   "real": "0",
+   "mass": 782.655723752181
+  },
+  "daughters": [
+   {
+    "sector": "iso",
+    "key": "1^1S_0:q",
+    "reals": [
+     "0"
+    ],
+    "charge": null,
+    "mass": 547.86,
+    "factor": 1.0,
+    "name": "eta"
+   }
+  ],
+  "id": "M28",
+  "desc": "omega(782) --> eta gamma",
+  "cls": "radiative",
+  "gi_row": 1,
+  "parent_name": "omega(782)",
+  "data": 0.003886838206643239,
+  "data_err": 0.00034905894433890066,
+  "quantity": "width"
+ },
+ {
+  "kind": "radiative",
+  "parent": {
+   "sector": "iso",
+   "key": "1^1S_0:s",
+   "real": "0",
+   "mass": 957.7837638923
+  },
+  "daughters": [
+   {
+    "sector": "iso",
+    "key": "1^3S_1:q",
+    "reals": [
+     "0"
+    ],
+    "charge": null,
+    "mass": 782.66,
+    "factor": 1.0,
+    "name": "omega"
+   }
+  ],
+  "id": "M29",
+  "desc": "eta^'(958) --> omega gamma",
+  "cls": "radiative",
+  "gi_row": 1,
+  "parent_name": "eta'(958)",
+  "data": 0.004737908103907775,
+  "data_err": 0.0002041721971845972,
+  "quantity": "width"
+ },
+ {
+  "kind": "two-photon",
+  "parent": {
+   "sector": "iso",
+   "key": "1^1S_0:s",
+   "real": "0",
+   "mass": 957.7837638923
+  },
+  "daughters": [],
+  "id": "M30",
+  "desc": "eta^'(958) --> gamma gamma",
+  "cls": "two-photon",
+  "gi_row": 0,
+  "parent_name": "eta'(958)",
+  "data": 0.004338794224379045,
+  "data_err": 0.00016124689070366955,
+  "quantity": "width"
+ },
+ {
+  "kind": "strong",
+  "parent": {
+   "sector": "iso",
+   "key": "1^1S_0:s",
+   "real": "0",
+   "mass": 957.7837638923
+  },
+  "daughters": [
+   {
+    "sector": "ud",
+    "key": "1^1S_0",
+    "reals": [
+     "-"
+    ],
+    "charge": -1,
+    "mass": 139.57039,
+    "factor": 1.0,
+    "name": "pi-+"
+   },
+   {
+    "sector": "ud",
+    "key": "1^3S_1",
+    "reals": [
+     "+"
+    ],
+    "charge": 1,
+    "mass": 775.3,
+    "factor": 1.0,
+    "name": "rho+-"
+   }
+  ],
+  "id": "M31",
+  "desc": "eta^'(958) --> pi-+ rho+-",
+  "cls": "strong",
+  "gi_row": 0,
+  "parent_name": "eta'(958)",
+  "data": 0.0001399368578642248,
+  "data_err": 4.3698922360248584e-05,
+  "quantity": "width"
+ },
+ {
+  "kind": "strong",
+  "parent": {
+   "sector": "iso",
+   "key": "1^3S_1:s",
+   "real": "0",
+   "mass": 1019.459752114901
+  },
+  "daughters": [
+   {
+    "sector": "K",
+    "key": "1^1S_0",
+    "reals": [
+     "+"
+    ],
+    "charge": 1,
+    "mass": 493.677,
+    "factor": 1.0,
+    "name": "K+"
+   },
+   {
+    "sector": "K",
+    "key": "1^1S_0",
+    "reals": [
+     "-"
+    ],
+    "charge": -1,
+    "mass": 493.677,
+    "factor": 1.0,
+    "name": "K-"
+   }
+  ],
+  "id": "M32",
+  "desc": "phi(1020) --> K+ K-",
+  "cls": "strong",
+  "gi_row": 1,
+  "parent_name": "phi(1020)",
+  "data": 2.1293057387687355,
+  "data_err": 0.02441767394395917,
+  "quantity": "width"
+ },
+ {
+  "kind": "strong",
+  "parent": {
+   "sector": "iso",
+   "key": "1^3S_1:s",
+   "real": "0",
+   "mass": 1019.459752114901
+  },
+  "daughters": [
+   {
+    "sector": "K",
+    "key": "1^1S_0",
+    "reals": [
+     "0"
+    ],
+    "charge": 0,
+    "mass": 497.611,
+    "factor": 1.0,
+    "name": "K0L"
+   },
+   {
+    "sector": "K",
+    "key": "1^1S_0",
+    "reals": [
+     "0bar"
+    ],
+    "charge": 0,
+    "mass": 497.611,
+    "factor": 1.0,
+    "name": "K0S"
+   }
+  ],
+  "id": "M33",
+  "desc": "phi(1020) --> K0L K0S",
+  "cls": "strong",
+  "gi_row": 1,
+  "parent_name": "phi(1020)",
+  "data": 1.428822559947425,
+  "data_err": 0.017628994187187767,
+  "quantity": "width"
+ },
+ {
+  "kind": "radiative",
+  "parent": {
+   "sector": "iso",
+   "key": "1^3S_1:s",
+   "real": "0",
+   "mass": 1019.459752114901
+  },
+  "daughters": [
+   {
+    "sector": "iso",
+    "key": "1^1S_0:q",
+    "reals": [
+     "0"
+    ],
+    "charge": null,
+    "mass": 547.86,
+    "factor": 1.0,
+    "name": "eta"
+   }
+  ],
+  "id": "M34",
+  "desc": "phi(1020) --> eta gamma",
+  "cls": "radiative",
+  "gi_row": 1,
+  "parent_name": "phi(1020)",
+  "data": 0.05550941922322818,
+  "data_err": 0.0010434250082114705,
+  "quantity": "width"
+ },
+ {
+  "kind": "radiative",
+  "parent": {
+   "sector": "iso",
+   "key": "1^3S_1:s",
+   "real": "0",
+   "mass": 1019.459752114901
+  },
+  "daughters": [
+   {
+    "sector": "ud",
+    "key": "1^1S_0",
+    "reals": [
+     "0"
+    ],
+    "charge": 0,
+    "mass": 134.9768,
+    "factor": 1.0,
+    "name": "pi0"
+   }
+  ],
+  "id": "M35",
+  "desc": "phi(1020) --> pi0 gamma",
+  "cls": "radiative",
+  "gi_row": 1,
+  "parent_name": "phi(1020)",
+  "data": 0.005643507030287197,
+  "data_err": 0.000234252216824274,
+  "quantity": "width"
+ },
+ {
+  "kind": "strong",
+  "parent": {
+   "sector": "iso",
+   "key": "1^3S_1:s",
+   "real": "0",
+   "mass": 1019.459752114901
+  },
+  "daughters": [
+   {
+    "sector": "ud",
+    "key": "1^1S_0",
+    "reals": [
+     "+"
+    ],
+    "charge": 1,
+    "mass": 139.57039,
+    "factor": 1.0,
+    "name": "pi+"
+   },
+   {
+    "sector": "ud",
+    "key": "1^1S_0",
+    "reals": [
+     "-"
+    ],
+    "charge": -1,
+    "mass": 139.57039,
+    "factor": 1.0,
+    "name": "pi-"
+   }
+  ],
+  "id": "M36",
+  "desc": "phi(1020) --> pi+ pi-",
+  "cls": "strong",
+  "gi_row": 0,
+  "parent_name": "phi(1020)",
+  "data": 0.0004037853282938244,
+  "data_err": 7.924154879658344e-05,
+  "quantity": "width"
+ },
+ {
+  "kind": "strong",
+  "parent": {
+   "sector": "iso",
+   "key": "1^3S_1:s",
+   "real": "0",
+   "mass": 1019.459752114901
+  },
+  "daughters": [
+   {
+    "sector": "iso",
+    "key": "1^3S_1:q",
+    "reals": [
+     "0"
+    ],
+    "charge": null,
+    "mass": 782.66,
+    "factor": 1.0,
+    "name": "omega"
+   },
+   {
+    "sector": "ud",
+    "key": "1^1S_0",
+    "reals": [
+     "0"
+    ],
+    "charge": 0,
+    "mass": 134.9768,
+    "factor": 1.0,
+    "name": "pi0"
+   }
+  ],
+  "id": "M37",
+  "desc": "phi(1020) --> omega pi0",
+  "cls": "strong",
+  "gi_row": 0,
+  "parent_name": "phi(1020)",
+  "data": 0.00020104453868936465,
+  "data_err": 2.2173361283393873e-05,
+  "quantity": "width"
+ },
+ {
+  "kind": "radiative",
+  "parent": {
+   "sector": "iso",
+   "key": "1^3S_1:s",
+   "real": "0",
+   "mass": 1019.459752114901
+  },
+  "daughters": [
+   {
+    "sector": "iso",
+    "key": "1^3P_0:s",
+    "reals": [
+     "0"
+    ],
+    "charge": null,
+    "mass": 990.0,
+    "factor": 1.0,
+    "name": "f_0(980)"
+   }
+  ],
+  "id": "M38",
+  "desc": "phi(1020) --> f_0(980) gamma",
+  "cls": "radiative",
+  "gi_row": 0,
+  "parent_name": "phi(1020)",
+  "data": 0.001369738117070125,
+  "data_err": 8.191065169722667e-05,
+  "quantity": "width"
+ },
+ {
+  "kind": "radiative",
+  "parent": {
+   "sector": "iso",
+   "key": "1^3S_1:s",
+   "real": "0",
+   "mass": 1019.459752114901
+  },
+  "daughters": [
+   {
+    "sector": "ud",
+    "key": "1^3P_0",
+    "reals": [
+     "+",
+     "0",
+     "-"
+    ],
+    "charge": null,
+    "mass": 980.0,
+    "factor": 1.0,
+    "name": "a_0(980)"
+   }
+  ],
+  "id": "M39",
+  "desc": "phi(1020) --> a_0(980) gamma",
+  "cls": "radiative",
+  "gi_row": 0,
+  "parent_name": "phi(1020)",
+  "data": 0.0003230636281260734,
+  "data_err": 2.7520367409786342e-05,
+  "quantity": "width"
+ },
+ {
+  "kind": "radiative",
+  "parent": {
+   "sector": "iso",
+   "key": "1^3S_1:s",
+   "real": "0",
+   "mass": 1019.459752114901
+  },
+  "daughters": [
+   {
+    "sector": "iso",
+    "key": "1^1S_0:s",
+    "reals": [
+     "0"
+    ],
+    "charge": null,
+    "mass": 957.78,
+    "factor": 1.0,
+    "name": "eta^'(958)"
+   }
+  ],
+  "id": "M40",
+  "desc": "phi(1020) --> eta^'(958) gamma",
+  "cls": "radiative",
+  "gi_row": 1,
+  "parent_name": "phi(1020)",
+  "data": 0.000264896191331758,
+  "data_err": 8.770901929995063e-06,
+  "quantity": "width"
+ },
+ {
+  "kind": "strong",
+  "parent": {
+   "sector": "iso",
+   "key": "1^3P_2:q",
+   "real": "0",
+   "mass": 1275.412049919005
+  },
+  "daughters": [
+   {
+    "sector": "ud",
+    "key": "1^1S_0",
+    "reals": [
+     "+",
+     "0",
+     "-"
+    ],
+    "charge": null,
+    "mass": 139.57039,
+    "factor": 1.0,
+    "name": "pi"
+   },
+   {
+    "sector": "ud",
+    "key": "1^1S_0",
+    "reals": [
+     "+",
+     "0",
+     "-"
+    ],
+    "charge": null,
+    "mass": 139.57039,
+    "factor": 1.0,
+    "name": "pi"
+   }
+  ],
+  "id": "M41",
+  "desc": "f_2(1270) --> pi pi",
+  "cls": "strong",
+  "gi_row": 1,
+  "parent_name": "f_2(1270)",
+  "data": 157.1968148536663,
+  "data_err": 4.126468800475878,
+  "quantity": "width"
+ },
+ {
+  "kind": "strong",
+  "parent": {
+   "sector": "iso",
+   "key": "1^3P_2:q",
+   "real": "0",
+   "mass": 1275.412049919005
+  },
+  "daughters": [
+   {
+    "sector": "K",
+    "key": "1^1S_0",
+    "reals": [
+     "+",
+     "0"
+    ],
+    "charge": null,
+    "mass": 493.677,
+    "factor": 1.0,
+    "name": "K"
+   },
+   {
+    "sector": "K",
+    "key": "1^1S_0",
+    "reals": [
+     "-",
+     "0bar"
+    ],
+    "charge": null,
+    "mass": 493.677,
+    "factor": 1.0,
+    "name": "Kbar"
+   }
+  ],
+  "id": "M42",
+  "desc": "f_2(1270) --> K Kbar",
+  "cls": "strong",
+  "gi_row": 1,
+  "parent_name": "f_2(1270)",
+  "data": 8.531487539124122,
+  "data_err": 0.7997108547095566,
+  "quantity": "width"
+ },
+ {
+  "kind": "strong",
+  "parent": {
+   "sector": "iso",
+   "key": "1^3P_2:q",
+   "real": "0",
+   "mass": 1275.412049919005
+  },
+  "daughters": [
+   {
+    "sector": "iso",
+    "key": "1^1S_0:q",
+    "reals": [
+     "0"
+    ],
+    "charge": null,
+    "mass": 547.86,
+    "factor": 1.0,
+    "name": "eta"
+   },
+   {
+    "sector": "iso",
+    "key": "1^1S_0:q",
+    "reals": [
+     "0"
+    ],
+    "charge": null,
+    "mass": 547.86,
+    "factor": 1.0,
+    "name": "eta"
+   }
+  ],
+  "id": "M43",
+  "desc": "f_2(1270) --> eta eta",
+  "cls": "strong",
+  "gi_row": 1,
+  "parent_name": "f_2(1270)",
+  "data": 0.7468814514585296,
+  "data_err": 0.1414470889681702,
+  "quantity": "width"
+ },
+ {
+  "kind": "two-photon",
+  "parent": {
+   "sector": "iso",
+   "key": "1^3P_2:q",
+   "real": "0",
+   "mass": 1275.412049919005
+  },
+  "daughters": [],
+  "id": "M44",
+  "desc": "f_2(1270) --> gamma gamma",
+  "cls": "two-photon",
+  "gi_row": 0,
+  "parent_name": "f_2(1270)",
+  "data": 0.0026472378306141246,
+  "data_err": 0.0004575062725628511,
+  "quantity": "width"
+ },
+ {
+  "kind": "radiative",
+  "parent": {
+   "sector": "iso",
+   "key": "1^3P_1:q",
+   "real": "0",
+   "mass": 1281.841436830458
+  },
+  "daughters": [
+   {
+    "sector": "ud",
+    "key": "1^3S_1",
+    "reals": [
+     "0"
+    ],
+    "charge": 0,
+    "mass": 775.3,
+    "factor": 1.0,
+    "name": "rho0"
+   }
+  ],
+  "id": "M45",
+  "desc": "f_1(1285) --> gamma rho0",
+  "cls": "radiative",
+  "gi_row": 0,
+  "parent_name": "f_1(1285)",
+  "data": 1.3928750625406148,
+  "data_err": 0.2367315728483626,
+  "quantity": "width"
+ },
+ {
+  "kind": "strong",
+  "parent": {
+   "sector": "iso",
+   "key": "1^3P_2:s",
+   "real": "0",
+   "mass": 1517.304243265377
+  },
+  "daughters": [
+   {
+    "sector": "K",
+    "key": "1^1S_0",
+    "reals": [
+     "+",
+     "0"
+    ],
+    "charge": null,
+    "mass": 493.677,
+    "factor": 1.0,
+    "name": "K"
+   },
+   {
+    "sector": "K",
+    "key": "1^1S_0",
+    "reals": [
+     "-",
+     "0bar"
+    ],
+    "charge": null,
+    "mass": 493.677,
+    "factor": 1.0,
+    "name": "Kbar"
+   }
+  ],
+  "id": "M46",
+  "desc": "f_2^'(1525) --> K Kbar",
+  "cls": "strong",
+  "gi_row": 1,
+  "parent_name": "f_2'(1525)",
+  "data": 63.91637669145672,
+  "data_err": 5.852336410368087,
+  "quantity": "width"
+ },
+ {
+  "kind": "strong",
+  "parent": {
+   "sector": "iso",
+   "key": "1^3P_2:s",
+   "real": "0",
+   "mass": 1517.304243265377
+  },
+  "daughters": [
+   {
+    "sector": "iso",
+    "key": "1^1S_0:q",
+    "reals": [
+     "0"
+    ],
+    "charge": null,
+    "mass": 547.86,
+    "factor": 1.0,
+    "name": "eta"
+   },
+   {
+    "sector": "iso",
+    "key": "1^1S_0:q",
+    "reals": [
+     "0"
+    ],
+    "charge": null,
+    "mass": 547.86,
+    "factor": 1.0,
+    "name": "eta"
+   }
+  ],
+  "id": "M47",
+  "desc": "f_2^'(1525) --> eta eta",
+  "cls": "strong",
+  "gi_row": 1,
+  "parent_name": "f_2'(1525)",
+  "data": 7.433114867497287,
+  "data_err": 1.7271670326630109,
+  "quantity": "width"
+ },
+ {
+  "kind": "strong",
+  "parent": {
+   "sector": "iso",
+   "key": "1^3P_2:s",
+   "real": "0",
+   "mass": 1517.304243265377
+  },
+  "daughters": [
+   {
+    "sector": "ud",
+    "key": "1^1S_0",
+    "reals": [
+     "+",
+     "0",
+     "-"
+    ],
+    "charge": null,
+    "mass": 139.57039,
+    "factor": 1.0,
+    "name": "pi"
+   },
+   {
+    "sector": "ud",
+    "key": "1^1S_0",
+    "reals": [
+     "+",
+     "0",
+     "-"
+    ],
+    "charge": null,
+    "mass": 139.57039,
+    "factor": 1.0,
+    "name": "pi"
+   }
+  ],
+  "id": "M48",
+  "desc": "f_2^'(1525) --> pi pi",
+  "cls": "strong",
+  "gi_row": 1,
+  "parent_name": "f_2'(1525)",
+  "data": 0.5891095671866828,
+  "data_err": 0.12047185043657728,
+  "quantity": "width"
+ },
+ {
+  "kind": "two-photon",
+  "parent": {
+   "sector": "iso",
+   "key": "1^3P_2:s",
+   "real": "0",
+   "mass": 1517.304243265377
+  },
+  "daughters": [],
+  "id": "M49",
+  "desc": "f_2^'(1525) --> gamma gamma",
+  "cls": "two-photon",
+  "gi_row": 0,
+  "parent_name": "f_2'(1525)",
+  "data": 8.052228330859998e-05,
+  "data_err": 1.291314606790834e-05,
+  "quantity": "width"
+ },
+ {
+  "kind": "strong",
+  "parent": {
+   "sector": "iso",
+   "key": "1^3F_4:q",
+   "real": "0",
+   "mass": 2018.439509055114
+  },
+  "daughters": [
+   {
+    "sector": "ud",
+    "key": "1^1S_0",
+    "reals": [
+     "+",
+     "0",
+     "-"
+    ],
+    "charge": null,
+    "mass": 139.57039,
+    "factor": 1.0,
+    "name": "pi"
+   },
+   {
+    "sector": "ud",
+    "key": "1^1S_0",
+    "reals": [
+     "+",
+     "0",
+     "-"
+    ],
+    "charge": null,
+    "mass": 139.57039,
+    "factor": 1.0,
+    "name": "pi"
+   }
+  ],
+  "id": "M50",
+  "desc": "f_4(2050) --> pi pi",
+  "cls": "strong",
+  "gi_row": 0,
+  "parent_name": "f_4(2050)",
+  "data": 40.34271613913698,
+  "data_err": 4.617413667267711,
+  "quantity": "width"
+ },
+ {
+  "kind": "strong",
+  "parent": {
+   "sector": "iso",
+   "key": "1^3F_4:q",
+   "real": "0",
+   "mass": 2018.439509055114
+  },
+  "daughters": [
+   {
+    "sector": "K",
+    "key": "1^1S_0",
+    "reals": [
+     "+",
+     "0"
+    ],
+    "charge": null,
+    "mass": 493.677,
+    "factor": 1.0,
+    "name": "K"
+   },
+   {
+    "sector": "K",
+    "key": "1^1S_0",
+    "reals": [
+     "-",
+     "0bar"
+    ],
+    "charge": null,
+    "mass": 493.677,
+    "factor": 1.0,
+    "name": "Kbar"
+   }
+  ],
+  "id": "M51",
+  "desc": "f_4(2050) --> K Kbar",
+  "cls": "strong",
+  "gi_row": 0,
+  "parent_name": "f_4(2050)",
+  "data": 1.6137086455654792,
+  "data_err": 0.6344656541976419,
+  "quantity": "width"
+ },
+ {
+  "kind": "strong",
+  "parent": {
+   "sector": "iso",
+   "key": "1^3F_4:q",
+   "real": "0",
+   "mass": 2018.439509055114
+  },
+  "daughters": [
+   {
+    "sector": "iso",
+    "key": "1^1S_0:q",
+    "reals": [
+     "0"
+    ],
+    "charge": null,
+    "mass": 547.86,
+    "factor": 1.0,
+    "name": "eta"
+   },
+   {
+    "sector": "iso",
+    "key": "1^1S_0:q",
+    "reals": [
+     "0"
+    ],
+    "charge": null,
+    "mass": 547.86,
+    "factor": 1.0,
+    "name": "eta"
+   }
+  ],
+  "id": "M52",
+  "desc": "f_4(2050) --> eta eta",
+  "cls": "strong",
+  "gi_row": 0,
+  "parent_name": "f_4(2050)",
+  "data": 0.49835119936580974,
+  "data_err": 0.1935868936006025,
+  "quantity": "width"
+ },
+ {
+  "kind": "two-photon",
+  "parent": {
+   "sector": "cc",
+   "key": "1^1S_0",
+   "real": "0",
+   "mass": 2984.094916772463
+  },
+  "daughters": [],
+  "id": "M53",
+  "desc": "eta_c(1S) --> gamma gamma",
+  "cls": "two-photon",
+  "gi_row": 1,
+  "parent_name": "eta_c(1S)",
+  "data": 0.006386789425724094,
+  "data_err": 0.0004716819882295652,
+  "quantity": "width"
+ },
+ {
+  "kind": "radiative",
+  "parent": {
+   "sector": "cc",
+   "key": "1^1S_0",
+   "real": "0",
+   "mass": 2984.094916772463
+  },
+  "daughters": [
+   {
+    "sector": "iso",
+    "key": "1^3S_1:s",
+    "reals": [
+     "0"
+    ],
+    "charge": null,
+    "mass": 1019.46,
+    "factor": 1.0,
+    "name": "phi"
+   }
+  ],
+  "id": "M54",
+  "desc": "eta_c(1S) --> gamma phi",
+  "cls": "radiative",
+  "gi_row": 0,
+  "parent_name": "eta_c(1S)",
+  "data": 0.00034620421427626315,
+  "data_err": 0.0001145218945954958,
+  "quantity": "width"
+ },
+ {
+  "kind": "radiative",
+  "parent": {
+   "sector": "cc",
+   "key": "1^3S_1",
+   "real": "0",
+   "mass": 3096.900354542921
+  },
+  "daughters": [
+   {
+    "sector": "cc",
+    "key": "1^1S_0",
+    "reals": [
+     "0"
+    ],
+    "charge": null,
+    "mass": 2984.1,
+    "factor": 1.0,
+    "name": "eta_c(1S)"
+   }
+  ],
+  "id": "M55",
+  "desc": "J/psi(1S) --> gamma eta_c(1S)",
+  "cls": "radiative",
+  "gi_row": 1,
+  "parent_name": "J/psi(1S)",
+  "data": 0.0016840786622398165,
+  "data_err": 0.00014007086758193395,
+  "quantity": "width"
+ },
+ {
+  "kind": "radiative",
+  "parent": {
+   "sector": "cc",
+   "key": "1^3S_1",
+   "real": "0",
+   "mass": 3096.900354542921
+  },
+  "daughters": [
+   {
+    "sector": "ud",
+    "key": "1^1S_0",
+    "reals": [
+     "0"
+    ],
+    "charge": 0,
+    "mass": 134.9768,
+    "factor": 1.0,
+    "name": "pi0"
+   }
+  ],
+  "id": "M56",
+  "desc": "J/psi(1S) --> gamma pi0",
+  "cls": "radiative",
+  "gi_row": 1,
+  "parent_name": "J/psi(1S)",
+  "data": 3.137776471378467e-06,
+  "data_err": 9.48480033135002e-08,
+  "quantity": "width"
+ },
+ {
+  "kind": "radiative",
+  "parent": {
+   "sector": "cc",
+   "key": "1^3S_1",
+   "real": "0",
+   "mass": 3096.900354542921
+  },
+  "daughters": [
+   {
+    "sector": "iso",
+    "key": "1^1S_0:q",
+    "reals": [
+     "0"
+    ],
+    "charge": null,
+    "mass": 547.86,
+    "factor": 1.0,
+    "name": "eta"
+   }
+  ],
+  "id": "M57",
+  "desc": "J/psi(1S) --> gamma eta",
+  "cls": "radiative",
+  "gi_row": 1,
+  "parent_name": "J/psi(1S)",
+  "data": 0.0001009098509899578,
+  "data_err": 2.2239276509725257e-06,
+  "quantity": "width"
+ },
+ {
+  "kind": "radiative",
+  "parent": {
+   "sector": "cc",
+   "key": "1^3S_1",
+   "real": "0",
+   "mass": 3096.900354542921
+  },
+  "daughters": [
+   {
+    "sector": "iso",
+    "key": "1^1S_0:s",
+    "reals": [
+     "0"
+    ],
+    "charge": null,
+    "mass": 957.78,
+    "factor": 1.0,
+    "name": "eta^'(958)"
+   }
+  ],
+  "id": "M58",
+  "desc": "J/psi(1S) --> gamma eta^'(958)",
+  "cls": "radiative",
+  "gi_row": 1,
+  "parent_name": "J/psi(1S)",
+  "data": 0.0004888327891229509,
+  "data_err": 1.0620085424810627e-05,
+  "quantity": "width"
+ },
+ {
+  "kind": "radiative",
+  "parent": {
+   "sector": "cc",
+   "key": "1^3S_1",
+   "real": "0",
+   "mass": 3096.900354542921
+  },
+  "daughters": [
+   {
+    "sector": "iso",
+    "key": "1^3P_2:q",
+    "reals": [
+     "0"
+    ],
+    "charge": null,
+    "mass": 1275.4,
+    "factor": 1.0,
+    "name": "f_2(1270)"
+   }
+  ],
+  "id": "M60",
+  "desc": "J/psi(1S) --> gamma f_2(1270)",
+  "cls": "radiative",
+  "gi_row": 1,
+  "parent_name": "J/psi(1S)",
+  "data": 0.00015135315552246376,
+  "data_err": 1.1729977121213628e-05,
+  "quantity": "width"
+ },
+ {
+  "kind": "radiative",
+  "parent": {
+   "sector": "cc",
+   "key": "1^3S_1",
+   "real": "0",
+   "mass": 3096.900354542921
+  },
+  "daughters": [
+   {
+    "sector": "iso",
+    "key": "1^3P_1:q",
+    "reals": [
+     "0"
+    ],
+    "charge": null,
+    "mass": 1281.8,
+    "factor": 1.0,
+    "name": "f_1(1285)"
+   }
+  ],
+  "id": "M61",
+  "desc": "J/psi(1S) --> gamma f_1(1285)",
+  "cls": "radiative",
+  "gi_row": 0,
+  "parent_name": "J/psi(1S)",
+  "data": 5.6903743094778155e-05,
+  "data_err": 7.3074888437505425e-06,
+  "quantity": "width"
+ },
+ {
+  "kind": "radiative",
+  "parent": {
+   "sector": "cc",
+   "key": "1^3S_1",
+   "real": "0",
+   "mass": 3096.900354542921
+  },
+  "daughters": [
+   {
+    "sector": "iso",
+    "key": "1^3P_2:s",
+    "reals": [
+     "0"
+    ],
+    "charge": null,
+    "mass": 1517.3,
+    "factor": 1.0,
+    "name": "f_2^'(1525)"
+   }
+  ],
+  "id": "M62",
+  "desc": "J/psi(1S) --> gamma f_2^'(1525)",
+  "cls": "radiative",
+  "gi_row": 1,
+  "parent_name": "J/psi(1S)",
+  "data": 5.295736381759576e-05,
+  "data_err": 6.152488233454669e-06,
+  "quantity": "width"
+ },
+ {
+  "kind": "radiative",
+  "parent": {
+   "sector": "cc",
+   "key": "1^3S_1",
+   "real": "0",
+   "mass": 3096.900354542921
+  },
+  "daughters": [
+   {
+    "sector": "iso",
+    "key": "1^3F_4:q",
+    "reals": [
+     "0"
+    ],
+    "charge": null,
+    "mass": 2018.0,
+    "factor": 1.0,
+    "name": "f_4(2050)"
+   }
+  ],
+  "id": "M63",
+  "desc": "J/psi(1S) --> gamma f_4(2050)",
+  "cls": "radiative",
+  "gi_row": 0,
+  "parent_name": "J/psi(1S)",
+  "data": 0.00025002796021992516,
+  "data_err": 6.564370949791319e-05,
+  "quantity": "width"
+ },
+ {
+  "kind": "radiative",
+  "parent": {
+   "sector": "cc",
+   "key": "1^3P_0",
+   "real": "0",
+   "mass": 3415.497307177493
+  },
+  "daughters": [
+   {
+    "sector": "cc",
+    "key": "1^3S_1",
+    "reals": [
+     "0"
+    ],
+    "charge": null,
+    "mass": 3096.9,
+    "factor": 1.0,
+    "name": "J/psi(1S)"
+   }
+  ],
+  "id": "M64",
+  "desc": "chi_c0(1P) --> gamma J/psi(1S)",
+  "cls": "radiative",
+  "gi_row": 1,
+  "parent_name": "chi_c0(1P)",
+  "data": 0.16798420184934662,
+  "data_err": 0.011517105998271365,
+  "quantity": "width"
+ },
+ {
+  "kind": "two-photon",
+  "parent": {
+   "sector": "cc",
+   "key": "1^3P_0",
+   "real": "0",
+   "mass": 3415.497307177493
+  },
+  "daughters": [],
+  "id": "M65",
+  "desc": "chi_c0(1P) --> gamma gamma",
+  "cls": "two-photon",
+  "gi_row": 1,
+  "parent_name": "chi_c0(1P)",
+  "data": 0.002432829571937343,
+  "data_err": 0.00011227759701872284,
+  "quantity": "width"
+ },
+ {
+  "kind": "radiative",
+  "parent": {
+   "sector": "cc",
+   "key": "1^3P_1",
+   "real": "0",
+   "mass": 3510.66960108935
+  },
+  "daughters": [
+   {
+    "sector": "cc",
+    "key": "1^3S_1",
+    "reals": [
+     "0"
+    ],
+    "charge": null,
+    "mass": 3096.9,
+    "factor": 1.0,
+    "name": "J/psi(1S)"
+   }
+  ],
+  "id": "M66",
+  "desc": "chi_c1(1P) --> gamma J/psi(1S)",
+  "cls": "radiative",
+  "gi_row": 1,
+  "parent_name": "chi_c1(1P)",
+  "data": 0.2775583478845877,
+  "data_err": 0.01709428671771421,
+  "quantity": "width"
+ },
+ {
+  "kind": "radiative",
+  "parent": {
+   "sector": "cc",
+   "key": "1^3P_1",
+   "real": "0",
+   "mass": 3510.66960108935
+  },
+  "daughters": [
+   {
+    "sector": "ud",
+    "key": "1^3S_1",
+    "reals": [
+     "0"
+    ],
+    "charge": 0,
+    "mass": 775.3,
+    "factor": 1.0,
+    "name": "rho0"
+   }
+  ],
+  "id": "M67",
+  "desc": "chi_c1(1P) --> gamma rho0",
+  "cls": "radiative",
+  "gi_row": 0,
+  "parent_name": "chi_c1(1P)",
+  "data": 0.00017520261748719677,
+  "data_err": 1.659260316581846e-05,
+  "quantity": "width"
+ },
+ {
+  "kind": "radiative",
+  "parent": {
+   "sector": "cc",
+   "key": "1^3P_1",
+   "real": "0",
+   "mass": 3510.66960108935
+  },
+  "daughters": [
+   {
+    "sector": "iso",
+    "key": "1^3S_1:q",
+    "reals": [
+     "0"
+    ],
+    "charge": null,
+    "mass": 782.66,
+    "factor": 1.0,
+    "name": "omega"
+   }
+  ],
+  "id": "M68",
+  "desc": "chi_c1(1P) --> gamma omega",
+  "cls": "radiative",
+  "gi_row": 0,
+  "parent_name": "chi_c1(1P)",
+  "data": 5.480452315782586e-05,
+  "data_err": 7.0411322278311e-06,
+  "quantity": "width"
+ },
+ {
+  "kind": "radiative",
+  "parent": {
+   "sector": "cc",
+   "key": "1^3P_1",
+   "real": "0",
+   "mass": 3510.66960108935
+  },
+  "daughters": [
+   {
+    "sector": "iso",
+    "key": "1^3S_1:s",
+    "reals": [
+     "0"
+    ],
+    "charge": null,
+    "mass": 1019.46,
+    "factor": 1.0,
+    "name": "phi"
+   }
+  ],
+  "id": "M69",
+  "desc": "chi_c1(1P) --> gamma phi",
+  "cls": "radiative",
+  "gi_row": 0,
+  "parent_name": "chi_c1(1P)",
+  "data": 1.9753654051364028e-05,
+  "data_err": 4.4151512609691085e-06,
+  "quantity": "width"
+ },
+ {
+  "kind": "radiative",
+  "parent": {
+   "sector": "cc",
+   "key": "1^1P_1",
+   "real": "0",
+   "mass": 3525.36760067371
+  },
+  "daughters": [
+   {
+    "sector": "iso",
+    "key": "1^1S_0:q",
+    "reals": [
+     "0"
+    ],
+    "charge": null,
+    "mass": 547.86,
+    "factor": 1.0,
+    "name": "eta"
+   }
+  ],
+  "id": "M70",
+  "desc": "h_c(1P) --> gamma eta",
+  "cls": "radiative",
+  "gi_row": 0,
+  "parent_name": "h_c(1P)",
+  "data": 0.00029896739431402997,
+  "data_err": 0.00011759056562496707,
+  "quantity": "width"
+ },
+ {
+  "kind": "radiative",
+  "parent": {
+   "sector": "cc",
+   "key": "1^1P_1",
+   "real": "0",
+   "mass": 3525.36760067371
+  },
+  "daughters": [
+   {
+    "sector": "iso",
+    "key": "1^1S_0:s",
+    "reals": [
+     "0"
+    ],
+    "charge": null,
+    "mass": 957.78,
+    "factor": 1.0,
+    "name": "eta^'(958)"
+   }
+  ],
+  "id": "M71",
+  "desc": "h_c(1P) --> gamma eta^'(958)",
+  "cls": "radiative",
+  "gi_row": 0,
+  "parent_name": "h_c(1P)",
+  "data": 0.0011004248935502356,
+  "data_err": 0.000413551122123788,
+  "quantity": "width"
+ },
+ {
+  "kind": "radiative",
+  "parent": {
+   "sector": "cc",
+   "key": "1^1P_1",
+   "real": "0",
+   "mass": 3525.36760067371
+  },
+  "daughters": [
+   {
+    "sector": "cc",
+    "key": "1^1S_0",
+    "reals": [
+     "0"
+    ],
+    "charge": null,
+    "mass": 2984.1,
+    "factor": 1.0,
+    "name": "eta_c(1S)"
+   }
+  ],
+  "id": "M72",
+  "desc": "h_c(1P) --> gamma eta_c(1S)",
+  "cls": "radiative",
+  "gi_row": 0,
+  "parent_name": "h_c(1P)",
+  "data": 0.49765316306845436,
+  "data_err": 0.18435792120450586,
+  "quantity": "width"
+ },
+ {
+  "kind": "radiative",
+  "parent": {
+   "sector": "cc",
+   "key": "1^3P_2",
+   "real": "0",
+   "mass": 3556.168201191627
+  },
+  "daughters": [
+   {
+    "sector": "cc",
+    "key": "1^3S_1",
+    "reals": [
+     "0"
+    ],
+    "charge": null,
+    "mass": 3096.9,
+    "factor": 1.0,
+    "name": "J/psi(1S)"
+   }
+  ],
+  "id": "M73",
+  "desc": "chi_c2(1P) --> gamma J/psi(1S)",
+  "cls": "radiative",
+  "gi_row": 1,
+  "parent_name": "chi_c2(1P)",
+  "data": 0.36773970865663347,
+  "data_err": 0.022297879005897987,
+  "quantity": "width"
+ },
+ {
+  "kind": "two-photon",
+  "parent": {
+   "sector": "cc",
+   "key": "1^3P_2",
+   "real": "0",
+   "mass": 3556.168201191627
+  },
+  "daughters": [],
+  "id": "M74",
+  "desc": "chi_c2(1P) --> gamma gamma",
+  "cls": "two-photon",
+  "gi_row": 1,
+  "parent_name": "chi_c2(1P)",
+  "data": 0.0005593341495932979,
+  "data_err": 3.2611188485363165e-05,
+  "quantity": "width"
+ },
+ {
+  "kind": "two-photon",
+  "parent": {
+   "sector": "cc",
+   "key": "2^1S_0",
+   "real": "0",
+   "mass": 3637.762839740389
+  },
+  "daughters": [],
+  "id": "M75",
+  "desc": "eta_c(2S) --> gamma gamma",
+  "cls": "two-photon",
+  "gi_row": 1,
+  "parent_name": "eta_c(2S)",
+  "data": 0.002038374928173193,
+  "data_err": 0.0012630810351429084,
+  "quantity": "width"
+ },
+ {
+  "kind": "radiative",
+  "parent": {
+   "sector": "cc",
+   "key": "2^3S_1",
+   "real": "0",
+   "mass": 3686.097362258823
+  },
+  "daughters": [
+   {
+    "sector": "cc",
+    "key": "1^3P_0",
+    "reals": [
+     "0"
+    ],
+    "charge": null,
+    "mass": 3415.5,
+    "factor": 1.0,
+    "name": "chi_c0(1P)"
+   }
+  ],
+  "id": "M76",
+  "desc": "psi(2S) --> gamma chi_c0(1P)",
+  "cls": "radiative",
+  "gi_row": 1,
+  "parent_name": "psi(2S)",
+  "data": 0.029423360895958987,
+  "data_err": 0.0012013286421013272,
+  "quantity": "width"
+ },
+ {
+  "kind": "radiative",
+  "parent": {
+   "sector": "cc",
+   "key": "2^3S_1",
+   "real": "0",
+   "mass": 3686.097362258823
+  },
+  "daughters": [
+   {
+    "sector": "cc",
+    "key": "1^3P_1",
+    "reals": [
+     "0"
+    ],
+    "charge": null,
+    "mass": 3510.67,
+    "factor": 1.0,
+    "name": "chi_c1(1P)"
+   }
+  ],
+  "id": "M77",
+  "desc": "psi(2S) --> gamma chi_c1(1P)",
+  "cls": "radiative",
+  "gi_row": 1,
+  "parent_name": "psi(2S)",
+  "data": 0.028826695530009175,
+  "data_err": 0.0011788205853432408,
+  "quantity": "width"
+ },
+ {
+  "kind": "radiative",
+  "parent": {
+   "sector": "cc",
+   "key": "2^3S_1",
+   "real": "0",
+   "mass": 3686.097362258823
+  },
+  "daughters": [
+   {
+    "sector": "cc",
+    "key": "1^3P_2",
+    "reals": [
+     "0"
+    ],
+    "charge": null,
+    "mass": 3556.17,
+    "factor": 1.0,
+    "name": "chi_c2(1P)"
+   }
+  ],
+  "id": "M78",
+  "desc": "psi(2S) --> gamma chi_c2(1P)",
+  "cls": "radiative",
+  "gi_row": 1,
+  "parent_name": "psi(2S)",
+  "data": 0.028164519686344466,
+  "data_err": 0.0011037385103975475,
+  "quantity": "width"
+ },
+ {
+  "kind": "radiative",
+  "parent": {
+   "sector": "cc",
+   "key": "2^3S_1",
+   "real": "0",
+   "mass": 3686.097362258823
+  },
+  "daughters": [
+   {
+    "sector": "cc",
+    "key": "1^1S_0",
+    "reals": [
+     "0"
+    ],
+    "charge": null,
+    "mass": 2984.1,
+    "factor": 1.0,
+    "name": "eta_c(1S)"
+   }
+  ],
+  "id": "M79",
+  "desc": "psi(2S) --> gamma eta_c(1S)",
+  "cls": "radiative",
+  "gi_row": 1,
+  "parent_name": "psi(2S)",
+  "data": 0.0010573867418660905,
+  "data_err": 0.00014321764746808924,
+  "quantity": "width"
+ },
+ {
+  "kind": "radiative",
+  "parent": {
+   "sector": "cc",
+   "key": "2^3S_1",
+   "real": "0",
+   "mass": 3686.097362258823
+  },
+  "daughters": [
+   {
+    "sector": "cc",
+    "key": "2^1S_0",
+    "reals": [
+     "0"
+    ],
+    "charge": null,
+    "mass": 3637.8,
+    "factor": 1.0,
+    "name": "eta_c(2S)"
+   }
+  ],
+  "id": "M80",
+  "desc": "psi(2S) --> gamma eta_c(2S)",
+  "cls": "radiative",
+  "gi_row": 1,
+  "parent_name": "psi(2S)",
+  "data": 0.00015915116333494223,
+  "data_err": 9.230254251360023e-05,
+  "quantity": "width"
+ },
+ {
+  "kind": "radiative",
+  "parent": {
+   "sector": "cc",
+   "key": "2^3S_1",
+   "real": "0",
+   "mass": 3686.097362258823
+  },
+  "daughters": [
+   {
+    "sector": "iso",
+    "key": "1^1S_0:s",
+    "reals": [
+     "0"
+    ],
+    "charge": null,
+    "mass": 957.78,
+    "factor": 1.0,
+    "name": "eta^'(958)"
+   }
+  ],
+  "id": "M81",
+  "desc": "psi(2S) --> gamma eta^'(958)",
+  "cls": "radiative",
+  "gi_row": 0,
+  "parent_name": "psi(2S)",
+  "data": 3.6317440376561746e-05,
+  "data_err": 1.7085809710280742e-06,
+  "quantity": "width"
+ },
+ {
+  "kind": "radiative",
+  "parent": {
+   "sector": "cc",
+   "key": "2^3S_1",
+   "real": "0",
+   "mass": 3686.097362258823
+  },
+  "daughters": [
+   {
+    "sector": "iso",
+    "key": "1^3P_2:q",
+    "reals": [
+     "0"
+    ],
+    "charge": null,
+    "mass": 1275.4,
+    "factor": 1.0,
+    "name": "f_2(1270)"
+   }
+  ],
+  "id": "M82",
+  "desc": "psi(2S) --> gamma f_2(1270)",
+  "cls": "radiative",
+  "gi_row": 0,
+  "parent_name": "psi(2S)",
+  "data": 7.979494270797951e-05,
+  "data_err": 8.261275705200707e-06,
+  "quantity": "width"
+ },
+ {
+  "kind": "radiative",
+  "parent": {
+   "sector": "cc",
+   "key": "2^3S_1",
+   "real": "0",
+   "mass": 3686.097362258823
+  },
+  "daughters": [
+   {
+    "sector": "iso",
+    "key": "1^3P_2:s",
+    "reals": [
+     "0"
+    ],
+    "charge": null,
+    "mass": 1517.3,
+    "factor": 1.0,
+    "name": "f_2^'(1525)"
+   }
+  ],
+  "id": "M84",
+  "desc": "psi(2S) --> gamma f_2^'(1525)",
+  "cls": "radiative",
+  "gi_row": 0,
+  "parent_name": "psi(2S)",
+  "data": 9.550275011687492e-06,
+  "data_err": 2.241907881247346e-06,
+  "quantity": "width"
+ },
+ {
+  "kind": "radiative",
+  "parent": {
+   "sector": "cc",
+   "key": "2^3S_1",
+   "real": "0",
+   "mass": 3686.097362258823
+  },
+  "daughters": [
+   {
+    "sector": "iso",
+    "key": "1^1S_0:q",
+    "reals": [
+     "0"
+    ],
+    "charge": null,
+    "mass": 547.86,
+    "factor": 1.0,
+    "name": "eta"
+   }
+  ],
+  "id": "M85",
+  "desc": "psi(2S) --> gamma eta",
+  "cls": "radiative",
+  "gi_row": 0,
+  "parent_name": "psi(2S)",
+  "data": 2.680550036954274e-07,
+  "data_err": 5.1922943019018265e-08,
+  "quantity": "width"
+ },
+ {
+  "kind": "radiative",
+  "parent": {
+   "sector": "cc",
+   "key": "1^3D_1",
+   "real": "0",
+   "mass": 3773.677104636411
+  },
+  "daughters": [
+   {
+    "sector": "cc",
+    "key": "1^3P_1",
+    "reals": [
+     "0"
+    ],
+    "charge": null,
+    "mass": 3510.67,
+    "factor": 1.0,
+    "name": "chi_c1()"
+   }
+  ],
+  "id": "M86",
+  "desc": "psi(3770) --> gamma chi_c1()",
+  "cls": "radiative",
+  "gi_row": 0,
+  "parent_name": "psi(3770)",
+  "data": 0.06773377461040021,
+  "data_err": 0.006715868278875486,
+  "quantity": "width"
+ },
+ {
+  "kind": "radiative",
+  "parent": {
+   "sector": "cc",
+   "key": "1^3D_1",
+   "real": "0",
+   "mass": 3773.677104636411
+  },
+  "daughters": [
+   {
+    "sector": "cc",
+    "key": "1^3P_0",
+    "reals": [
+     "0"
+    ],
+    "charge": null,
+    "mass": 3415.5,
+    "factor": 1.0,
+    "name": "chi_c0()"
+   }
+  ],
+  "id": "M87",
+  "desc": "psi(3770) --> gamma chi_c0()",
+  "cls": "radiative",
+  "gi_row": 0,
+  "parent_name": "psi(3770)",
+  "data": 0.1921566424806077,
+  "data_err": 0.016967178722722468,
+  "quantity": "width"
+ },
+ {
+  "kind": "radiative",
+  "parent": {
+   "sector": "cc",
+   "key": "2^3P_1",
+   "real": "0",
+   "mass": 3871.63728332748
+  },
+  "daughters": [
+   {
+    "sector": "cc",
+    "key": "1^3S_1",
+    "reals": [
+     "0"
+    ],
+    "charge": null,
+    "mass": 3096.9,
+    "factor": 1.0,
+    "name": "J/psi"
+   }
+  ],
+  "id": "M88",
+  "desc": "chi_c1(3872) --> gamma J/psi",
+  "cls": "radiative",
+  "gi_row": 0,
+  "parent_name": "chi_c1(3872)",
+  "data": 0.011455328764497556,
+  "data_err": 0.0051307214827435305,
+  "quantity": "width"
+ },
+ {
+  "kind": "radiative",
+  "parent": {
+   "sector": "bb",
+   "key": "1^3S_1",
+   "real": "0",
+   "mass": 9460.399964216766
+  },
+  "daughters": [
+   {
+    "sector": "iso",
+    "key": "1^3P_2:s",
+    "reals": [
+     "0"
+    ],
+    "charge": null,
+    "mass": 1517.3,
+    "factor": 1.0,
+    "name": "f_2^'(1525)"
+   }
+  ],
+  "id": "M89",
+  "desc": "Upsilon(1S) --> gamma f_2^'(1525)",
+  "cls": "radiative",
+  "gi_row": 1,
+  "parent_name": "Upsilon(1S)",
+  "data": 1.555271277162512e-06,
+  "data_err": 3.268117918436892e-07,
+  "quantity": "width"
+ },
+ {
+  "kind": "radiative",
+  "parent": {
+   "sector": "bb",
+   "key": "1^3S_1",
+   "real": "0",
+   "mass": 9460.399964216766
+  },
+  "daughters": [
+   {
+    "sector": "iso",
+    "key": "1^3P_2:q",
+    "reals": [
+     "0"
+    ],
+    "charge": null,
+    "mass": 1275.4,
+    "factor": 1.0,
+    "name": "f_2(1270)"
+   }
+  ],
+  "id": "M90",
+  "desc": "Upsilon(1S) --> gamma f_2(1270)",
+  "cls": "radiative",
+  "gi_row": 1,
+  "parent_name": "Upsilon(1S)",
+  "data": 5.473636418988365e-06,
+  "data_err": 3.446139858530758e-07,
+  "quantity": "width"
+ },
+ {
+  "kind": "radiative",
+  "parent": {
+   "sector": "bb",
+   "key": "1^3S_1",
+   "real": "0",
+   "mass": 9460.399964216766
+  },
+  "daughters": [
+   {
+    "sector": "cc",
+    "key": "1^3P_1",
+    "reals": [
+     "0"
+    ],
+    "charge": null,
+    "mass": 3510.67,
+    "factor": 1.0,
+    "name": "chi_c1()"
+   }
+  ],
+  "id": "M91",
+  "desc": "Upsilon(1S) --> gamma chi_c1()",
+  "cls": "radiative",
+  "gi_row": 0,
+  "parent_name": "Upsilon(1S)",
+  "data": 2.53894e-06,
+  "data_err": 1.1632546320976516e-06,
+  "quantity": "width"
+ },
+ {
+  "kind": "radiative",
+  "parent": {
+   "sector": "bb",
+   "key": "2^3S_1",
+   "real": "0",
+   "mass": 10023.4
+  },
+  "daughters": [
+   {
+    "sector": "bb",
+    "key": "1^3P_1",
+    "reals": [
+     "0"
+    ],
+    "charge": null,
+    "mass": 9892.78,
+    "factor": 1.0,
+    "name": "chi_b1(1P)"
+   }
+  ],
+  "id": "M92",
+  "desc": "Upsilon(2S) --> gamma chi_b1(1P)",
+  "cls": "radiative",
+  "gi_row": 1,
+  "parent_name": "Upsilon(2S)",
+  "data": 0.0022033652010144352,
+  "data_err": 0.0002145141671715031,
+  "quantity": "width"
+ },
+ {
+  "kind": "radiative",
+  "parent": {
+   "sector": "bb",
+   "key": "2^3S_1",
+   "real": "0",
+   "mass": 10023.4
+  },
+  "daughters": [
+   {
+    "sector": "bb",
+    "key": "1^3P_2",
+    "reals": [
+     "0"
+    ],
+    "charge": null,
+    "mass": 9912.21,
+    "factor": 1.0,
+    "name": "chi_b2(1P)"
+   }
+  ],
+  "id": "M93",
+  "desc": "Upsilon(2S) --> gamma chi_b2(1P)",
+  "cls": "radiative",
+  "gi_row": 1,
+  "parent_name": "Upsilon(2S)",
+  "data": 0.002287388577935664,
+  "data_err": 0.0002182713294460486,
+  "quantity": "width"
+ },
+ {
+  "kind": "radiative",
+  "parent": {
+   "sector": "bb",
+   "key": "2^3S_1",
+   "real": "0",
+   "mass": 10023.4
+  },
+  "daughters": [
+   {
+    "sector": "bb",
+    "key": "1^3P_0",
+    "reals": [
+     "0"
+    ],
+    "charge": null,
+    "mass": 9859.44,
+    "factor": 1.0,
+    "name": "chi_b0(1P)"
+   }
+  ],
+  "id": "M94",
+  "desc": "Upsilon(2S) --> gamma chi_b0(1P)",
+  "cls": "radiative",
+  "gi_row": 1,
+  "parent_name": "Upsilon(2S)",
+  "data": 0.0011999673754121613,
+  "data_err": 0.00015628246622703698,
+  "quantity": "width"
+ },
+ {
+  "kind": "radiative",
+  "parent": {
+   "sector": "bb",
+   "key": "2^3S_1",
+   "real": "0",
+   "mass": 10023.4
+  },
+  "daughters": [
+   {
+    "sector": "bb",
+    "key": "1^1S_0",
+    "reals": [
+     "0"
+    ],
+    "charge": null,
+    "mass": 9398.7,
+    "factor": 1.0,
+    "name": "eta_b(1S)"
+   }
+  ],
+  "id": "M95",
+  "desc": "Upsilon(2S) --> gamma eta_b(1S)",
+  "cls": "radiative",
+  "gi_row": 1,
+  "parent_name": "Upsilon(2S)",
+  "data": 1.760143181643953e-05,
+  "data_err": 3.51958704678481e-06,
+  "quantity": "width"
+ },
+ {
+  "kind": "radiative",
+  "parent": {
+   "sector": "bb",
+   "key": "3^3S_1",
+   "real": "0",
+   "mass": 10355.1
+  },
+  "daughters": [
+   {
+    "sector": "bb",
+    "key": "2^3P_2",
+    "reals": [
+     "0"
+    ],
+    "charge": null,
+    "mass": 10268.65,
+    "factor": 1.0,
+    "name": "chi_b2(2P)"
+   }
+  ],
+  "id": "M96",
+  "desc": "Upsilon(3S) --> gamma chi_b2(2P)",
+  "cls": "radiative",
+  "gi_row": 1,
+  "parent_name": "Upsilon(3S)",
+  "data": 0.0026638991042068232,
+  "data_err": 0.000402080292425972,
+  "quantity": "width"
+ },
+ {
+  "kind": "radiative",
+  "parent": {
+   "sector": "bb",
+   "key": "3^3S_1",
+   "real": "0",
+   "mass": 10355.1
+  },
+  "daughters": [
+   {
+    "sector": "bb",
+    "key": "2^3P_1",
+    "reals": [
+     "0"
+    ],
+    "charge": null,
+    "mass": 10255.46,
+    "factor": 1.0,
+    "name": "chi_b1(2P)"
+   }
+  ],
+  "id": "M97",
+  "desc": "Upsilon(3S) --> gamma chi_b1(2P)",
+  "cls": "radiative",
+  "gi_row": 1,
+  "parent_name": "Upsilon(3S)",
+  "data": 0.002562761290275205,
+  "data_err": 0.00033078402926974855,
+  "quantity": "width"
+ },
+ {
+  "kind": "radiative",
+  "parent": {
+   "sector": "bb",
+   "key": "3^3S_1",
+   "real": "0",
+   "mass": 10355.1
+  },
+  "daughters": [
+   {
+    "sector": "bb",
+    "key": "2^3P_0",
+    "reals": [
+     "0"
+    ],
+    "charge": null,
+    "mass": 10232.5,
+    "factor": 1.0,
+    "name": "chi_b0(2P)"
+   }
+  ],
+  "id": "M98",
+  "desc": "Upsilon(3S) --> gamma chi_b0(2P)",
+  "cls": "radiative",
+  "gi_row": 1,
+  "parent_name": "Upsilon(3S)",
+  "data": 0.0011940852093023256,
+  "data_err": 0.00015752482434291812,
+  "quantity": "width"
+ },
+ {
+  "kind": "radiative",
+  "parent": {
+   "sector": "bb",
+   "key": "3^3S_1",
+   "real": "0",
+   "mass": 10355.1
+  },
+  "daughters": [
+   {
+    "sector": "bb",
+    "key": "1^3P_2",
+    "reals": [
+     "0"
+    ],
+    "charge": null,
+    "mass": 9912.21,
+    "factor": 1.0,
+    "name": "chi_b2(1P)"
+   }
+  ],
+  "id": "M99",
+  "desc": "Upsilon(3S) --> gamma chi_b2(1P)",
+  "cls": "radiative",
+  "gi_row": 1,
+  "parent_name": "Upsilon(3S)",
+  "data": 0.0002031477550272067,
+  "data_err": 2.8230685078235656e-05,
+  "quantity": "width"
+ },
+ {
+  "kind": "radiative",
+  "parent": {
+   "sector": "bb",
+   "key": "3^3S_1",
+   "real": "0",
+   "mass": 10355.1
+  },
+  "daughters": [
+   {
+    "sector": "bb",
+    "key": "1^3P_1",
+    "reals": [
+     "0"
+    ],
+    "charge": null,
+    "mass": 9892.78,
+    "factor": 1.0,
+    "name": "chi_b1(1P)"
+   }
+  ],
+  "id": "M100",
+  "desc": "Upsilon(3S) --> gamma chi_b1(1P)",
+  "cls": "radiative",
+  "gi_row": 1,
+  "parent_name": "Upsilon(3S)",
+  "data": 1.846616702469588e-05,
+  "data_err": 9.956766210697668e-06,
+  "quantity": "width"
+ },
+ {
+  "kind": "radiative",
+  "parent": {
+   "sector": "bb",
+   "key": "3^3S_1",
+   "real": "0",
+   "mass": 10355.1
+  },
+  "daughters": [
+   {
+    "sector": "bb",
+    "key": "1^3P_0",
+    "reals": [
+     "0"
+    ],
+    "charge": null,
+    "mass": 9859.44,
+    "factor": 1.0,
+    "name": "chi_b0(1P)"
+   }
+  ],
+  "id": "M101",
+  "desc": "Upsilon(3S) --> gamma chi_b0(1P)",
+  "cls": "radiative",
+  "gi_row": 1,
+  "parent_name": "Upsilon(3S)",
+  "data": 5.5760470588235305e-05,
+  "data_err": 9.80858493867158e-06,
+  "quantity": "width"
+ },
+ {
+  "kind": "radiative",
+  "parent": {
+   "sector": "bb",
+   "key": "3^3S_1",
+   "real": "0",
+   "mass": 10355.1
+  },
+  "daughters": [
+   {
+    "sector": "bb",
+    "key": "1^1S_0",
+    "reals": [
+     "0"
+    ],
+    "charge": null,
+    "mass": 9398.7,
+    "factor": 1.0,
+    "name": "eta_b(1S)"
+   }
+  ],
+  "id": "M102",
+  "desc": "Upsilon(3S) --> gamma eta_b(1S)",
+  "cls": "radiative",
+  "gi_row": 1,
+  "parent_name": "Upsilon(3S)",
+  "data": 1.0268202166064982e-05,
+  "data_err": 1.765027164989534e-06,
+  "quantity": "width"
+ },
+ {
+  "kind": "strong",
+  "parent": {
+   "sector": "K",
+   "key": "1^3S_1",
+   "real": "+",
+   "mass": 891.88
+  },
+  "daughters": [
+   {
+    "sector": "K",
+    "key": "1^1S_0",
+    "reals": [
+     "+",
+     "0"
+    ],
+    "charge": null,
+    "mass": 493.677,
+    "factor": 1.0,
+    "name": "K"
+   },
+   {
+    "sector": "ud",
+    "key": "1^1S_0",
+    "reals": [
+     "+",
+     "0",
+     "-"
+    ],
+    "charge": null,
+    "mass": 139.57039,
+    "factor": 1.0,
+    "name": "pi"
+   }
+  ],
+  "id": "M103",
+  "desc": "K^*(892) --> K pi",
+  "cls": "strong",
+  "gi_row": 0,
+  "parent_name": "K^*(892)",
+  "data": 48.46220245736426,
+  "data_err": 1.189202181804293,
+  "quantity": "width"
+ },
+ {
+  "kind": "radiative",
+  "parent": {
+   "sector": "K",
+   "key": "1^3S_1",
+   "real": "0",
+   "mass": 891.88
+  },
+  "daughters": [
+   {
+    "sector": "K",
+    "key": "1^1S_0",
+    "reals": [
+     "0"
+    ],
+    "charge": 0,
+    "mass": 497.611,
+    "factor": 1.0,
+    "name": "K0"
+   }
+  ],
+  "id": "M104",
+  "desc": "K^*(892) --> K0 gamma",
+  "cls": "radiative",
+  "gi_row": 1,
+  "parent_name": "K^*(892)",
+  "data": 0.11993413072102092,
+  "data_err": 0.010682506668366891,
+  "quantity": "width"
+ },
+ {
+  "kind": "radiative",
+  "parent": {
+   "sector": "K",
+   "key": "1^3S_1",
+   "real": "+",
+   "mass": 891.88
+  },
+  "daughters": [
+   {
+    "sector": "K",
+    "key": "1^1S_0",
+    "reals": [
+     "+"
+    ],
+    "charge": 1,
+    "mass": 493.677,
+    "factor": 1.0,
+    "name": "K+-"
+   }
+  ],
+  "id": "M105",
+  "desc": "K^*(892) --> K+- gamma",
+  "cls": "radiative",
+  "gi_row": 1,
+  "parent_name": "K^*(892)",
+  "data": 0.05048630136986303,
+  "data_err": 0.004875764223575703,
+  "quantity": "width"
+ },
+ {
+  "kind": "strong",
+  "parent": {
+   "sector": "K",
+   "key": "1^1P_1",
+   "real": "+",
+   "mass": 1255.765763305702
+  },
+  "daughters": [
+   {
+    "sector": "K",
+    "key": "1^1S_0",
+    "reals": [
+     "+",
+     "0"
+    ],
+    "charge": null,
+    "mass": 493.677,
+    "factor": 1.0,
+    "name": "K"
+   },
+   {
+    "sector": "ud",
+    "key": "1^3S_1",
+    "reals": [
+     "+",
+     "0",
+     "-"
+    ],
+    "charge": null,
+    "mass": 775.3,
+    "factor": 1.0,
+    "name": "rho"
+   }
+  ],
+  "id": "M106",
+  "desc": "K_1(1270) --> K rho",
+  "cls": "strong",
+  "gi_row": 1,
+  "parent_name": "K_1(1270)",
+  "data": 47.85458316922946,
+  "data_err": 12.628538890136856,
+  "quantity": "width"
+ },
+ {
+  "kind": "strong",
+  "parent": {
+   "sector": "K",
+   "key": "1^1P_1",
+   "real": "+",
+   "mass": 1255.765763305702
+  },
+  "daughters": [
+   {
+    "sector": "K",
+    "key": "2^3P_0",
+    "reals": [
+     "+",
+     "0",
+     "-",
+     "0bar"
+    ],
+    "charge": null,
+    "mass": 1425.0,
+    "factor": 1.0,
+    "name": "K_0^*(1430)"
+   },
+   {
+    "sector": "ud",
+    "key": "1^1S_0",
+    "reals": [
+     "+",
+     "0",
+     "-"
+    ],
+    "charge": null,
+    "mass": 139.57039,
+    "factor": 1.0,
+    "name": "pi"
+   }
+  ],
+  "id": "M107",
+  "desc": "K_1(1270) --> K_0^*(1430) pi",
+  "cls": "strong",
+  "gi_row": 1,
+  "parent_name": "K_1(1270)",
+  "data": 12.693282149712095,
+  "data_err": 7.434578283195261,
+  "quantity": "width"
+ },
+ {
+  "kind": "strong",
+  "parent": {
+   "sector": "K",
+   "key": "1^1P_1",
+   "real": "+",
+   "mass": 1255.765763305702
+  },
+  "daughters": [
+   {
+    "sector": "K",
+    "key": "1^3S_1",
+    "reals": [
+     "+",
+     "0",
+     "-",
+     "0bar"
+    ],
+    "charge": null,
+    "mass": 891.88,
+    "factor": 1.0,
+    "name": "K^*(892)"
+   },
+   {
+    "sector": "ud",
+    "key": "1^1S_0",
+    "reals": [
+     "+",
+     "0",
+     "-"
+    ],
+    "charge": null,
+    "mass": 139.57039,
+    "factor": 1.0,
+    "name": "pi"
+   }
+  ],
+  "id": "M108",
+  "desc": "K_1(1270) --> K^*(892) pi",
+  "cls": "strong",
+  "gi_row": 1,
+  "parent_name": "K_1(1270)",
+  "data": 16.21038039503595,
+  "data_err": 4.905638814437051,
+  "quantity": "width"
+ },
+ {
+  "kind": "strong",
+  "parent": {
+   "sector": "K",
+   "key": "1^1P_1",
+   "real": "+",
+   "mass": 1255.765763305702
+  },
+  "daughters": [
+   {
+    "sector": "K",
+    "key": "1^1S_0",
+    "reals": [
+     "+",
+     "0"
+    ],
+    "charge": null,
+    "mass": 493.677,
+    "factor": 1.0,
+    "name": "K"
+   },
+   {
+    "sector": "iso",
+    "key": "1^3S_1:q",
+    "reals": [
+     "0"
+    ],
+    "charge": null,
+    "mass": 782.66,
+    "factor": 1.0,
+    "name": "omega"
+   }
+  ],
+  "id": "M109",
+  "desc": "K_1(1270) --> K omega",
+  "cls": "strong",
+  "gi_row": 1,
+  "parent_name": "K_1(1270)",
+  "data": 8.656796473181485,
+  "data_err": 2.7228556361733744,
+  "quantity": "width"
+ },
+ {
+  "kind": "strong",
+  "parent": {
+   "sector": "K",
+   "key": "1^1P_1",
+   "real": "+",
+   "mass": 1255.765763305702
+  },
+  "daughters": [
+   {
+    "sector": "K",
+    "key": "1^1S_0",
+    "reals": [
+     "+",
+     "0"
+    ],
+    "charge": null,
+    "mass": 493.677,
+    "factor": 1.0,
+    "name": "K"
+   },
+   {
+    "sector": "iso",
+    "key": "2^3P_0:q",
+    "reals": [
+     "0"
+    ],
+    "charge": null,
+    "mass": 1350.0,
+    "factor": 1.0,
+    "name": "f_0(1370)"
+   }
+  ],
+  "id": "M110",
+  "desc": "K_1(1270) --> K f_0(1370)",
+  "cls": "strong",
+  "gi_row": 1,
+  "parent_name": "K_1(1270)",
+  "data": 2.6999999999999997,
+  "data_err": 1.8973665961010278,
+  "quantity": "width"
+ },
+ {
+  "kind": "strong",
+  "parent": {
+   "sector": "K",
+   "key": "1^3P_1",
+   "real": "+",
+   "mass": 1402.516791473017
+  },
+  "daughters": [
+   {
+    "sector": "K",
+    "key": "1^3S_1",
+    "reals": [
+     "+",
+     "0",
+     "-",
+     "0bar"
+    ],
+    "charge": null,
+    "mass": 891.88,
+    "factor": 1.0,
+    "name": "K^*(892)"
+   },
+   {
+    "sector": "ud",
+    "key": "1^1S_0",
+    "reals": [
+     "+",
+     "0",
+     "-"
+    ],
+    "charge": null,
+    "mass": 139.57039,
+    "factor": 1.0,
+    "name": "pi"
+   }
+  ],
+  "id": "M111",
+  "desc": "K_1(1400) --> K^*(892) pi",
+  "cls": "strong",
+  "gi_row": 1,
+  "parent_name": "K_1(1400)",
+  "data": 163.44859820430943,
+  "data_err": 15.788043467171178,
+  "quantity": "width"
+ },
+ {
+  "kind": "strong",
+  "parent": {
+   "sector": "K",
+   "key": "1^3P_1",
+   "real": "+",
+   "mass": 1402.516791473017
+  },
+  "daughters": [
+   {
+    "sector": "K",
+    "key": "1^1S_0",
+    "reals": [
+     "+",
+     "0"
+    ],
+    "charge": null,
+    "mass": 493.677,
+    "factor": 1.0,
+    "name": "K"
+   },
+   {
+    "sector": "ud",
+    "key": "1^3S_1",
+    "reals": [
+     "+",
+     "0",
+     "-"
+    ],
+    "charge": null,
+    "mass": 775.3,
+    "factor": 1.0,
+    "name": "rho"
+   }
+  ],
+  "id": "M112",
+  "desc": "K_1(1400) --> K rho",
+  "cls": "strong",
+  "gi_row": 1,
+  "parent_name": "K_1(1400)",
+  "data": 5.21644462354179,
+  "data_err": 5.230135548154645,
+  "quantity": "width"
+ },
+ {
+  "kind": "strong",
+  "parent": {
+   "sector": "K",
+   "key": "1^3P_1",
+   "real": "+",
+   "mass": 1402.516791473017
+  },
+  "daughters": [
+   {
+    "sector": "K",
+    "key": "1^1S_0",
+    "reals": [
+     "+",
+     "0"
+    ],
+    "charge": null,
+    "mass": 493.677,
+    "factor": 1.0,
+    "name": "K"
+   },
+   {
+    "sector": "iso",
+    "key": "2^3P_0:q",
+    "reals": [
+     "0"
+    ],
+    "charge": null,
+    "mass": 1350.0,
+    "factor": 1.0,
+    "name": "f_0(1370)"
+   }
+  ],
+  "id": "M113",
+  "desc": "K_1(1400) --> K f_0(1370)",
+  "cls": "strong",
+  "gi_row": 1,
+  "parent_name": "K_1(1400)",
+  "data": 3.4776297490278605,
+  "data_err": 3.4867570321030974,
+  "quantity": "width"
+ },
+ {
+  "kind": "strong",
+  "parent": {
+   "sector": "K",
+   "key": "1^3P_1",
+   "real": "+",
+   "mass": 1402.516791473017
+  },
+  "daughters": [
+   {
+    "sector": "K",
+    "key": "1^1S_0",
+    "reals": [
+     "+",
+     "0"
+    ],
+    "charge": null,
+    "mass": 493.677,
+    "factor": 1.0,
+    "name": "K"
+   },
+   {
+    "sector": "iso",
+    "key": "1^3S_1:q",
+    "reals": [
+     "0"
+    ],
+    "charge": null,
+    "mass": 782.66,
+    "factor": 1.0,
+    "name": "omega"
+   }
+  ],
+  "id": "M114",
+  "desc": "K_1(1400) --> K omega",
+  "cls": "strong",
+  "gi_row": 1,
+  "parent_name": "K_1(1400)",
+  "data": 1.7388148745139302,
+  "data_err": 1.7433785160515487,
+  "quantity": "width"
+ },
+ {
+  "kind": "strong",
+  "parent": {
+   "sector": "K",
+   "key": "2^3S_1",
+   "real": "+",
+   "mass": 1413.732912723449
+  },
+  "daughters": [
+   {
+    "sector": "K",
+    "key": "1^1S_0",
+    "reals": [
+     "+",
+     "0"
+    ],
+    "charge": null,
+    "mass": 493.677,
+    "factor": 1.0,
+    "name": "K"
+   },
+   {
+    "sector": "ud",
+    "key": "1^1S_0",
+    "reals": [
+     "+",
+     "0",
+     "-"
+    ],
+    "charge": null,
+    "mass": 139.57039,
+    "factor": 1.0,
+    "name": "pi"
+   }
+  ],
+  "id": "M115",
+  "desc": "K^*(1410) --> K pi",
+  "cls": "strong",
+  "gi_row": 0,
+  "parent_name": "K^*(1410)",
+  "data": 15.29929102844639,
+  "data_err": 3.2869556823222856,
+  "quantity": "width"
+ },
+ {
+  "kind": "strong",
+  "parent": {
+   "sector": "K",
+   "key": "2^3P_0",
+   "real": "+",
+   "mass": 1425.0
+  },
+  "daughters": [
+   {
+    "sector": "K",
+    "key": "1^1S_0",
+    "reals": [
+     "+",
+     "0"
+    ],
+    "charge": null,
+    "mass": 493.677,
+    "factor": 1.0,
+    "name": "K"
+   },
+   {
+    "sector": "ud",
+    "key": "1^1S_0",
+    "reals": [
+     "+",
+     "0",
+     "-"
+    ],
+    "charge": null,
+    "mass": 139.57039,
+    "factor": 1.0,
+    "name": "pi"
+   }
+  ],
+  "id": "M116",
+  "desc": "K_0^*(1430) --> K pi",
+  "cls": "strong",
+  "gi_row": 1,
+  "parent_name": "K_0^*(1430)",
+  "data": 251.10000000000002,
+  "data_err": 79.00942981695287,
+  "quantity": "width"
+ },
+ {
+  "kind": "strong",
+  "parent": {
+   "sector": "K",
+   "key": "2^3P_0",
+   "real": "+",
+   "mass": 1425.0
+  },
+  "daughters": [
+   {
+    "sector": "K",
+    "key": "1^1S_0",
+    "reals": [
+     "+",
+     "0"
+    ],
+    "charge": null,
+    "mass": 493.677,
+    "factor": 1.0,
+    "name": "K"
+   },
+   {
+    "sector": "iso",
+    "key": "1^1S_0:q",
+    "reals": [
+     "0"
+    ],
+    "charge": null,
+    "mass": 547.86,
+    "factor": 1.0,
+    "name": "eta"
+   }
+  ],
+  "id": "M117",
+  "desc": "K_0^*(1430) --> K eta",
+  "cls": "strong",
+  "gi_row": 1,
+  "parent_name": "K_0^*(1430)",
+  "data": 23.1012,
+  "data_err": 10.68086395594024,
+  "quantity": "width"
+ },
+ {
+  "kind": "strong",
+  "parent": {
+   "sector": "K",
+   "key": "1^3P_2",
+   "real": "+",
+   "mass": 1427.3
+  },
+  "daughters": [
+   {
+    "sector": "K",
+    "key": "1^1S_0",
+    "reals": [
+     "+",
+     "0"
+    ],
+    "charge": null,
+    "mass": 493.677,
+    "factor": 1.0,
+    "name": "K"
+   },
+   {
+    "sector": "ud",
+    "key": "1^1S_0",
+    "reals": [
+     "+",
+     "0",
+     "-"
+    ],
+    "charge": null,
+    "mass": 139.57039,
+    "factor": 1.0,
+    "name": "pi"
+   }
+  ],
+  "id": "M118",
+  "desc": "K_2^*(1430) --> K pi",
+  "cls": "strong",
+  "gi_row": 1,
+  "parent_name": "K_2^*(1430)",
+  "data": 49.88583804526497,
+  "data_err": 1.6321358224221894,
+  "quantity": "width"
+ },
+ {
+  "kind": "strong",
+  "parent": {
+   "sector": "K",
+   "key": "1^3P_2",
+   "real": "+",
+   "mass": 1427.3
+  },
+  "daughters": [
+   {
+    "sector": "K",
+    "key": "1^3S_1",
+    "reals": [
+     "+",
+     "0",
+     "-",
+     "0bar"
+    ],
+    "charge": null,
+    "mass": 891.88,
+    "factor": 1.0,
+    "name": "K^*(892)"
+   },
+   {
+    "sector": "ud",
+    "key": "1^1S_0",
+    "reals": [
+     "+",
+     "0",
+     "-"
+    ],
+    "charge": null,
+    "mass": 139.57039,
+    "factor": 1.0,
+    "name": "pi"
+   }
+  ],
+  "id": "M119",
+  "desc": "K_2^*(1430) --> K^*(892) pi",
+  "cls": "strong",
+  "gi_row": 1,
+  "parent_name": "K_2^*(1430)",
+  "data": 24.721934750624246,
+  "data_err": 1.6046450383563418,
+  "quantity": "width"
+ },
+ {
+  "kind": "strong",
+  "parent": {
+   "sector": "K",
+   "key": "1^3P_2",
+   "real": "+",
+   "mass": 1427.3
+  },
+  "daughters": [
+   {
+    "sector": "K",
+    "key": "1^1S_0",
+    "reals": [
+     "+",
+     "0"
+    ],
+    "charge": null,
+    "mass": 493.677,
+    "factor": 1.0,
+    "name": "K"
+   },
+   {
+    "sector": "ud",
+    "key": "1^3S_1",
+    "reals": [
+     "+",
+     "0",
+     "-"
+    ],
+    "charge": null,
+    "mass": 775.3,
+    "factor": 1.0,
+    "name": "rho"
+   }
+  ],
+  "id": "M120",
+  "desc": "K_2^*(1430) --> K rho",
+  "cls": "strong",
+  "gi_row": 1,
+  "parent_name": "K_2^*(1430)",
+  "data": 8.663357906583181,
+  "data_err": 0.8129231060882723,
+  "quantity": "width"
+ },
+ {
+  "kind": "strong",
+  "parent": {
+   "sector": "K",
+   "key": "1^3P_2",
+   "real": "+",
+   "mass": 1427.3
+  },
+  "daughters": [
+   {
+    "sector": "K",
+    "key": "1^1S_0",
+    "reals": [
+     "+",
+     "0"
+    ],
+    "charge": null,
+    "mass": 493.677,
+    "factor": 1.0,
+    "name": "K"
+   },
+   {
+    "sector": "iso",
+    "key": "1^3S_1:q",
+    "reals": [
+     "0"
+    ],
+    "charge": null,
+    "mass": 782.66,
+    "factor": 1.0,
+    "name": "omega"
+   }
+  ],
+  "id": "M121",
+  "desc": "K_2^*(1430) --> K omega",
+  "cls": "strong",
+  "gi_row": 1,
+  "parent_name": "K_2^*(1430)",
+  "data": 2.923606950468267,
+  "data_err": 0.8390379968271239,
+  "quantity": "width"
+ },
+ {
+  "kind": "radiative",
+  "parent": {
+   "sector": "K",
+   "key": "1^3P_2",
+   "real": "+",
+   "mass": 1427.3
+  },
+  "daughters": [
+   {
+    "sector": "K",
+    "key": "1^1S_0",
+    "reals": [
+     "+"
+    ],
+    "charge": 1,
+    "mass": 493.677,
+    "factor": 1.0,
+    "name": "K+"
+   }
+  ],
+  "id": "M122",
+  "desc": "K_2^*(1430) --> K+ gamma",
+  "cls": "radiative",
+  "gi_row": 1,
+  "parent_name": "K_2^*(1430)",
+  "data": 0.24056168303547795,
+  "data_err": 0.050105427343807435,
+  "quantity": "width"
+ },
+ {
+  "kind": "strong",
+  "parent": {
+   "sector": "K",
+   "key": "1^3P_2",
+   "real": "+",
+   "mass": 1427.3
+  },
+  "daughters": [
+   {
+    "sector": "K",
+    "key": "1^1S_0",
+    "reals": [
+     "+",
+     "0"
+    ],
+    "charge": null,
+    "mass": 493.677,
+    "factor": 1.0,
+    "name": "K"
+   },
+   {
+    "sector": "iso",
+    "key": "1^1S_0:q",
+    "reals": [
+     "0"
+    ],
+    "charge": null,
+    "mass": 547.86,
+    "factor": 1.0,
+    "name": "eta"
+   }
+  ],
+  "id": "M123",
+  "desc": "K_2^*(1430) --> K eta",
+  "cls": "strong",
+  "gi_row": 1,
+  "parent_name": "K_2^*(1430)",
+  "data": 0.14794961762349548,
+  "data_err": 0.21931504412237432,
+  "quantity": "width"
+ },
+ {
+  "kind": "strong",
+  "parent": {
+   "sector": "K",
+   "key": "1^3D_1",
+   "real": "+",
+   "mass": 1717.577132197535
+  },
+  "daughters": [
+   {
+    "sector": "K",
+    "key": "1^1S_0",
+    "reals": [
+     "+",
+     "0"
+    ],
+    "charge": null,
+    "mass": 493.677,
+    "factor": 1.0,
+    "name": "K"
+   },
+   {
+    "sector": "ud",
+    "key": "1^1S_0",
+    "reals": [
+     "+",
+     "0",
+     "-"
+    ],
+    "charge": null,
+    "mass": 139.57039,
+    "factor": 1.0,
+    "name": "pi"
+   }
+  ],
+  "id": "M124",
+  "desc": "K^*(1680) --> K pi",
+  "cls": "strong",
+  "gi_row": 1,
+  "parent_name": "K^*(1680)",
+  "data": 124.77011017823844,
+  "data_err": 42.41750016887785,
+  "quantity": "width"
+ },
+ {
+  "kind": "strong",
+  "parent": {
+   "sector": "K",
+   "key": "1^3D_1",
+   "real": "+",
+   "mass": 1717.577132197535
+  },
+  "daughters": [
+   {
+    "sector": "K",
+    "key": "1^1S_0",
+    "reals": [
+     "+",
+     "0"
+    ],
+    "charge": null,
+    "mass": 493.677,
+    "factor": 1.0,
+    "name": "K"
+   },
+   {
+    "sector": "ud",
+    "key": "1^3S_1",
+    "reals": [
+     "+",
+     "0",
+     "-"
+    ],
+    "charge": null,
+    "mass": 775.3,
+    "factor": 1.0,
+    "name": "rho"
+   }
+  ],
+  "id": "M125",
+  "desc": "K^*(1680) --> K rho",
+  "cls": "strong",
+  "gi_row": 1,
+  "parent_name": "K^*(1680)",
+  "data": 101.38535967359502,
+  "data_err": 35.56485661805584,
+  "quantity": "width"
+ },
+ {
+  "kind": "strong",
+  "parent": {
+   "sector": "K",
+   "key": "1^3D_1",
+   "real": "+",
+   "mass": 1717.577132197535
+  },
+  "daughters": [
+   {
+    "sector": "K",
+    "key": "1^3S_1",
+    "reals": [
+     "+",
+     "0",
+     "-",
+     "0bar"
+    ],
+    "charge": null,
+    "mass": 891.88,
+    "factor": 1.0,
+    "name": "K^*(892)"
+   },
+   {
+    "sector": "ud",
+    "key": "1^1S_0",
+    "reals": [
+     "+",
+     "0",
+     "-"
+    ],
+    "charge": null,
+    "mass": 139.57039,
+    "factor": 1.0,
+    "name": "pi"
+   }
+  ],
+  "id": "M126",
+  "desc": "K^*(1680) --> K^*(892) pi",
+  "cls": "strong",
+  "gi_row": 1,
+  "parent_name": "K^*(1680)",
+  "data": 96.26653131098072,
+  "data_err": 33.99120454768939,
+  "quantity": "width"
+ },
+ {
+  "kind": "strong",
+  "parent": {
+   "sector": "K",
+   "key": "1^3D_1",
+   "real": "+",
+   "mass": 1717.577132197535
+  },
+  "daughters": [
+   {
+    "sector": "K",
+    "key": "1^1S_0",
+    "reals": [
+     "+",
+     "0"
+    ],
+    "charge": null,
+    "mass": 493.677,
+    "factor": 1.0,
+    "name": "K"
+   },
+   {
+    "sector": "iso",
+    "key": "1^1S_0:q",
+    "reals": [
+     "0"
+    ],
+    "charge": null,
+    "mass": 547.86,
+    "factor": 1.0,
+    "name": "eta"
+   }
+  ],
+  "id": "M127",
+  "desc": "K^*(1680) --> K eta",
+  "cls": "strong",
+  "gi_row": 0,
+  "parent_name": "K^*(1680)",
+  "data": 4.616494076594823,
+  "data_err": 3.1791551933443873,
+  "quantity": "width"
+ },
+ {
+  "kind": "strong",
+  "parent": {
+   "sector": "K",
+   "key": "1^3D_3",
+   "real": "+",
+   "mass": 1778.947997002842
+  },
+  "daughters": [
+   {
+    "sector": "K",
+    "key": "1^1S_0",
+    "reals": [
+     "+",
+     "0"
+    ],
+    "charge": null,
+    "mass": 493.677,
+    "factor": 1.0,
+    "name": "K"
+   },
+   {
+    "sector": "ud",
+    "key": "1^3S_1",
+    "reals": [
+     "+",
+     "0",
+     "-"
+    ],
+    "charge": null,
+    "mass": 775.3,
+    "factor": 1.0,
+    "name": "rho"
+   }
+  ],
+  "id": "M128",
+  "desc": "K_3^*(1780) --> K rho",
+  "cls": "strong",
+  "gi_row": 1,
+  "parent_name": "K_3^*(1780)",
+  "data": 50.14736762656761,
+  "data_err": 15.414681537356643,
+  "quantity": "width"
+ },
+ {
+  "kind": "strong",
+  "parent": {
+   "sector": "K",
+   "key": "1^3D_3",
+   "real": "+",
+   "mass": 1778.947997002842
+  },
+  "daughters": [
+   {
+    "sector": "K",
+    "key": "1^3S_1",
+    "reals": [
+     "+",
+     "0",
+     "-",
+     "0bar"
+    ],
+    "charge": null,
+    "mass": 891.88,
+    "factor": 1.0,
+    "name": "K^*(892)"
+   },
+   {
+    "sector": "ud",
+    "key": "1^1S_0",
+    "reals": [
+     "+",
+     "0",
+     "-"
+    ],
+    "charge": null,
+    "mass": 139.57039,
+    "factor": 1.0,
+    "name": "pi"
+   }
+  ],
+  "id": "M129",
+  "desc": "K_3^*(1780) --> K^*(892) pi",
+  "cls": "strong",
+  "gi_row": 1,
+  "parent_name": "K_3^*(1780)",
+  "data": 32.991689228005015,
+  "data_err": 8.795321329379664,
+  "quantity": "width"
+ },
+ {
+  "kind": "strong",
+  "parent": {
+   "sector": "K",
+   "key": "1^3D_3",
+   "real": "+",
+   "mass": 1778.947997002842
+  },
+  "daughters": [
+   {
+    "sector": "K",
+    "key": "1^1S_0",
+    "reals": [
+     "+",
+     "0"
+    ],
+    "charge": null,
+    "mass": 493.677,
+    "factor": 1.0,
+    "name": "K"
+   },
+   {
+    "sector": "ud",
+    "key": "1^1S_0",
+    "reals": [
+     "+",
+     "0",
+     "-"
+    ],
+    "charge": null,
+    "mass": 139.57039,
+    "factor": 1.0,
+    "name": "pi"
+   }
+  ],
+  "id": "M130",
+  "desc": "K_3^*(1780) --> K pi",
+  "cls": "strong",
+  "gi_row": 1,
+  "parent_name": "K_3^*(1780)",
+  "data": 30.26760479633487,
+  "data_err": 3.6034650299447453,
+  "quantity": "width"
+ },
+ {
+  "kind": "strong",
+  "parent": {
+   "sector": "K",
+   "key": "1^3D_3",
+   "real": "+",
+   "mass": 1778.947997002842
+  },
+  "daughters": [
+   {
+    "sector": "K",
+    "key": "1^1S_0",
+    "reals": [
+     "+",
+     "0"
+    ],
+    "charge": null,
+    "mass": 493.677,
+    "factor": 1.0,
+    "name": "K"
+   },
+   {
+    "sector": "iso",
+    "key": "1^1S_0:q",
+    "reals": [
+     "0"
+    ],
+    "charge": null,
+    "mass": 547.86,
+    "factor": 1.0,
+    "name": "eta"
+   }
+  ],
+  "id": "M131",
+  "desc": "K_3^*(1780) --> K eta",
+  "cls": "strong",
+  "gi_row": 0,
+  "parent_name": "K_3^*(1780)",
+  "data": 47.82513145305551,
+  "data_err": 22.21420006348286,
+  "quantity": "width"
+ },
+ {
+  "kind": "strong",
+  "parent": {
+   "sector": "K",
+   "key": "1^3F_4",
+   "real": "+",
+   "mass": 2048.247496629263
+  },
+  "daughters": [
+   {
+    "sector": "K",
+    "key": "1^1S_0",
+    "reals": [
+     "+",
+     "0"
+    ],
+    "charge": null,
+    "mass": 493.677,
+    "factor": 1.0,
+    "name": "K"
+   },
+   {
+    "sector": "ud",
+    "key": "1^1S_0",
+    "reals": [
+     "+",
+     "0",
+     "-"
+    ],
+    "charge": null,
+    "mass": 139.57039,
+    "factor": 1.0,
+    "name": "pi"
+   }
+  ],
+  "id": "M132",
+  "desc": "K_4^*(2045) --> K pi",
+  "cls": "strong",
+  "gi_row": 0,
+  "parent_name": "K_4^*(2045)",
+  "data": 19.73698257329282,
+  "data_err": 3.2962465389048803,
+  "quantity": "width"
+ },
+ {
+  "kind": "strong",
+  "parent": {
+   "sector": "K",
+   "key": "1^3F_4",
+   "real": "+",
+   "mass": 2048.247496629263
+  },
+  "daughters": [
+   {
+    "sector": "iso",
+    "key": "1^3S_1:s",
+    "reals": [
+     "0"
+    ],
+    "charge": null,
+    "mass": 1019.46,
+    "factor": 1.0,
+    "name": "phi"
+   },
+   {
+    "sector": "K",
+    "key": "1^3S_1",
+    "reals": [
+     "+",
+     "0",
+     "-",
+     "0bar"
+    ],
+    "charge": null,
+    "mass": 891.88,
+    "factor": 1.0,
+    "name": "K^*(892)"
+   }
+  ],
+  "id": "M133",
+  "desc": "K_4^*(2045) --> phi K^*(892)",
+  "cls": "strong",
+  "gi_row": 0,
+  "parent_name": "K_4^*(2045)",
+  "data": 2.7910884447080755,
+  "data_err": 1.4319113574942552,
+  "quantity": "width"
+ },
+ {
+  "kind": "strong",
+  "parent": {
+   "sector": "D",
+   "key": "1^3S_1",
+   "real": "0",
+   "mass": 2006.856662548903
+  },
+  "daughters": [
+   {
+    "sector": "D",
+    "key": "1^1S_0",
+    "reals": [
+     "0"
+    ],
+    "charge": 0,
+    "mass": 1864.84,
+    "factor": 1.0,
+    "name": "D0"
+   },
+   {
+    "sector": "ud",
+    "key": "1^1S_0",
+    "reals": [
+     "0"
+    ],
+    "charge": 0,
+    "mass": 134.9768,
+    "factor": 1.0,
+    "name": "pi0"
+   }
+  ],
+  "id": "M134",
+  "desc": "D^*(2007)0 --> D0 pi0",
+  "cls": "strong",
+  "gi_row": 0,
+  "parent_name": "D^*",
+  "data": 0.05392712295138392,
+  "data_err": 0.001397374266200176,
+  "quantity": "width"
+ },
+ {
+  "kind": "radiative",
+  "parent": {
+   "sector": "D",
+   "key": "1^3S_1",
+   "real": "0",
+   "mass": 2006.856662548903
+  },
+  "daughters": [
+   {
+    "sector": "D",
+    "key": "1^1S_0",
+    "reals": [
+     "0"
+    ],
+    "charge": 0,
+    "mass": 1864.84,
+    "factor": 1.0,
+    "name": "D0"
+   }
+  ],
+  "id": "M135",
+  "desc": "D^*(2007)0 --> D0 gamma",
+  "cls": "radiative",
+  "gi_row": 1,
+  "parent_name": "D^*",
+  "data": 0.029458653766931544,
+  "data_err": 0.0009806669172029467,
+  "quantity": "width"
+ },
+ {
+  "kind": "strong",
+  "parent": {
+   "sector": "D",
+   "key": "1^3S_1",
+   "real": "+",
+   "mass": 2010.26
+  },
+  "daughters": [
+   {
+    "sector": "D",
+    "key": "1^1S_0",
+    "reals": [
+     "0"
+    ],
+    "charge": 0,
+    "mass": 1864.84,
+    "factor": 1.0,
+    "name": "D0"
+   },
+   {
+    "sector": "ud",
+    "key": "1^1S_0",
+    "reals": [
+     "+"
+    ],
+    "charge": 1,
+    "mass": 139.57039,
+    "factor": 1.0,
+    "name": "pi+"
+   }
+  ],
+  "id": "M136",
+  "desc": "D^*(2010)+ --> D0 pi+",
+  "cls": "strong",
+  "gi_row": 0,
+  "parent_name": "D^*",
+  "data": 0.056442450420608595,
+  "data_err": 0.0013106730497672253,
+  "quantity": "width"
+ },
+ {
+  "kind": "strong",
+  "parent": {
+   "sector": "D",
+   "key": "1^3S_1",
+   "real": "+",
+   "mass": 2010.26
+  },
+  "daughters": [
+   {
+    "sector": "D",
+    "key": "1^1S_0",
+    "reals": [
+     "+"
+    ],
+    "charge": 1,
+    "mass": 1869.66,
+    "factor": 1.0,
+    "name": "D+"
+   },
+   {
+    "sector": "ud",
+    "key": "1^1S_0",
+    "reals": [
+     "0"
+    ],
+    "charge": 0,
+    "mass": 134.9768,
+    "factor": 1.0,
+    "name": "pi0"
+   }
+  ],
+  "id": "M137",
+  "desc": "D^*(2010)+ --> D+ pi0",
+  "cls": "strong",
+  "gi_row": 0,
+  "parent_name": "D^*",
+  "data": 0.025589964991657024,
+  "data_err": 0.0006997721883645539,
+  "quantity": "width"
+ },
+ {
+  "kind": "radiative",
+  "parent": {
+   "sector": "D",
+   "key": "1^3S_1",
+   "real": "+",
+   "mass": 2010.26
+  },
+  "daughters": [
+   {
+    "sector": "D",
+    "key": "1^1S_0",
+    "reals": [
+     "+"
+    ],
+    "charge": 1,
+    "mass": 1869.66,
+    "factor": 1.0,
+    "name": "D+"
+   }
+  ],
+  "id": "M138",
+  "desc": "D^*(2010)+ --> D+ gamma",
+  "cls": "radiative",
+  "gi_row": 1,
+  "parent_name": "D^*",
+  "data": 0.001353361306049831,
+  "data_err": 0.0003628943264871442,
+  "quantity": "width"
+ },
+ {
+  "kind": "strong",
+  "parent": {
+   "sector": "Ds",
+   "key": "1^1P_1",
+   "real": "+",
+   "mass": 2535.115215453407
+  },
+  "daughters": [
+   {
+    "sector": "D",
+    "key": "1^3S_1",
+    "reals": [
+     "+"
+    ],
+    "charge": 1,
+    "mass": 2010.26,
+    "factor": 1.0,
+    "name": "D^*(2010)+"
+   },
+   {
+    "sector": "K",
+    "key": "1^1S_0",
+    "reals": [
+     "0"
+    ],
+    "charge": 0,
+    "mass": 497.611,
+    "factor": 1.0,
+    "name": "K0"
+   }
+  ],
+  "id": "M139",
+  "desc": "D_s1(2536)+ --> D^*(2010)+ K0",
+  "cls": "strong",
+  "gi_row": 0,
+  "parent_name": "D_s1(2536)",
+  "data": 0.28123363224500475,
+  "data_err": 0.06203611538671547,
+  "quantity": "width"
+ },
+ {
+  "kind": "strong",
+  "parent": {
+   "sector": "Ds",
+   "key": "1^1P_1",
+   "real": "+",
+   "mass": 2535.115215453407
+  },
+  "daughters": [
+   {
+    "sector": "K",
+    "key": "1^1S_0",
+    "reals": [
+     "0",
+     "0bar"
+    ],
+    "charge": 0,
+    "mass": 497.611,
+    "factor": 0.5,
+    "name": "K0S"
+   },
+   {
+    "sector": "D",
+    "key": "1^3S_1",
+    "reals": [
+     "+"
+    ],
+    "charge": 1,
+    "mass": 2010.26,
+    "factor": 1.0,
+    "name": "D^*(2010)+"
+   }
+  ],
+  "id": "M140",
+  "desc": "D_s1(2536)+ --> K0S D^*(2010)+",
+  "cls": "strong",
+  "gi_row": 0,
+  "parent_name": "D_s1(2536)",
+  "data": 0.1587208210818308,
+  "data_err": 0.03665316573065172,
+  "quantity": "width"
+ },
+ {
+  "kind": "strong",
+  "parent": {
+   "sector": "Ds",
+   "key": "1^1P_1",
+   "real": "+",
+   "mass": 2535.115215453407
+  },
+  "daughters": [
+   {
+    "sector": "D",
+    "key": "1^3S_1",
+    "reals": [
+     "0"
+    ],
+    "charge": 0,
+    "mass": 2006.85,
+    "factor": 1.0,
+    "name": "D^*(2007)0"
+   },
+   {
+    "sector": "K",
+    "key": "1^1S_0",
+    "reals": [
+     "+"
+    ],
+    "charge": 1,
+    "mass": 493.677,
+    "factor": 1.0,
+    "name": "K+"
+   }
+  ],
+  "id": "M141",
+  "desc": "D_s1(2536)+ --> D^*(2007)0 K+",
+  "cls": "strong",
+  "gi_row": 0,
+  "parent_name": "D_s1(2536)",
+  "data": 0.33066837725381415,
+  "data_err": 0.057582376333158304,
+  "quantity": "width"
+ },
+ {
+  "kind": "strong",
+  "parent": {
+   "sector": "Ds",
+   "key": "1^3P_2",
+   "real": "+",
+   "mass": 2569.114416662293
+  },
+  "daughters": [
+   {
+    "sector": "D",
+    "key": "1^1S_0",
+    "reals": [
+     "0"
+    ],
+    "charge": 0,
+    "mass": 1864.84,
+    "factor": 1.0,
+    "name": "D0"
+   },
+   {
+    "sector": "K",
+    "key": "1^1S_0",
+    "reals": [
+     "+"
+    ],
+    "charge": 1,
+    "mass": 493.677,
+    "factor": 1.0,
+    "name": "K+"
+   }
+  ],
+  "id": "M142",
+  "desc": "D_s2(2573)+ --> D0 K+",
+  "cls": "strong",
+  "gi_row": 0,
+  "parent_name": "D_s2^*(2573)",
+  "data": 6.324395105526953,
+  "data_err": 0.9778523434346021,
+  "quantity": "width"
+ },
+ {
+  "kind": "strong",
+  "parent": {
+   "sector": "Bs",
+   "key": "1^3P_2",
+   "real": "0",
+   "mass": 5839.881648623093
+  },
+  "daughters": [
+   {
+    "sector": "B",
+    "key": "1^3S_1",
+    "reals": [
+     "+"
+    ],
+    "charge": 1,
+    "mass": 5324.75,
+    "factor": 1.0,
+    "name": "B^*()+"
+   },
+   {
+    "sector": "K",
+    "key": "1^1S_0",
+    "reals": [
+     "-"
+    ],
+    "charge": -1,
+    "mass": 493.677,
+    "factor": 1.0,
+    "name": "K-"
+   }
+  ],
+  "id": "M143",
+  "desc": "B_s2^*(5840)0 --> B^*()+ K-",
+  "cls": "strong",
+  "gi_row": 0,
+  "parent_name": "B_s2^*(5840)",
+  "data": 0.13850574432179644,
+  "data_err": 0.03618012763276931,
+  "quantity": "width"
+ },
+ {
+  "kind": "strong",
+  "parent": {
+   "sector": "Bs",
+   "key": "1^3P_2",
+   "real": "0",
+   "mass": 5839.881648623093
+  },
+  "daughters": [
+   {
+    "sector": "B",
+    "key": "1^1S_0",
+    "reals": [
+     "0"
+    ],
+    "charge": 0,
+    "mass": 5279.72,
+    "factor": 1.0,
+    "name": "B0"
+   },
+   {
+    "sector": "K",
+    "key": "1^1S_0",
+    "reals": [
+     "0",
+     "0bar"
+    ],
+    "charge": 0,
+    "mass": 497.611,
+    "factor": 0.5,
+    "name": "K0S"
+   }
+  ],
+  "id": "M144",
+  "desc": "B_s2^*(5840)0 --> B0 K0S",
+  "cls": "strong",
+  "gi_row": 0,
+  "parent_name": "B_s2^*(5840)",
+  "data": 0.6433815220109254,
+  "data_err": 0.19977541259025122,
+  "quantity": "width"
+ },
+ {
+  "kind": "strong",
+  "parent": {
+   "sector": "Bs",
+   "key": "1^3P_2",
+   "real": "0",
+   "mass": 5839.881648623093
+  },
+  "daughters": [
+   {
+    "sector": "B",
+    "key": "1^3S_1",
+    "reals": [
+     "0"
+    ],
+    "charge": 0,
+    "mass": 5324.75,
+    "factor": 1.0,
+    "name": "B^*0"
+   },
+   {
+    "sector": "K",
+    "key": "1^1S_0",
+    "reals": [
+     "0",
+     "0bar"
+    ],
+    "charge": 0,
+    "mass": 497.611,
+    "factor": 0.5,
+    "name": "K0S"
+   }
+  ],
+  "id": "M145",
+  "desc": "B_s2^*(5840)0 --> B^*0 K0S",
+  "cls": "strong",
+  "gi_row": 0,
+  "parent_name": "B_s2^*(5840)",
+  "data": 0.059834481547016066,
+  "data_err": 0.05905771994549323,
+  "quantity": "width"
+ },
+ {
+  "id": "R0",
+  "desc": "G(a_0(980) --> K Kbar)/G(a_0(980) --> eta pi)",
+  "cls": "strong/strong",
+  "gi_row": 1,
+  "parent_name": "a_0(980)",
+  "data": 0.1719127516778524,
+  "data_err": 0.01915021109156216,
+  "quantity": "ratio",
+  "num": {
+   "kind": "strong",
+   "parent": {
+    "sector": "ud",
+    "key": "1^3P_0",
+    "real": "+",
+    "mass": 980.0
+   },
+   "daughters": [
+    {
+     "sector": "K",
+     "key": "1^1S_0",
+     "reals": [
+      "+",
+      "0"
+     ],
+     "charge": null,
+     "mass": 493.677,
+     "factor": 1.0,
+     "name": "K"
+    },
+    {
+     "sector": "K",
+     "key": "1^1S_0",
+     "reals": [
+      "-",
+      "0bar"
+     ],
+     "charge": null,
+     "mass": 493.677,
+     "factor": 1.0,
+     "name": "Kbar"
+    }
+   ]
+  },
+  "den": {
+   "kind": "strong",
+   "parent": {
+    "sector": "ud",
+    "key": "1^3P_0",
+    "real": "+",
+    "mass": 980.0
+   },
+   "daughters": [
+    {
+     "sector": "iso",
+     "key": "1^1S_0:q",
+     "reals": [
+      "0"
+     ],
+     "charge": null,
+     "mass": 547.86,
+     "factor": 1.0,
+     "name": "eta"
+    },
+    {
+     "sector": "ud",
+     "key": "1^1S_0",
+     "reals": [
+      "+",
+      "0",
+      "-"
+     ],
+     "charge": null,
+     "mass": 139.57039,
+     "factor": 1.0,
+     "name": "pi"
+    }
+   ]
+  }
+ },
+ {
+  "id": "R1",
+  "desc": "G(a_2(1320) --> rho(770) pi)/G(a_2(1320) --> f_2(1270) pi)",
+  "cls": "strong/strong",
+  "gi_row": 1,
+  "parent_name": "a_2(1320)",
+  "data": 16.5,
+  "data_err": 1.7999999999999998,
+  "quantity": "ratio",
+  "num": {
+   "kind": "strong",
+   "parent": {
+    "sector": "ud",
+    "key": "1^3P_2",
+    "real": "+",
+    "mass": 1318.2
+   },
+   "daughters": [
+    {
+     "sector": "ud",
+     "key": "1^3S_1",
+     "reals": [
+      "+",
+      "0",
+      "-"
+     ],
+     "charge": null,
+     "mass": 775.3,
+     "factor": 1.0,
+     "name": "rho(770)"
+    },
+    {
+     "sector": "ud",
+     "key": "1^1S_0",
+     "reals": [
+      "+",
+      "0",
+      "-"
+     ],
+     "charge": null,
+     "mass": 139.57039,
+     "factor": 1.0,
+     "name": "pi"
+    }
+   ]
+  },
+  "den": {
+   "kind": "strong",
+   "parent": {
+    "sector": "ud",
+    "key": "1^3P_2",
+    "real": "+",
+    "mass": 1318.2
+   },
+   "daughters": [
+    {
+     "sector": "iso",
+     "key": "1^3P_2:q",
+     "reals": [
+      "0"
+     ],
+     "charge": null,
+     "mass": 1275.4,
+     "factor": 1.0,
+     "name": "f_2(1270)"
+    },
+    {
+     "sector": "ud",
+     "key": "1^1S_0",
+     "reals": [
+      "+",
+      "0",
+      "-"
+     ],
+     "charge": null,
+     "mass": 139.57039,
+     "factor": 1.0,
+     "name": "pi"
+    }
+   ]
+  }
+ },
+ {
+  "id": "R2",
+  "desc": "G(a_2(1320) --> eta'(958) pi)/G(a_2(1320) --> eta pi)",
+  "cls": "strong/strong",
+  "gi_row": 0,
+  "parent_name": "a_2(1320)",
+  "data": 0.03767057861907862,
+  "data_err": 0.00536810153354501,
+  "quantity": "ratio",
+  "num": {
+   "kind": "strong",
+   "parent": {
+    "sector": "ud",
+    "key": "1^3P_2",
+    "real": "+",
+    "mass": 1318.2
+   },
+   "daughters": [
+    {
+     "sector": "iso",
+     "key": "1^1S_0:s",
+     "reals": [
+      "0"
+     ],
+     "charge": null,
+     "mass": 957.78,
+     "factor": 1.0,
+     "name": "eta'(958)"
+    },
+    {
+     "sector": "ud",
+     "key": "1^1S_0",
+     "reals": [
+      "+",
+      "0",
+      "-"
+     ],
+     "charge": null,
+     "mass": 139.57039,
+     "factor": 1.0,
+     "name": "pi"
+    }
+   ]
+  },
+  "den": {
+   "kind": "strong",
+   "parent": {
+    "sector": "ud",
+    "key": "1^3P_2",
+    "real": "+",
+    "mass": 1318.2
+   },
+   "daughters": [
+    {
+     "sector": "iso",
+     "key": "1^1S_0:q",
+     "reals": [
+      "0"
+     ],
+     "charge": null,
+     "mass": 547.86,
+     "factor": 1.0,
+     "name": "eta"
+    },
+    {
+     "sector": "ud",
+     "key": "1^1S_0",
+     "reals": [
+      "+",
+      "0",
+      "-"
+     ],
+     "charge": null,
+     "mass": 139.57039,
+     "factor": 1.0,
+     "name": "pi"
+    }
+   ]
+  }
+ },
+ {
+  "id": "R3",
+  "desc": "G(a_0(1450) --> pi eta'(958))/G(a_0(1450) --> pi eta)",
+  "cls": "strong/strong",
+  "gi_row": 0,
+  "parent_name": "a_0(1450)",
+  "data": 0.35,
+  "data_err": 0.16,
+  "quantity": "ratio",
+  "num": {
+   "kind": "strong",
+   "parent": {
+    "sector": "ud",
+    "key": "2^3P_0",
+    "real": "+",
+    "mass": 1439.0
+   },
+   "daughters": [
+    {
+     "sector": "ud",
+     "key": "1^1S_0",
+     "reals": [
+      "+",
+      "0",
+      "-"
+     ],
+     "charge": null,
+     "mass": 139.57039,
+     "factor": 1.0,
+     "name": "pi"
+    },
+    {
+     "sector": "iso",
+     "key": "1^1S_0:s",
+     "reals": [
+      "0"
+     ],
+     "charge": null,
+     "mass": 957.78,
+     "factor": 1.0,
+     "name": "eta'(958)"
+    }
+   ]
+  },
+  "den": {
+   "kind": "strong",
+   "parent": {
+    "sector": "ud",
+    "key": "2^3P_0",
+    "real": "+",
+    "mass": 1439.0
+   },
+   "daughters": [
+    {
+     "sector": "ud",
+     "key": "1^1S_0",
+     "reals": [
+      "+",
+      "0",
+      "-"
+     ],
+     "charge": null,
+     "mass": 139.57039,
+     "factor": 1.0,
+     "name": "pi"
+    },
+    {
+     "sector": "iso",
+     "key": "1^1S_0:q",
+     "reals": [
+      "0"
+     ],
+     "charge": null,
+     "mass": 547.86,
+     "factor": 1.0,
+     "name": "eta"
+    }
+   ]
+  }
+ },
+ {
+  "id": "R4",
+  "desc": "G(a_0(1450) --> K Kbar)/G(a_0(1450) --> pi eta)",
+  "cls": "strong/strong",
+  "gi_row": 0,
+  "parent_name": "a_0(1450)",
+  "data": 0.88,
+  "data_err": 0.23,
+  "quantity": "ratio",
+  "num": {
+   "kind": "strong",
+   "parent": {
+    "sector": "ud",
+    "key": "2^3P_0",
+    "real": "+",
+    "mass": 1439.0
+   },
+   "daughters": [
+    {
+     "sector": "K",
+     "key": "1^1S_0",
+     "reals": [
+      "+",
+      "0"
+     ],
+     "charge": null,
+     "mass": 493.677,
+     "factor": 1.0,
+     "name": "K"
+    },
+    {
+     "sector": "K",
+     "key": "1^1S_0",
+     "reals": [
+      "-",
+      "0bar"
+     ],
+     "charge": null,
+     "mass": 493.677,
+     "factor": 1.0,
+     "name": "Kbar"
+    }
+   ]
+  },
+  "den": {
+   "kind": "strong",
+   "parent": {
+    "sector": "ud",
+    "key": "2^3P_0",
+    "real": "+",
+    "mass": 1439.0
+   },
+   "daughters": [
+    {
+     "sector": "ud",
+     "key": "1^1S_0",
+     "reals": [
+      "+",
+      "0",
+      "-"
+     ],
+     "charge": null,
+     "mass": 139.57039,
+     "factor": 1.0,
+     "name": "pi"
+    },
+    {
+     "sector": "iso",
+     "key": "1^1S_0:q",
+     "reals": [
+      "0"
+     ],
+     "charge": null,
+     "mass": 547.86,
+     "factor": 1.0,
+     "name": "eta"
+    }
+   ]
+  }
+ },
+ {
+  "id": "R5",
+  "desc": "G(rho(1450) --> K+ K-)/G(rho(1450) --> pi+ pi-)",
+  "cls": "strong/strong",
+  "gi_row": 1,
+  "parent_name": "rho(1450)",
+  "data": 0.307,
+  "data_err": 0.1173882447266335,
+  "quantity": "ratio",
+  "num": {
+   "kind": "strong",
+   "parent": {
+    "sector": "ud",
+    "key": "2^3S_1",
+    "real": "0",
+    "mass": 1465.0
+   },
+   "daughters": [
+    {
+     "sector": "K",
+     "key": "1^1S_0",
+     "reals": [
+      "+"
+     ],
+     "charge": 1,
+     "mass": 493.677,
+     "factor": 1.0,
+     "name": "K+"
+    },
+    {
+     "sector": "K",
+     "key": "1^1S_0",
+     "reals": [
+      "-"
+     ],
+     "charge": -1,
+     "mass": 493.677,
+     "factor": 1.0,
+     "name": "K-"
+    }
+   ]
+  },
+  "den": {
+   "kind": "strong",
+   "parent": {
+    "sector": "ud",
+    "key": "2^3S_1",
+    "real": "0",
+    "mass": 1465.0
+   },
+   "daughters": [
+    {
+     "sector": "ud",
+     "key": "1^1S_0",
+     "reals": [
+      "+"
+     ],
+     "charge": 1,
+     "mass": 139.57039,
+     "factor": 1.0,
+     "name": "pi+"
+    },
+    {
+     "sector": "ud",
+     "key": "1^1S_0",
+     "reals": [
+      "-"
+     ],
+     "charge": -1,
+     "mass": 139.57039,
+     "factor": 1.0,
+     "name": "pi-"
+    }
+   ]
+  }
+ },
+ {
+  "id": "R6",
+  "desc": "G(a_1(1640) --> f_2(1270) pi)/G(a_1(1640) --> sigma pi)",
+  "cls": "strong/strong",
+  "gi_row": 0,
+  "parent_name": "a_1(1640)",
+  "data": 0.24,
+  "data_err": 0.07,
+  "quantity": "ratio",
+  "num": {
+   "kind": "strong",
+   "parent": {
+    "sector": "ud",
+    "key": "2^3P_1",
+    "real": "+",
+    "mass": 1655.0
+   },
+   "daughters": [
+    {
+     "sector": "iso",
+     "key": "1^3P_2:q",
+     "reals": [
+      "0"
+     ],
+     "charge": null,
+     "mass": 1275.4,
+     "factor": 1.0,
+     "name": "f_2(1270)"
+    },
+    {
+     "sector": "ud",
+     "key": "1^1S_0",
+     "reals": [
+      "+",
+      "0",
+      "-"
+     ],
+     "charge": null,
+     "mass": 139.57039,
+     "factor": 1.0,
+     "name": "pi"
+    }
+   ]
+  },
+  "den": {
+   "kind": "strong",
+   "parent": {
+    "sector": "ud",
+    "key": "2^3P_1",
+    "real": "+",
+    "mass": 1655.0
+   },
+   "daughters": [
+    {
+     "sector": "iso",
+     "key": "1^3P_0:q",
+     "reals": [
+      "0"
+     ],
+     "charge": null,
+     "mass": 475.0,
+     "factor": 1.0,
+     "name": "sigma"
+    },
+    {
+     "sector": "ud",
+     "key": "1^1S_0",
+     "reals": [
+      "+",
+      "0",
+      "-"
+     ],
+     "charge": null,
+     "mass": 139.57039,
+     "factor": 1.0,
+     "name": "pi"
+    }
+   ]
+  }
+ },
+ {
+  "id": "R7",
+  "desc": "G(pi_2(1670) --> sigma pi)/G(pi_2(1670) --> f_2(1270) pi)",
+  "cls": "strong/strong",
+  "gi_row": 0,
+  "parent_name": "pi_2(1670)",
+  "data": 0.17,
+  "data_err": 0.07280109889280519,
+  "quantity": "ratio",
+  "num": {
+   "kind": "strong",
+   "parent": {
+    "sector": "ud",
+    "key": "1^1D_2",
+    "real": "+",
+    "mass": 1670.6
+   },
+   "daughters": [
+    {
+     "sector": "iso",
+     "key": "1^3P_0:q",
+     "reals": [
+      "0"
+     ],
+     "charge": null,
+     "mass": 475.0,
+     "factor": 1.0,
+     "name": "sigma"
+    },
+    {
+     "sector": "ud",
+     "key": "1^1S_0",
+     "reals": [
+      "+",
+      "0",
+      "-"
+     ],
+     "charge": null,
+     "mass": 139.57039,
+     "factor": 1.0,
+     "name": "pi"
+    }
+   ]
+  },
+  "den": {
+   "kind": "strong",
+   "parent": {
+    "sector": "ud",
+    "key": "1^1D_2",
+    "real": "+",
+    "mass": 1670.6
+   },
+   "daughters": [
+    {
+     "sector": "iso",
+     "key": "1^3P_2:q",
+     "reals": [
+      "0"
+     ],
+     "charge": null,
+     "mass": 1275.4,
+     "factor": 1.0,
+     "name": "f_2(1270)"
+    },
+    {
+     "sector": "ud",
+     "key": "1^1S_0",
+     "reals": [
+      "+",
+      "0",
+      "-"
+     ],
+     "charge": null,
+     "mass": 139.57039,
+     "factor": 1.0,
+     "name": "pi"
+    }
+   ]
+  }
+ },
+ {
+  "id": "R8",
+  "desc": "G(rho_3(1690) --> K Kbar)/G(rho_3(1690) --> pi pi)",
+  "cls": "strong/strong",
+  "gi_row": 0,
+  "parent_name": "rho_3(1690)",
+  "data": 0.06688512436477265,
+  "data_err": 0.011120444273970345,
+  "quantity": "ratio",
+  "num": {
+   "kind": "strong",
+   "parent": {
+    "sector": "ud",
+    "key": "1^3D_3",
+    "real": "+",
+    "mass": 1688.8
+   },
+   "daughters": [
+    {
+     "sector": "K",
+     "key": "1^1S_0",
+     "reals": [
+      "+",
+      "0"
+     ],
+     "charge": null,
+     "mass": 493.677,
+     "factor": 1.0,
+     "name": "K"
+    },
+    {
+     "sector": "K",
+     "key": "1^1S_0",
+     "reals": [
+      "-",
+      "0bar"
+     ],
+     "charge": null,
+     "mass": 493.677,
+     "factor": 1.0,
+     "name": "Kbar"
+    }
+   ]
+  },
+  "den": {
+   "kind": "strong",
+   "parent": {
+    "sector": "ud",
+    "key": "1^3D_3",
+    "real": "+",
+    "mass": 1688.8
+   },
+   "daughters": [
+    {
+     "sector": "ud",
+     "key": "1^1S_0",
+     "reals": [
+      "+",
+      "0",
+      "-"
+     ],
+     "charge": null,
+     "mass": 139.57039,
+     "factor": 1.0,
+     "name": "pi"
+    },
+    {
+     "sector": "ud",
+     "key": "1^1S_0",
+     "reals": [
+      "+",
+      "0",
+      "-"
+     ],
+     "charge": null,
+     "mass": 139.57039,
+     "factor": 1.0,
+     "name": "pi"
+    }
+   ]
+  }
+ },
+ {
+  "id": "R9",
+  "desc": "G(rho_3(1690) --> a_2(1320) pi)/G(rho_3(1690) --> rho(770) eta)",
+  "cls": "strong/strong",
+  "gi_row": 0,
+  "parent_name": "rho_3(1690)",
+  "data": 5.5,
+  "data_err": 2.0,
+  "quantity": "ratio",
+  "num": {
+   "kind": "strong",
+   "parent": {
+    "sector": "ud",
+    "key": "1^3D_3",
+    "real": "+",
+    "mass": 1688.8
+   },
+   "daughters": [
+    {
+     "sector": "ud",
+     "key": "1^3P_2",
+     "reals": [
+      "+",
+      "0",
+      "-"
+     ],
+     "charge": null,
+     "mass": 1318.2,
+     "factor": 1.0,
+     "name": "a_2(1320)"
+    },
+    {
+     "sector": "ud",
+     "key": "1^1S_0",
+     "reals": [
+      "+",
+      "0",
+      "-"
+     ],
+     "charge": null,
+     "mass": 139.57039,
+     "factor": 1.0,
+     "name": "pi"
+    }
+   ]
+  },
+  "den": {
+   "kind": "strong",
+   "parent": {
+    "sector": "ud",
+    "key": "1^3D_3",
+    "real": "+",
+    "mass": 1688.8
+   },
+   "daughters": [
+    {
+     "sector": "ud",
+     "key": "1^3S_1",
+     "reals": [
+      "+",
+      "0",
+      "-"
+     ],
+     "charge": null,
+     "mass": 775.3,
+     "factor": 1.0,
+     "name": "rho(770)"
+    },
+    {
+     "sector": "iso",
+     "key": "1^1S_0:q",
+     "reals": [
+      "0"
+     ],
+     "charge": null,
+     "mass": 547.86,
+     "factor": 1.0,
+     "name": "eta"
+    }
+   ]
+  }
+ },
+ {
+  "id": "R10",
+  "desc": "G(pi(1800) --> f_0(980) pi-)/G(pi(1800) --> f_0(500) pi-)",
+  "cls": "strong/strong",
+  "gi_row": 0,
+  "parent_name": "pi(1800)",
+  "data": 0.44,
+  "data_err": 0.388329756778952,
+  "quantity": "ratio",
+  "num": {
+   "kind": "strong",
+   "parent": {
+    "sector": "ud",
+    "key": "3^1S_0",
+    "real": "+",
+    "mass": 1810.0
+   },
+   "daughters": [
+    {
+     "sector": "iso",
+     "key": "1^3P_0:s",
+     "reals": [
+      "0"
+     ],
+     "charge": null,
+     "mass": 990.0,
+     "factor": 1.0,
+     "name": "f_0(980)"
+    },
+    {
+     "sector": "ud",
+     "key": "1^1S_0",
+     "reals": [
+      "-"
+     ],
+     "charge": -1,
+     "mass": 139.57039,
+     "factor": 1.0,
+     "name": "pi-"
+    }
+   ]
+  },
+  "den": {
+   "kind": "strong",
+   "parent": {
+    "sector": "ud",
+    "key": "3^1S_0",
+    "real": "+",
+    "mass": 1810.0
+   },
+   "daughters": [
+    {
+     "sector": "iso",
+     "key": "1^3P_0:q",
+     "reals": [
+      "0"
+     ],
+     "charge": null,
+     "mass": 475.0,
+     "factor": 1.0,
+     "name": "f_0(500)"
+    },
+    {
+     "sector": "ud",
+     "key": "1^1S_0",
+     "reals": [
+      "-"
+     ],
+     "charge": -1,
+     "mass": 139.57039,
+     "factor": 1.0,
+     "name": "pi-"
+    }
+   ]
+  }
+ },
+ {
+  "id": "R11",
+  "desc": "G(a_4(1970) --> rho pi)/G(a_4(1970) --> f_2(1270) pi)",
+  "cls": "strong/strong",
+  "gi_row": 1,
+  "parent_name": "a_4(1970)",
+  "data": 1.7,
+  "data_err": 0.8942737433221077,
+  "quantity": "ratio",
+  "num": {
+   "kind": "strong",
+   "parent": {
+    "sector": "ud",
+    "key": "1^3F_4",
+    "real": "+",
+    "mass": 1967.0
+   },
+   "daughters": [
+    {
+     "sector": "ud",
+     "key": "1^3S_1",
+     "reals": [
+      "+",
+      "0",
+      "-"
+     ],
+     "charge": null,
+     "mass": 775.3,
+     "factor": 1.0,
+     "name": "rho"
+    },
+    {
+     "sector": "ud",
+     "key": "1^1S_0",
+     "reals": [
+      "+",
+      "0",
+      "-"
+     ],
+     "charge": null,
+     "mass": 139.57039,
+     "factor": 1.0,
+     "name": "pi"
+    }
+   ]
+  },
+  "den": {
+   "kind": "strong",
+   "parent": {
+    "sector": "ud",
+    "key": "1^3F_4",
+    "real": "+",
+    "mass": 1967.0
+   },
+   "daughters": [
+    {
+     "sector": "iso",
+     "key": "1^3P_2:q",
+     "reals": [
+      "0"
+     ],
+     "charge": null,
+     "mass": 1275.4,
+     "factor": 1.0,
+     "name": "f_2(1270)"
+    },
+    {
+     "sector": "ud",
+     "key": "1^1S_0",
+     "reals": [
+      "+",
+      "0",
+      "-"
+     ],
+     "charge": null,
+     "mass": 139.57039,
+     "factor": 1.0,
+     "name": "pi"
+    }
+   ]
+  }
+ },
+ {
+  "id": "R12",
+  "desc": "G(a_4(1970) --> eta'(958) pi)/G(a_4(1970) --> eta pi)",
+  "cls": "strong/strong",
+  "gi_row": 1,
+  "parent_name": "a_4(1970)",
+  "data": 0.23,
+  "data_err": 0.07,
+  "quantity": "ratio",
+  "num": {
+   "kind": "strong",
+   "parent": {
+    "sector": "ud",
+    "key": "1^3F_4",
+    "real": "+",
+    "mass": 1967.0
+   },
+   "daughters": [
+    {
+     "sector": "iso",
+     "key": "1^1S_0:s",
+     "reals": [
+      "0"
+     ],
+     "charge": null,
+     "mass": 957.78,
+     "factor": 1.0,
+     "name": "eta'(958)"
+    },
+    {
+     "sector": "ud",
+     "key": "1^1S_0",
+     "reals": [
+      "+",
+      "0",
+      "-"
+     ],
+     "charge": null,
+     "mass": 139.57039,
+     "factor": 1.0,
+     "name": "pi"
+    }
+   ]
+  },
+  "den": {
+   "kind": "strong",
+   "parent": {
+    "sector": "ud",
+    "key": "1^3F_4",
+    "real": "+",
+    "mass": 1967.0
+   },
+   "daughters": [
+    {
+     "sector": "iso",
+     "key": "1^1S_0:q",
+     "reals": [
+      "0"
+     ],
+     "charge": null,
+     "mass": 547.86,
+     "factor": 1.0,
+     "name": "eta"
+    },
+    {
+     "sector": "ud",
+     "key": "1^1S_0",
+     "reals": [
+      "+",
+      "0",
+      "-"
+     ],
+     "charge": null,
+     "mass": 139.57039,
+     "factor": 1.0,
+     "name": "pi"
+    }
+   ]
+  }
+ },
+ {
+  "id": "R13",
+  "desc": "G(omega(782) --> pi+ pi-)/G(omega(782) --> pi0 gamma)",
+  "cls": "strong/radiative",
+  "gi_row": 0,
+  "parent_name": "omega(782)",
+  "data": 0.2,
+  "data_err": 0.04,
+  "quantity": "ratio",
+  "num": {
+   "kind": "strong",
+   "parent": {
+    "sector": "iso",
+    "key": "1^3S_1:q",
+    "real": "0",
+    "mass": 782.66
+   },
+   "daughters": [
+    {
+     "sector": "ud",
+     "key": "1^1S_0",
+     "reals": [
+      "+"
+     ],
+     "charge": 1,
+     "mass": 139.57039,
+     "factor": 1.0,
+     "name": "pi+"
+    },
+    {
+     "sector": "ud",
+     "key": "1^1S_0",
+     "reals": [
+      "-"
+     ],
+     "charge": -1,
+     "mass": 139.57039,
+     "factor": 1.0,
+     "name": "pi-"
+    }
+   ]
+  },
+  "den": {
+   "kind": "radiative",
+   "parent": {
+    "sector": "iso",
+    "key": "1^3S_1:q",
+    "real": "0",
+    "mass": 782.66
+   },
+   "daughters": [
+    {
+     "sector": "ud",
+     "key": "1^1S_0",
+     "reals": [
+      "0"
+     ],
+     "charge": 0,
+     "mass": 134.9768,
+     "factor": 1.0,
+     "name": "pi0"
+    }
+   ]
+  }
+ },
+ {
+  "id": "R14",
+  "desc": "G(phi(1020) --> K0L K0S)/G(phi(1020) --> K+ K-)",
+  "cls": "strong/strong",
+  "gi_row": 0,
+  "parent_name": "phi(1020)",
+  "data": 0.671027431116415,
+  "data_err": 0.01437495888522207,
+  "quantity": "ratio",
+  "num": {
+   "kind": "strong",
+   "parent": {
+    "sector": "iso",
+    "key": "1^3S_1:s",
+    "real": "0",
+    "mass": 1019.46
+   },
+   "daughters": [
+    {
+     "sector": "K",
+     "key": "1^1S_0",
+     "reals": [
+      "0"
+     ],
+     "charge": 0,
+     "mass": 497.611,
+     "factor": 1.0,
+     "name": "K0L"
+    },
+    {
+     "sector": "K",
+     "key": "1^1S_0",
+     "reals": [
+      "0bar"
+     ],
+     "charge": 0,
+     "mass": 497.611,
+     "factor": 1.0,
+     "name": "K0S"
+    }
+   ]
+  },
+  "den": {
+   "kind": "strong",
+   "parent": {
+    "sector": "iso",
+    "key": "1^3S_1:s",
+    "real": "0",
+    "mass": 1019.46
+   },
+   "daughters": [
+    {
+     "sector": "K",
+     "key": "1^1S_0",
+     "reals": [
+      "+"
+     ],
+     "charge": 1,
+     "mass": 493.677,
+     "factor": 1.0,
+     "name": "K+"
+    },
+    {
+     "sector": "K",
+     "key": "1^1S_0",
+     "reals": [
+      "-"
+     ],
+     "charge": -1,
+     "mass": 493.677,
+     "factor": 1.0,
+     "name": "K-"
+    }
+   ]
+  }
+ },
+ {
+  "id": "R15",
+  "desc": "G(phi(1020) --> K0L K0S)/G(phi(1020) --> K Kbar)",
+  "cls": "strong/strong",
+  "gi_row": 0,
+  "parent_name": "phi(1020)",
+  "data": 0.4015657784074203,
+  "data_err": 0.005121930292923994,
+  "quantity": "ratio",
+  "num": {
+   "kind": "strong",
+   "parent": {
+    "sector": "iso",
+    "key": "1^3S_1:s",
+    "real": "0",
+    "mass": 1019.46
+   },
+   "daughters": [
+    {
+     "sector": "K",
+     "key": "1^1S_0",
+     "reals": [
+      "0"
+     ],
+     "charge": 0,
+     "mass": 497.611,
+     "factor": 1.0,
+     "name": "K0L"
+    },
+    {
+     "sector": "K",
+     "key": "1^1S_0",
+     "reals": [
+      "0bar"
+     ],
+     "charge": 0,
+     "mass": 497.611,
+     "factor": 1.0,
+     "name": "K0S"
+    }
+   ]
+  },
+  "den": {
+   "kind": "strong",
+   "parent": {
+    "sector": "iso",
+    "key": "1^3S_1:s",
+    "real": "0",
+    "mass": 1019.46
+   },
+   "daughters": [
+    {
+     "sector": "K",
+     "key": "1^1S_0",
+     "reals": [
+      "+",
+      "0"
+     ],
+     "charge": null,
+     "mass": 493.677,
+     "factor": 1.0,
+     "name": "K"
+    },
+    {
+     "sector": "K",
+     "key": "1^1S_0",
+     "reals": [
+      "-",
+      "0bar"
+     ],
+     "charge": null,
+     "mass": 493.677,
+     "factor": 1.0,
+     "name": "Kbar"
+    }
+   ]
+  }
+ },
+ {
+  "id": "R16",
+  "desc": "G(phi(1020) --> f_0(980) gamma)/G(phi(1020) --> eta gamma)",
+  "cls": "radiative/radiative",
+  "gi_row": 0,
+  "parent_name": "phi(1020)",
+  "data": 0.02467577820552933,
+  "data_err": 0.0015459283389014115,
+  "quantity": "ratio",
+  "num": {
+   "kind": "radiative",
+   "parent": {
+    "sector": "iso",
+    "key": "1^3S_1:s",
+    "real": "0",
+    "mass": 1019.46
+   },
+   "daughters": [
+    {
+     "sector": "iso",
+     "key": "1^3P_0:s",
+     "reals": [
+      "0"
+     ],
+     "charge": null,
+     "mass": 990.0,
+     "factor": 1.0,
+     "name": "f_0(980)"
+    }
+   ]
+  },
+  "den": {
+   "kind": "radiative",
+   "parent": {
+    "sector": "iso",
+    "key": "1^3S_1:s",
+    "real": "0",
+    "mass": 1019.46
+   },
+   "daughters": [
+    {
+     "sector": "iso",
+     "key": "1^1S_0:q",
+     "reals": [
+      "0"
+     ],
+     "charge": null,
+     "mass": 547.86,
+     "factor": 1.0,
+     "name": "eta"
+    }
+   ]
+  }
+ },
+ {
+  "id": "R17",
+  "desc": "G(phi(1020) --> f_0(980) gamma)/G(phi(1020) --> a_0(980) gamma)",
+  "cls": "radiative/radiative",
+  "gi_row": 0,
+  "parent_name": "phi(1020)",
+  "data": 6.1,
+  "data_err": 0.6,
+  "quantity": "ratio",
+  "num": {
+   "kind": "radiative",
+   "parent": {
+    "sector": "iso",
+    "key": "1^3S_1:s",
+    "real": "0",
+    "mass": 1019.46
+   },
+   "daughters": [
+    {
+     "sector": "iso",
+     "key": "1^3P_0:s",
+     "reals": [
+      "0"
+     ],
+     "charge": null,
+     "mass": 990.0,
+     "factor": 1.0,
+     "name": "f_0(980)"
+    }
+   ]
+  },
+  "den": {
+   "kind": "radiative",
+   "parent": {
+    "sector": "iso",
+    "key": "1^3S_1:s",
+    "real": "0",
+    "mass": 1019.46
+   },
+   "daughters": [
+    {
+     "sector": "ud",
+     "key": "1^3P_0",
+     "reals": [
+      "+",
+      "0",
+      "-"
+     ],
+     "charge": null,
+     "mass": 980.0,
+     "factor": 1.0,
+     "name": "a_0(980)"
+    }
+   ]
+  }
+ },
+ {
+  "id": "R18",
+  "desc": "G(phi(1020) --> eta'(958) gamma)/G(phi(1020) --> K0L K0S)",
+  "cls": "radiative/strong",
+  "gi_row": 1,
+  "parent_name": "phi(1020)",
+  "data": 0.0001853947430263875,
+  "data_err": 6.319610153389427e-06,
+  "quantity": "ratio",
+  "num": {
+   "kind": "radiative",
+   "parent": {
+    "sector": "iso",
+    "key": "1^3S_1:s",
+    "real": "0",
+    "mass": 1019.46
+   },
+   "daughters": [
+    {
+     "sector": "iso",
+     "key": "1^1S_0:s",
+     "reals": [
+      "0"
+     ],
+     "charge": null,
+     "mass": 957.78,
+     "factor": 1.0,
+     "name": "eta'(958)"
+    }
+   ]
+  },
+  "den": {
+   "kind": "strong",
+   "parent": {
+    "sector": "iso",
+    "key": "1^3S_1:s",
+    "real": "0",
+    "mass": 1019.46
+   },
+   "daughters": [
+    {
+     "sector": "K",
+     "key": "1^1S_0",
+     "reals": [
+      "0"
+     ],
+     "charge": 0,
+     "mass": 497.611,
+     "factor": 1.0,
+     "name": "K0L"
+    },
+    {
+     "sector": "K",
+     "key": "1^1S_0",
+     "reals": [
+      "0bar"
+     ],
+     "charge": 0,
+     "mass": 497.611,
+     "factor": 1.0,
+     "name": "K0S"
+    }
+   ]
+  }
+ },
+ {
+  "id": "R19",
+  "desc": "G(phi(1020) --> eta'(958) gamma)/G(phi(1020) --> eta gamma)",
+  "cls": "radiative/radiative",
+  "gi_row": 1,
+  "parent_name": "phi(1020)",
+  "data": 0.004772094448808625,
+  "data_err": 0.0001538871789517637,
+  "quantity": "ratio",
+  "num": {
+   "kind": "radiative",
+   "parent": {
+    "sector": "iso",
+    "key": "1^3S_1:s",
+    "real": "0",
+    "mass": 1019.46
+   },
+   "daughters": [
+    {
+     "sector": "iso",
+     "key": "1^1S_0:s",
+     "reals": [
+      "0"
+     ],
+     "charge": null,
+     "mass": 957.78,
+     "factor": 1.0,
+     "name": "eta'(958)"
+    }
+   ]
+  },
+  "den": {
+   "kind": "radiative",
+   "parent": {
+    "sector": "iso",
+    "key": "1^3S_1:s",
+    "real": "0",
+    "mass": 1019.46
+   },
+   "daughters": [
+    {
+     "sector": "iso",
+     "key": "1^1S_0:q",
+     "reals": [
+      "0"
+     ],
+     "charge": null,
+     "mass": 547.86,
+     "factor": 1.0,
+     "name": "eta"
+    }
+   ]
+  }
+ },
+ {
+  "id": "R20",
+  "desc": "G(f_2(1270) --> K Kbar)/G(f_2(1270) --> pi pi)",
+  "cls": "strong/strong",
+  "gi_row": 0,
+  "parent_name": "f_2(1270)",
+  "data": 0.05427264888964855,
+  "data_err": 0.005617326187065552,
+  "quantity": "ratio",
+  "num": {
+   "kind": "strong",
+   "parent": {
+    "sector": "iso",
+    "key": "1^3P_2:q",
+    "real": "0",
+    "mass": 1275.4
+   },
+   "daughters": [
+    {
+     "sector": "K",
+     "key": "1^1S_0",
+     "reals": [
+      "+",
+      "0"
+     ],
+     "charge": null,
+     "mass": 493.677,
+     "factor": 1.0,
+     "name": "K"
+    },
+    {
+     "sector": "K",
+     "key": "1^1S_0",
+     "reals": [
+      "-",
+      "0bar"
+     ],
+     "charge": null,
+     "mass": 493.677,
+     "factor": 1.0,
+     "name": "Kbar"
+    }
+   ]
+  },
+  "den": {
+   "kind": "strong",
+   "parent": {
+    "sector": "iso",
+    "key": "1^3P_2:q",
+    "real": "0",
+    "mass": 1275.4
+   },
+   "daughters": [
+    {
+     "sector": "ud",
+     "key": "1^1S_0",
+     "reals": [
+      "+",
+      "0",
+      "-"
+     ],
+     "charge": null,
+     "mass": 139.57039,
+     "factor": 1.0,
+     "name": "pi"
+    },
+    {
+     "sector": "ud",
+     "key": "1^1S_0",
+     "reals": [
+      "+",
+      "0",
+      "-"
+     ],
+     "charge": null,
+     "mass": 139.57039,
+     "factor": 1.0,
+     "name": "pi"
+    }
+   ]
+  }
+ },
+ {
+  "id": "R21",
+  "desc": "G(f_2(1270) --> eta eta)/G(f_2(1270) --> pi pi)",
+  "cls": "strong/strong",
+  "gi_row": 0,
+  "parent_name": "f_2(1270)",
+  "data": 0.003,
+  "data_err": 0.001,
+  "quantity": "ratio",
+  "num": {
+   "kind": "strong",
+   "parent": {
+    "sector": "iso",
+    "key": "1^3P_2:q",
+    "real": "0",
+    "mass": 1275.4
+   },
+   "daughters": [
+    {
+     "sector": "iso",
+     "key": "1^1S_0:q",
+     "reals": [
+      "0"
+     ],
+     "charge": null,
+     "mass": 547.86,
+     "factor": 1.0,
+     "name": "eta"
+    },
+    {
+     "sector": "iso",
+     "key": "1^1S_0:q",
+     "reals": [
+      "0"
+     ],
+     "charge": null,
+     "mass": 547.86,
+     "factor": 1.0,
+     "name": "eta"
+    }
+   ]
+  },
+  "den": {
+   "kind": "strong",
+   "parent": {
+    "sector": "iso",
+    "key": "1^3P_2:q",
+    "real": "0",
+    "mass": 1275.4
+   },
+   "daughters": [
+    {
+     "sector": "ud",
+     "key": "1^1S_0",
+     "reals": [
+      "+",
+      "0",
+      "-"
+     ],
+     "charge": null,
+     "mass": 139.57039,
+     "factor": 1.0,
+     "name": "pi"
+    },
+    {
+     "sector": "ud",
+     "key": "1^1S_0",
+     "reals": [
+      "+",
+      "0",
+      "-"
+     ],
+     "charge": null,
+     "mass": 139.57039,
+     "factor": 1.0,
+     "name": "pi"
+    }
+   ]
+  }
+ },
+ {
+  "id": "R22",
+  "desc": "G(eta(1295) --> a_0(980) pi)/G(eta(1295) --> sigma eta)",
+  "cls": "strong/strong",
+  "gi_row": 0,
+  "parent_name": "eta(1295)",
+  "data": 0.48,
+  "data_err": 0.22,
+  "quantity": "ratio",
+  "num": {
+   "kind": "strong",
+   "parent": {
+    "sector": "iso",
+    "key": "2^1S_0:q",
+    "real": "0",
+    "mass": 1293.7
+   },
+   "daughters": [
+    {
+     "sector": "ud",
+     "key": "1^3P_0",
+     "reals": [
+      "+",
+      "0",
+      "-"
+     ],
+     "charge": null,
+     "mass": 980.0,
+     "factor": 1.0,
+     "name": "a_0(980)"
+    },
+    {
+     "sector": "ud",
+     "key": "1^1S_0",
+     "reals": [
+      "+",
+      "0",
+      "-"
+     ],
+     "charge": null,
+     "mass": 139.57039,
+     "factor": 1.0,
+     "name": "pi"
+    }
+   ]
+  },
+  "den": {
+   "kind": "strong",
+   "parent": {
+    "sector": "iso",
+    "key": "2^1S_0:q",
+    "real": "0",
+    "mass": 1293.7
+   },
+   "daughters": [
+    {
+     "sector": "iso",
+     "key": "1^3P_0:q",
+     "reals": [
+      "0"
+     ],
+     "charge": null,
+     "mass": 475.0,
+     "factor": 1.0,
+     "name": "sigma"
+    },
+    {
+     "sector": "iso",
+     "key": "1^1S_0:q",
+     "reals": [
+      "0"
+     ],
+     "charge": null,
+     "mass": 547.86,
+     "factor": 1.0,
+     "name": "eta"
+    }
+   ]
+  }
+ },
+ {
+  "id": "R23",
+  "desc": "G(f_2'(1525) --> eta eta)/G(f_2'(1525) --> K Kbar)",
+  "cls": "strong/strong",
+  "gi_row": 0,
+  "parent_name": "f_2'(1525)",
+  "data": 0.1162943716815978,
+  "data_err": 0.02792400544518161,
+  "quantity": "ratio",
+  "num": {
+   "kind": "strong",
+   "parent": {
+    "sector": "iso",
+    "key": "1^3P_2:s",
+    "real": "0",
+    "mass": 1517.3
+   },
+   "daughters": [
+    {
+     "sector": "iso",
+     "key": "1^1S_0:q",
+     "reals": [
+      "0"
+     ],
+     "charge": null,
+     "mass": 547.86,
+     "factor": 1.0,
+     "name": "eta"
+    },
+    {
+     "sector": "iso",
+     "key": "1^1S_0:q",
+     "reals": [
+      "0"
+     ],
+     "charge": null,
+     "mass": 547.86,
+     "factor": 1.0,
+     "name": "eta"
+    }
+   ]
+  },
+  "den": {
+   "kind": "strong",
+   "parent": {
+    "sector": "iso",
+    "key": "1^3P_2:s",
+    "real": "0",
+    "mass": 1517.3
+   },
+   "daughters": [
+    {
+     "sector": "K",
+     "key": "1^1S_0",
+     "reals": [
+      "+",
+      "0"
+     ],
+     "charge": null,
+     "mass": 493.677,
+     "factor": 1.0,
+     "name": "K"
+    },
+    {
+     "sector": "K",
+     "key": "1^1S_0",
+     "reals": [
+      "-",
+      "0bar"
+     ],
+     "charge": null,
+     "mass": 493.677,
+     "factor": 1.0,
+     "name": "Kbar"
+    }
+   ]
+  }
+ },
+ {
+  "id": "R24",
+  "desc": "G(f_2'(1525) --> pi pi)/G(f_2'(1525) --> K Kbar)",
+  "cls": "strong/strong",
+  "gi_row": 0,
+  "parent_name": "f_2'(1525)",
+  "data": 0.009216879893403364,
+  "data_err": 0.001777616210636833,
+  "quantity": "ratio",
+  "num": {
+   "kind": "strong",
+   "parent": {
+    "sector": "iso",
+    "key": "1^3P_2:s",
+    "real": "0",
+    "mass": 1517.3
+   },
+   "daughters": [
+    {
+     "sector": "ud",
+     "key": "1^1S_0",
+     "reals": [
+      "+",
+      "0",
+      "-"
+     ],
+     "charge": null,
+     "mass": 139.57039,
+     "factor": 1.0,
+     "name": "pi"
+    },
+    {
+     "sector": "ud",
+     "key": "1^1S_0",
+     "reals": [
+      "+",
+      "0",
+      "-"
+     ],
+     "charge": null,
+     "mass": 139.57039,
+     "factor": 1.0,
+     "name": "pi"
+    }
+   ]
+  },
+  "den": {
+   "kind": "strong",
+   "parent": {
+    "sector": "iso",
+    "key": "1^3P_2:s",
+    "real": "0",
+    "mass": 1517.3
+   },
+   "daughters": [
+    {
+     "sector": "K",
+     "key": "1^1S_0",
+     "reals": [
+      "+",
+      "0"
+     ],
+     "charge": null,
+     "mass": 493.677,
+     "factor": 1.0,
+     "name": "K"
+    },
+    {
+     "sector": "K",
+     "key": "1^1S_0",
+     "reals": [
+      "-",
+      "0bar"
+     ],
+     "charge": null,
+     "mass": 493.677,
+     "factor": 1.0,
+     "name": "Kbar"
+    }
+   ]
+  }
+ },
+ {
+  "id": "R25",
+  "desc": "G(eta_2(1645) --> a_2(1320) pi)/G(eta_2(1645) --> a_0(980) pi)",
+  "cls": "strong/strong",
+  "gi_row": 0,
+  "parent_name": "eta_2(1645)",
+  "data": 13.12811950790861,
+  "data_err": 2.328522616315428,
+  "quantity": "ratio",
+  "num": {
+   "kind": "strong",
+   "parent": {
+    "sector": "iso",
+    "key": "1^1D_2:q",
+    "real": "0",
+    "mass": 1617.3
+   },
+   "daughters": [
+    {
+     "sector": "ud",
+     "key": "1^3P_2",
+     "reals": [
+      "+",
+      "0",
+      "-"
+     ],
+     "charge": null,
+     "mass": 1318.2,
+     "factor": 1.0,
+     "name": "a_2(1320)"
+    },
+    {
+     "sector": "ud",
+     "key": "1^1S_0",
+     "reals": [
+      "+",
+      "0",
+      "-"
+     ],
+     "charge": null,
+     "mass": 139.57039,
+     "factor": 1.0,
+     "name": "pi"
+    }
+   ]
+  },
+  "den": {
+   "kind": "strong",
+   "parent": {
+    "sector": "iso",
+    "key": "1^1D_2:q",
+    "real": "0",
+    "mass": 1617.3
+   },
+   "daughters": [
+    {
+     "sector": "ud",
+     "key": "1^3P_0",
+     "reals": [
+      "+",
+      "0",
+      "-"
+     ],
+     "charge": null,
+     "mass": 980.0,
+     "factor": 1.0,
+     "name": "a_0(980)"
+    },
+    {
+     "sector": "ud",
+     "key": "1^1S_0",
+     "reals": [
+      "+",
+      "0",
+      "-"
+     ],
+     "charge": null,
+     "mass": 139.57039,
+     "factor": 1.0,
+     "name": "pi"
+    }
+   ]
+  }
+ },
+ {
+  "id": "R26",
+  "desc": "G(f_0(1710) --> eta eta)/G(f_0(1710) --> K Kbar)",
+  "cls": "strong/strong",
+  "gi_row": 1,
+  "parent_name": "f_0(1710)",
+  "data": 0.48,
+  "data_err": 0.15,
+  "quantity": "ratio",
+  "num": {
+   "kind": "strong",
+   "parent": {
+    "sector": "iso",
+    "key": "2^3P_0:s",
+    "real": "0",
+    "mass": 1723.0
+   },
+   "daughters": [
+    {
+     "sector": "iso",
+     "key": "1^1S_0:q",
+     "reals": [
+      "0"
+     ],
+     "charge": null,
+     "mass": 547.86,
+     "factor": 1.0,
+     "name": "eta"
+    },
+    {
+     "sector": "iso",
+     "key": "1^1S_0:q",
+     "reals": [
+      "0"
+     ],
+     "charge": null,
+     "mass": 547.86,
+     "factor": 1.0,
+     "name": "eta"
+    }
+   ]
+  },
+  "den": {
+   "kind": "strong",
+   "parent": {
+    "sector": "iso",
+    "key": "2^3P_0:s",
+    "real": "0",
+    "mass": 1723.0
+   },
+   "daughters": [
+    {
+     "sector": "K",
+     "key": "1^1S_0",
+     "reals": [
+      "+",
+      "0"
+     ],
+     "charge": null,
+     "mass": 493.677,
+     "factor": 1.0,
+     "name": "K"
+    },
+    {
+     "sector": "K",
+     "key": "1^1S_0",
+     "reals": [
+      "-",
+      "0bar"
+     ],
+     "charge": null,
+     "mass": 493.677,
+     "factor": 1.0,
+     "name": "Kbar"
+    }
+   ]
+  }
+ },
+ {
+  "id": "R27",
+  "desc": "G(f_0(1710) --> pi pi)/G(f_0(1710) --> K Kbar)",
+  "cls": "strong/strong",
+  "gi_row": 1,
+  "parent_name": "f_0(1710)",
+  "data": 0.2335906711843166,
+  "data_err": 0.04735922816781658,
+  "quantity": "ratio",
+  "num": {
+   "kind": "strong",
+   "parent": {
+    "sector": "iso",
+    "key": "2^3P_0:s",
+    "real": "0",
+    "mass": 1723.0
+   },
+   "daughters": [
+    {
+     "sector": "ud",
+     "key": "1^1S_0",
+     "reals": [
+      "+",
+      "0",
+      "-"
+     ],
+     "charge": null,
+     "mass": 139.57039,
+     "factor": 1.0,
+     "name": "pi"
+    },
+    {
+     "sector": "ud",
+     "key": "1^1S_0",
+     "reals": [
+      "+",
+      "0",
+      "-"
+     ],
+     "charge": null,
+     "mass": 139.57039,
+     "factor": 1.0,
+     "name": "pi"
+    }
+   ]
+  },
+  "den": {
+   "kind": "strong",
+   "parent": {
+    "sector": "iso",
+    "key": "2^3P_0:s",
+    "real": "0",
+    "mass": 1723.0
+   },
+   "daughters": [
+    {
+     "sector": "K",
+     "key": "1^1S_0",
+     "reals": [
+      "+",
+      "0"
+     ],
+     "charge": null,
+     "mass": 493.677,
+     "factor": 1.0,
+     "name": "K"
+    },
+    {
+     "sector": "K",
+     "key": "1^1S_0",
+     "reals": [
+      "-",
+      "0bar"
+     ],
+     "charge": null,
+     "mass": 493.677,
+     "factor": 1.0,
+     "name": "Kbar"
+    }
+   ]
+  }
+ },
+ {
+  "id": "R28",
+  "desc": "G(eta_2(1870) --> a_2(1320) pi)/G(eta_2(1870) --> f_2(1270) eta)",
+  "cls": "strong/strong",
+  "gi_row": 0,
+  "parent_name": "eta_2(1870)",
+  "data": 1.739922534631922,
+  "data_err": 0.3933840674975544,
+  "quantity": "ratio",
+  "num": {
+   "kind": "strong",
+   "parent": {
+    "sector": "iso",
+    "key": "1^1D_2:s",
+    "real": "0",
+    "mass": 1841.7
+   },
+   "daughters": [
+    {
+     "sector": "ud",
+     "key": "1^3P_2",
+     "reals": [
+      "+",
+      "0",
+      "-"
+     ],
+     "charge": null,
+     "mass": 1318.2,
+     "factor": 1.0,
+     "name": "a_2(1320)"
+    },
+    {
+     "sector": "ud",
+     "key": "1^1S_0",
+     "reals": [
+      "+",
+      "0",
+      "-"
+     ],
+     "charge": null,
+     "mass": 139.57039,
+     "factor": 1.0,
+     "name": "pi"
+    }
+   ]
+  },
+  "den": {
+   "kind": "strong",
+   "parent": {
+    "sector": "iso",
+    "key": "1^1D_2:s",
+    "real": "0",
+    "mass": 1841.7
+   },
+   "daughters": [
+    {
+     "sector": "iso",
+     "key": "1^3P_2:q",
+     "reals": [
+      "0"
+     ],
+     "charge": null,
+     "mass": 1275.4,
+     "factor": 1.0,
+     "name": "f_2(1270)"
+    },
+    {
+     "sector": "iso",
+     "key": "1^1S_0:q",
+     "reals": [
+      "0"
+     ],
+     "charge": null,
+     "mass": 547.86,
+     "factor": 1.0,
+     "name": "eta"
+    }
+   ]
+  }
+ },
+ {
+  "id": "R29",
+  "desc": "G(eta_2(1870) --> a_2(1320) pi)/G(eta_2(1870) --> a_0(980) pi)",
+  "cls": "strong/strong",
+  "gi_row": 0,
+  "parent_name": "eta_2(1870)",
+  "data": 32.6,
+  "data_err": 12.6,
+  "quantity": "ratio",
+  "num": {
+   "kind": "strong",
+   "parent": {
+    "sector": "iso",
+    "key": "1^1D_2:s",
+    "real": "0",
+    "mass": 1841.7
+   },
+   "daughters": [
+    {
+     "sector": "ud",
+     "key": "1^3P_2",
+     "reals": [
+      "+",
+      "0",
+      "-"
+     ],
+     "charge": null,
+     "mass": 1318.2,
+     "factor": 1.0,
+     "name": "a_2(1320)"
+    },
+    {
+     "sector": "ud",
+     "key": "1^1S_0",
+     "reals": [
+      "+",
+      "0",
+      "-"
+     ],
+     "charge": null,
+     "mass": 139.57039,
+     "factor": 1.0,
+     "name": "pi"
+    }
+   ]
+  },
+  "den": {
+   "kind": "strong",
+   "parent": {
+    "sector": "iso",
+    "key": "1^1D_2:s",
+    "real": "0",
+    "mass": 1841.7
+   },
+   "daughters": [
+    {
+     "sector": "ud",
+     "key": "1^3P_0",
+     "reals": [
+      "+",
+      "0",
+      "-"
+     ],
+     "charge": null,
+     "mass": 980.0,
+     "factor": 1.0,
+     "name": "a_0(980)"
+    },
+    {
+     "sector": "ud",
+     "key": "1^1S_0",
+     "reals": [
+      "+",
+      "0",
+      "-"
+     ],
+     "charge": null,
+     "mass": 139.57039,
+     "factor": 1.0,
+     "name": "pi"
+    }
+   ]
+  }
+ },
+ {
+  "id": "R30",
+  "desc": "G(eta_2(1870) --> a_0(980) pi)/G(eta_2(1870) --> f_2(1270) eta)",
+  "cls": "strong/strong",
+  "gi_row": 0,
+  "parent_name": "eta_2(1870)",
+  "data": 0.48,
+  "data_err": 0.45,
+  "quantity": "ratio",
+  "num": {
+   "kind": "strong",
+   "parent": {
+    "sector": "iso",
+    "key": "1^1D_2:s",
+    "real": "0",
+    "mass": 1841.7
+   },
+   "daughters": [
+    {
+     "sector": "ud",
+     "key": "1^3P_0",
+     "reals": [
+      "+",
+      "0",
+      "-"
+     ],
+     "charge": null,
+     "mass": 980.0,
+     "factor": 1.0,
+     "name": "a_0(980)"
+    },
+    {
+     "sector": "ud",
+     "key": "1^1S_0",
+     "reals": [
+      "+",
+      "0",
+      "-"
+     ],
+     "charge": null,
+     "mass": 139.57039,
+     "factor": 1.0,
+     "name": "pi"
+    }
+   ]
+  },
+  "den": {
+   "kind": "strong",
+   "parent": {
+    "sector": "iso",
+    "key": "1^1D_2:s",
+    "real": "0",
+    "mass": 1841.7
+   },
+   "daughters": [
+    {
+     "sector": "iso",
+     "key": "1^3P_2:q",
+     "reals": [
+      "0"
+     ],
+     "charge": null,
+     "mass": 1275.4,
+     "factor": 1.0,
+     "name": "f_2(1270)"
+    },
+    {
+     "sector": "iso",
+     "key": "1^1S_0:q",
+     "reals": [
+      "0"
+     ],
+     "charge": null,
+     "mass": 547.86,
+     "factor": 1.0,
+     "name": "eta"
+    }
+   ]
+  }
+ },
+ {
+  "id": "R31",
+  "desc": "G(f_2(1950) --> eta eta)/G(f_2(1950) --> pi+ pi-)",
+  "cls": "strong/strong",
+  "gi_row": 0,
+  "parent_name": "f_2(1950)",
+  "data": 0.14,
+  "data_err": 0.05,
+  "quantity": "ratio",
+  "num": {
+   "kind": "strong",
+   "parent": {
+    "sector": "iso",
+    "key": "2^3P_2:q",
+    "real": "0",
+    "mass": 1936.0
+   },
+   "daughters": [
+    {
+     "sector": "iso",
+     "key": "1^1S_0:q",
+     "reals": [
+      "0"
+     ],
+     "charge": null,
+     "mass": 547.86,
+     "factor": 1.0,
+     "name": "eta"
+    },
+    {
+     "sector": "iso",
+     "key": "1^1S_0:q",
+     "reals": [
+      "0"
+     ],
+     "charge": null,
+     "mass": 547.86,
+     "factor": 1.0,
+     "name": "eta"
+    }
+   ]
+  },
+  "den": {
+   "kind": "strong",
+   "parent": {
+    "sector": "iso",
+    "key": "2^3P_2:q",
+    "real": "0",
+    "mass": 1936.0
+   },
+   "daughters": [
+    {
+     "sector": "ud",
+     "key": "1^1S_0",
+     "reals": [
+      "+"
+     ],
+     "charge": 1,
+     "mass": 139.57039,
+     "factor": 1.0,
+     "name": "pi+"
+    },
+    {
+     "sector": "ud",
+     "key": "1^1S_0",
+     "reals": [
+      "-"
+     ],
+     "charge": -1,
+     "mass": 139.57039,
+     "factor": 1.0,
+     "name": "pi-"
+    }
+   ]
+  }
+ },
+ {
+  "id": "R32",
+  "desc": "G(f_4(2050) --> K Kbar)/G(f_4(2050) --> pi pi)",
+  "cls": "strong/strong",
+  "gi_row": 1,
+  "parent_name": "f_4(2050)",
+  "data": 0.04,
+  "data_err": 0.015,
+  "quantity": "ratio",
+  "num": {
+   "kind": "strong",
+   "parent": {
+    "sector": "iso",
+    "key": "1^3F_4:q",
+    "real": "0",
+    "mass": 2018.0
+   },
+   "daughters": [
+    {
+     "sector": "K",
+     "key": "1^1S_0",
+     "reals": [
+      "+",
+      "0"
+     ],
+     "charge": null,
+     "mass": 493.677,
+     "factor": 1.0,
+     "name": "K"
+    },
+    {
+     "sector": "K",
+     "key": "1^1S_0",
+     "reals": [
+      "-",
+      "0bar"
+     ],
+     "charge": null,
+     "mass": 493.677,
+     "factor": 1.0,
+     "name": "Kbar"
+    }
+   ]
+  },
+  "den": {
+   "kind": "strong",
+   "parent": {
+    "sector": "iso",
+    "key": "1^3F_4:q",
+    "real": "0",
+    "mass": 2018.0
+   },
+   "daughters": [
+    {
+     "sector": "ud",
+     "key": "1^1S_0",
+     "reals": [
+      "+",
+      "0",
+      "-"
+     ],
+     "charge": null,
+     "mass": 139.57039,
+     "factor": 1.0,
+     "name": "pi"
+    },
+    {
+     "sector": "ud",
+     "key": "1^1S_0",
+     "reals": [
+      "+",
+      "0",
+      "-"
+     ],
+     "charge": null,
+     "mass": 139.57039,
+     "factor": 1.0,
+     "name": "pi"
+    }
+   ]
+  }
+ },
+ {
+  "id": "R33",
+  "desc": "G(f_2(2150) --> K Kbar)/G(f_2(2150) --> eta eta)",
+  "cls": "strong/strong",
+  "gi_row": 0,
+  "parent_name": "f_2(2150)",
+  "data": 1.28,
+  "data_err": 0.23,
+  "quantity": "ratio",
+  "num": {
+   "kind": "strong",
+   "parent": {
+    "sector": "iso",
+    "key": "1^3F_2:s",
+    "real": "0",
+    "mass": 2157.0
+   },
+   "daughters": [
+    {
+     "sector": "K",
+     "key": "1^1S_0",
+     "reals": [
+      "+",
+      "0"
+     ],
+     "charge": null,
+     "mass": 493.677,
+     "factor": 1.0,
+     "name": "K"
+    },
+    {
+     "sector": "K",
+     "key": "1^1S_0",
+     "reals": [
+      "-",
+      "0bar"
+     ],
+     "charge": null,
+     "mass": 493.677,
+     "factor": 1.0,
+     "name": "Kbar"
+    }
+   ]
+  },
+  "den": {
+   "kind": "strong",
+   "parent": {
+    "sector": "iso",
+    "key": "1^3F_2:s",
+    "real": "0",
+    "mass": 2157.0
+   },
+   "daughters": [
+    {
+     "sector": "iso",
+     "key": "1^1S_0:q",
+     "reals": [
+      "0"
+     ],
+     "charge": null,
+     "mass": 547.86,
+     "factor": 1.0,
+     "name": "eta"
+    },
+    {
+     "sector": "iso",
+     "key": "1^1S_0:q",
+     "reals": [
+      "0"
+     ],
+     "charge": null,
+     "mass": 547.86,
+     "factor": 1.0,
+     "name": "eta"
+    }
+   ]
+  }
+ },
+ {
+  "id": "R34",
+  "desc": "G(f_2(2150) --> f_2(1270) eta)/G(f_2(2150) --> a_2(1320) pi)",
+  "cls": "strong/strong",
+  "gi_row": 0,
+  "parent_name": "f_2(2150)",
+  "data": 0.79,
+  "data_err": 0.11,
+  "quantity": "ratio",
+  "num": {
+   "kind": "strong",
+   "parent": {
+    "sector": "iso",
+    "key": "1^3F_2:s",
+    "real": "0",
+    "mass": 2157.0
+   },
+   "daughters": [
+    {
+     "sector": "iso",
+     "key": "1^3P_2:q",
+     "reals": [
+      "0"
+     ],
+     "charge": null,
+     "mass": 1275.4,
+     "factor": 1.0,
+     "name": "f_2(1270)"
+    },
+    {
+     "sector": "iso",
+     "key": "1^1S_0:q",
+     "reals": [
+      "0"
+     ],
+     "charge": null,
+     "mass": 547.86,
+     "factor": 1.0,
+     "name": "eta"
+    }
+   ]
+  },
+  "den": {
+   "kind": "strong",
+   "parent": {
+    "sector": "iso",
+    "key": "1^3F_2:s",
+    "real": "0",
+    "mass": 2157.0
+   },
+   "daughters": [
+    {
+     "sector": "ud",
+     "key": "1^3P_2",
+     "reals": [
+      "+",
+      "0",
+      "-"
+     ],
+     "charge": null,
+     "mass": 1318.2,
+     "factor": 1.0,
+     "name": "a_2(1320)"
+    },
+    {
+     "sector": "ud",
+     "key": "1^1S_0",
+     "reals": [
+      "+",
+      "0",
+      "-"
+     ],
+     "charge": null,
+     "mass": 139.57039,
+     "factor": 1.0,
+     "name": "pi"
+    }
+   ]
+  }
+ },
+ {
+  "id": "R35",
+  "desc": "G(chi_c0(1P) --> gamma gamma)/G(chi_c0(1P) --> gamma J/psi(1S))",
+  "cls": "two-photon/radiative",
+  "gi_row": 0,
+  "parent_name": "chi_c0(1P)",
+  "data": 0.014482490288695,
+  "data_err": 0.001219778617191305,
+  "quantity": "ratio",
+  "num": {
+   "kind": "two-photon",
+   "parent": {
+    "sector": "cc",
+    "key": "1^3P_0",
+    "real": "0",
+    "mass": 3415.5
+   },
+   "daughters": []
+  },
+  "den": {
+   "kind": "radiative",
+   "parent": {
+    "sector": "cc",
+    "key": "1^3P_0",
+    "real": "0",
+    "mass": 3415.5
+   },
+   "daughters": [
+    {
+     "sector": "cc",
+     "key": "1^3S_1",
+     "reals": [
+      "0"
+     ],
+     "charge": null,
+     "mass": 3096.9,
+     "factor": 1.0,
+     "name": "J/psi(1S)"
+    }
+   ]
+  }
+ },
+ {
+  "id": "R36",
+  "desc": "G(chi_c2(1P) --> gamma gamma)/G(chi_c2(1P) --> gamma J/psi(1S))",
+  "cls": "two-photon/radiative",
+  "gi_row": 0,
+  "parent_name": "chi_c2(1P)",
+  "data": 0.00152100558200953,
+  "data_err": 6.982953813671258e-05,
+  "quantity": "ratio",
+  "num": {
+   "kind": "two-photon",
+   "parent": {
+    "sector": "cc",
+    "key": "1^3P_2",
+    "real": "0",
+    "mass": 3556.17
+   },
+   "daughters": []
+  },
+  "den": {
+   "kind": "radiative",
+   "parent": {
+    "sector": "cc",
+    "key": "1^3P_2",
+    "real": "0",
+    "mass": 3556.17
+   },
+   "daughters": [
+    {
+     "sector": "cc",
+     "key": "1^3S_1",
+     "reals": [
+      "0"
+     ],
+     "charge": null,
+     "mass": 3096.9,
+     "factor": 1.0,
+     "name": "J/psi(1S)"
+    }
+   ]
+  }
+ },
+ {
+  "id": "R37",
+  "desc": "G(chi_c2(1P) --> gamma gamma)/G(chi_c0(1P) --> gamma gamma)",
+  "cls": "two-photon/two-photon",
+  "gi_row": 0,
+  "parent_name": "chi_c2(1P)",
+  "data": 0.2915117252931323,
+  "data_err": 0.02790898104160325,
+  "quantity": "ratio",
+  "num": {
+   "kind": "two-photon",
+   "parent": {
+    "sector": "cc",
+    "key": "1^3P_2",
+    "real": "0",
+    "mass": 3556.17
+   },
+   "daughters": []
+  },
+  "den": {
+   "kind": "two-photon",
+   "parent": {
+    "sector": "cc",
+    "key": "1^3P_2",
+    "real": "0",
+    "mass": 3556.17
+   },
+   "daughters": []
+  }
+ },
+ {
+  "id": "R38",
+  "desc": "G(psi_2(3823) --> chi_c2 gamma)/G(psi_2(3823) --> chi_c1 gamma)",
+  "cls": "radiative/radiative",
+  "gi_row": 0,
+  "parent_name": "psi_2(3823)",
+  "data": 0.28,
+  "data_err": 0.1266123775561495,
+  "quantity": "ratio",
+  "num": {
+   "kind": "radiative",
+   "parent": {
+    "sector": "cc",
+    "key": "1^3D_2",
+    "real": "0",
+    "mass": 3823.5
+   },
+   "daughters": [
+    {
+     "sector": "cc",
+     "key": "1^3P_2",
+     "reals": [
+      "0"
+     ],
+     "charge": null,
+     "mass": 3556.17,
+     "factor": 1.0,
+     "name": "chi_c2"
+    }
+   ]
+  },
+  "den": {
+   "kind": "radiative",
+   "parent": {
+    "sector": "cc",
+    "key": "1^3D_2",
+    "real": "0",
+    "mass": 3823.5
+   },
+   "daughters": [
+    {
+     "sector": "cc",
+     "key": "1^3P_1",
+     "reals": [
+      "0"
+     ],
+     "charge": null,
+     "mass": 3510.67,
+     "factor": 1.0,
+     "name": "chi_c1"
+    }
+   ]
+  }
+ },
+ {
+  "id": "R39",
+  "desc": "G(chi_c1(3872) --> gamma psi(2S))/G(chi_c1(3872) --> gamma J/psi)",
+  "cls": "radiative/radiative",
+  "gi_row": 0,
+  "parent_name": "chi_c1(3872)",
+  "data": 1.67,
+  "data_err": 0.2469817807045694,
+  "quantity": "ratio",
+  "num": {
+   "kind": "radiative",
+   "parent": {
+    "sector": "cc",
+    "key": "2^3P_1",
+    "real": "0",
+    "mass": 3871.64
+   },
+   "daughters": [
+    {
+     "sector": "cc",
+     "key": "2^3S_1",
+     "reals": [
+      "0"
+     ],
+     "charge": null,
+     "mass": 3686.1,
+     "factor": 1.0,
+     "name": "psi(2S)"
+    }
+   ]
+  },
+  "den": {
+   "kind": "radiative",
+   "parent": {
+    "sector": "cc",
+    "key": "2^3P_1",
+    "real": "0",
+    "mass": 3871.64
+   },
+   "daughters": [
+    {
+     "sector": "cc",
+     "key": "1^3S_1",
+     "reals": [
+      "0"
+     ],
+     "charge": null,
+     "mass": 3096.9,
+     "factor": 1.0,
+     "name": "J/psi"
+    }
+   ]
+  }
+ },
+ {
+  "id": "R40",
+  "desc": "G(K_1(1270) --> K*(892) pi)/G(K_1(1270) --> K rho)",
+  "cls": "strong/strong",
+  "gi_row": 0,
+  "parent_name": "K_1(1270)",
+  "data": 0.3387424844494152,
+  "data_err": 0.0826045201334306,
+  "quantity": "ratio",
+  "num": {
+   "kind": "strong",
+   "parent": {
+    "sector": "K",
+    "key": "1^1P_1",
+    "real": "+",
+    "mass": 1256.0
+   },
+   "daughters": [
+    {
+     "sector": "K",
+     "key": "1^3S_1",
+     "reals": [
+      "+",
+      "0",
+      "-",
+      "0bar"
+     ],
+     "charge": null,
+     "mass": 891.88,
+     "factor": 1.0,
+     "name": "K*(892)"
+    },
+    {
+     "sector": "ud",
+     "key": "1^1S_0",
+     "reals": [
+      "+",
+      "0",
+      "-"
+     ],
+     "charge": null,
+     "mass": 139.57039,
+     "factor": 1.0,
+     "name": "pi"
+    }
+   ]
+  },
+  "den": {
+   "kind": "strong",
+   "parent": {
+    "sector": "K",
+    "key": "1^1P_1",
+    "real": "+",
+    "mass": 1256.0
+   },
+   "daughters": [
+    {
+     "sector": "K",
+     "key": "1^1S_0",
+     "reals": [
+      "+",
+      "0"
+     ],
+     "charge": null,
+     "mass": 493.677,
+     "factor": 1.0,
+     "name": "K"
+    },
+    {
+     "sector": "ud",
+     "key": "1^3S_1",
+     "reals": [
+      "+",
+      "0",
+      "-"
+     ],
+     "charge": null,
+     "mass": 775.3,
+     "factor": 1.0,
+     "name": "rho"
+    }
+   ]
+  }
+ },
+ {
+  "id": "R41",
+  "desc": "G(K_0*(1430) --> K eta)/G(K_0*(1430) --> K pi)",
+  "cls": "strong/strong",
+  "gi_row": 0,
+  "parent_name": "K_0^*(1430)",
+  "data": 0.092,
+  "data_err": 0.031140581547499952,
+  "quantity": "ratio",
+  "num": {
+   "kind": "strong",
+   "parent": {
+    "sector": "K",
+    "key": "2^3P_0",
+    "real": "+",
+    "mass": 1425.0
+   },
+   "daughters": [
+    {
+     "sector": "K",
+     "key": "1^1S_0",
+     "reals": [
+      "+",
+      "0"
+     ],
+     "charge": null,
+     "mass": 493.677,
+     "factor": 1.0,
+     "name": "K"
+    },
+    {
+     "sector": "iso",
+     "key": "1^1S_0:q",
+     "reals": [
+      "0"
+     ],
+     "charge": null,
+     "mass": 547.86,
+     "factor": 1.0,
+     "name": "eta"
+    }
+   ]
+  },
+  "den": {
+   "kind": "strong",
+   "parent": {
+    "sector": "K",
+    "key": "2^3P_0",
+    "real": "+",
+    "mass": 1425.0
+   },
+   "daughters": [
+    {
+     "sector": "K",
+     "key": "1^1S_0",
+     "reals": [
+      "+",
+      "0"
+     ],
+     "charge": null,
+     "mass": 493.677,
+     "factor": 1.0,
+     "name": "K"
+    },
+    {
+     "sector": "ud",
+     "key": "1^1S_0",
+     "reals": [
+      "+",
+      "0",
+      "-"
+     ],
+     "charge": null,
+     "mass": 139.57039,
+     "factor": 1.0,
+     "name": "pi"
+    }
+   ]
+  }
+ },
+ {
+  "id": "R42",
+  "desc": "G(K_0*(1430) --> K eta'(958))/G(K_0*(1430) --> K pi)",
+  "cls": "strong/strong",
+  "gi_row": 1,
+  "parent_name": "K_0^*(1430)",
+  "data": 0.397,
+  "data_err": 0.08373768566183329,
+  "quantity": "ratio",
+  "num": {
+   "kind": "strong",
+   "parent": {
+    "sector": "K",
+    "key": "2^3P_0",
+    "real": "+",
+    "mass": 1425.0
+   },
+   "daughters": [
+    {
+     "sector": "K",
+     "key": "1^1S_0",
+     "reals": [
+      "+",
+      "0"
+     ],
+     "charge": null,
+     "mass": 493.677,
+     "factor": 1.0,
+     "name": "K"
+    },
+    {
+     "sector": "iso",
+     "key": "1^1S_0:s",
+     "reals": [
+      "0"
+     ],
+     "charge": null,
+     "mass": 957.78,
+     "factor": 1.0,
+     "name": "eta'(958)"
+    }
+   ]
+  },
+  "den": {
+   "kind": "strong",
+   "parent": {
+    "sector": "K",
+    "key": "2^3P_0",
+    "real": "+",
+    "mass": 1425.0
+   },
+   "daughters": [
+    {
+     "sector": "K",
+     "key": "1^1S_0",
+     "reals": [
+      "+",
+      "0"
+     ],
+     "charge": null,
+     "mass": 493.677,
+     "factor": 1.0,
+     "name": "K"
+    },
+    {
+     "sector": "ud",
+     "key": "1^1S_0",
+     "reals": [
+      "+",
+      "0",
+      "-"
+     ],
+     "charge": null,
+     "mass": 139.57039,
+     "factor": 1.0,
+     "name": "pi"
+    }
+   ]
+  }
+ },
+ {
+  "id": "R43",
+  "desc": "G(K_2*(1430) --> K*(892) pi)/G(K_2*(1430) --> K pi)",
+  "cls": "strong/strong",
+  "gi_row": 0,
+  "parent_name": "K_2^*(1430)",
+  "data": 0.4955702002679053,
+  "data_err": 0.03362984550705887,
+  "quantity": "ratio",
+  "num": {
+   "kind": "strong",
+   "parent": {
+    "sector": "K",
+    "key": "1^3P_2",
+    "real": "+",
+    "mass": 1427.3
+   },
+   "daughters": [
+    {
+     "sector": "K",
+     "key": "1^3S_1",
+     "reals": [
+      "+",
+      "0",
+      "-",
+      "0bar"
+     ],
+     "charge": null,
+     "mass": 891.88,
+     "factor": 1.0,
+     "name": "K*(892)"
+    },
+    {
+     "sector": "ud",
+     "key": "1^1S_0",
+     "reals": [
+      "+",
+      "0",
+      "-"
+     ],
+     "charge": null,
+     "mass": 139.57039,
+     "factor": 1.0,
+     "name": "pi"
+    }
+   ]
+  },
+  "den": {
+   "kind": "strong",
+   "parent": {
+    "sector": "K",
+    "key": "1^3P_2",
+    "real": "+",
+    "mass": 1427.3
+   },
+   "daughters": [
+    {
+     "sector": "K",
+     "key": "1^1S_0",
+     "reals": [
+      "+",
+      "0"
+     ],
+     "charge": null,
+     "mass": 493.677,
+     "factor": 1.0,
+     "name": "K"
+    },
+    {
+     "sector": "ud",
+     "key": "1^1S_0",
+     "reals": [
+      "+",
+      "0",
+      "-"
+     ],
+     "charge": null,
+     "mass": 139.57039,
+     "factor": 1.0,
+     "name": "pi"
+    }
+   ]
+  }
+ },
+ {
+  "id": "R44",
+  "desc": "G(K_2*(1430) --> K omega)/G(K_2*(1430) --> K pi)",
+  "cls": "strong/strong",
+  "gi_row": 0,
+  "parent_name": "K_2^*(1430)",
+  "data": 0.05860595040651558,
+  "data_err": 0.0170244635426904,
+  "quantity": "ratio",
+  "num": {
+   "kind": "strong",
+   "parent": {
+    "sector": "K",
+    "key": "1^3P_2",
+    "real": "+",
+    "mass": 1427.3
+   },
+   "daughters": [
+    {
+     "sector": "K",
+     "key": "1^1S_0",
+     "reals": [
+      "+",
+      "0"
+     ],
+     "charge": null,
+     "mass": 493.677,
+     "factor": 1.0,
+     "name": "K"
+    },
+    {
+     "sector": "iso",
+     "key": "1^3S_1:q",
+     "reals": [
+      "0"
+     ],
+     "charge": null,
+     "mass": 782.66,
+     "factor": 1.0,
+     "name": "omega"
+    }
+   ]
+  },
+  "den": {
+   "kind": "strong",
+   "parent": {
+    "sector": "K",
+    "key": "1^3P_2",
+    "real": "+",
+    "mass": 1427.3
+   },
+   "daughters": [
+    {
+     "sector": "K",
+     "key": "1^1S_0",
+     "reals": [
+      "+",
+      "0"
+     ],
+     "charge": null,
+     "mass": 493.677,
+     "factor": 1.0,
+     "name": "K"
+    },
+    {
+     "sector": "ud",
+     "key": "1^1S_0",
+     "reals": [
+      "+",
+      "0",
+      "-"
+     ],
+     "charge": null,
+     "mass": 139.57039,
+     "factor": 1.0,
+     "name": "pi"
+    }
+   ]
+  }
+ },
+ {
+  "id": "R45",
+  "desc": "G(K_2*(1430) --> K rho)/G(K_2*(1430) --> K pi)",
+  "cls": "strong/strong",
+  "gi_row": 0,
+  "parent_name": "K_2^*(1430)",
+  "data": 0.1736636738210612,
+  "data_err": 0.01676914954356891,
+  "quantity": "ratio",
+  "num": {
+   "kind": "strong",
+   "parent": {
+    "sector": "K",
+    "key": "1^3P_2",
+    "real": "+",
+    "mass": 1427.3
+   },
+   "daughters": [
+    {
+     "sector": "K",
+     "key": "1^1S_0",
+     "reals": [
+      "+",
+      "0"
+     ],
+     "charge": null,
+     "mass": 493.677,
+     "factor": 1.0,
+     "name": "K"
+    },
+    {
+     "sector": "ud",
+     "key": "1^3S_1",
+     "reals": [
+      "+",
+      "0",
+      "-"
+     ],
+     "charge": null,
+     "mass": 775.3,
+     "factor": 1.0,
+     "name": "rho"
+    }
+   ]
+  },
+  "den": {
+   "kind": "strong",
+   "parent": {
+    "sector": "K",
+    "key": "1^3P_2",
+    "real": "+",
+    "mass": 1427.3
+   },
+   "daughters": [
+    {
+     "sector": "K",
+     "key": "1^1S_0",
+     "reals": [
+      "+",
+      "0"
+     ],
+     "charge": null,
+     "mass": 493.677,
+     "factor": 1.0,
+     "name": "K"
+    },
+    {
+     "sector": "ud",
+     "key": "1^1S_0",
+     "reals": [
+      "+",
+      "0",
+      "-"
+     ],
+     "charge": null,
+     "mass": 139.57039,
+     "factor": 1.0,
+     "name": "pi"
+    }
+   ]
+  }
+ },
+ {
+  "id": "R46",
+  "desc": "G(K_2*(1430) --> K rho)/G(K_2*(1430) --> K*(892) pi)",
+  "cls": "strong/strong",
+  "gi_row": 0,
+  "parent_name": "K_2^*(1430)",
+  "data": 0.3504320351126411,
+  "data_err": 0.0310464686567948,
+  "quantity": "ratio",
+  "num": {
+   "kind": "strong",
+   "parent": {
+    "sector": "K",
+    "key": "1^3P_2",
+    "real": "+",
+    "mass": 1427.3
+   },
+   "daughters": [
+    {
+     "sector": "K",
+     "key": "1^1S_0",
+     "reals": [
+      "+",
+      "0"
+     ],
+     "charge": null,
+     "mass": 493.677,
+     "factor": 1.0,
+     "name": "K"
+    },
+    {
+     "sector": "ud",
+     "key": "1^3S_1",
+     "reals": [
+      "+",
+      "0",
+      "-"
+     ],
+     "charge": null,
+     "mass": 775.3,
+     "factor": 1.0,
+     "name": "rho"
+    }
+   ]
+  },
+  "den": {
+   "kind": "strong",
+   "parent": {
+    "sector": "K",
+    "key": "1^3P_2",
+    "real": "+",
+    "mass": 1427.3
+   },
+   "daughters": [
+    {
+     "sector": "K",
+     "key": "1^3S_1",
+     "reals": [
+      "+",
+      "0",
+      "-",
+      "0bar"
+     ],
+     "charge": null,
+     "mass": 891.88,
+     "factor": 1.0,
+     "name": "K*(892)"
+    },
+    {
+     "sector": "ud",
+     "key": "1^1S_0",
+     "reals": [
+      "+",
+      "0",
+      "-"
+     ],
+     "charge": null,
+     "mass": 139.57039,
+     "factor": 1.0,
+     "name": "pi"
+    }
+   ]
+  }
+ },
+ {
+  "id": "R47",
+  "desc": "G(K_2*(1430) --> K omega)/G(K_2*(1430) --> K*(892) pi)",
+  "cls": "strong/strong",
+  "gi_row": 0,
+  "parent_name": "K_2^*(1430)",
+  "data": 0.1182596338012923,
+  "data_err": 0.03437108075328973,
+  "quantity": "ratio",
+  "num": {
+   "kind": "strong",
+   "parent": {
+    "sector": "K",
+    "key": "1^3P_2",
+    "real": "+",
+    "mass": 1427.3
+   },
+   "daughters": [
+    {
+     "sector": "K",
+     "key": "1^1S_0",
+     "reals": [
+      "+",
+      "0"
+     ],
+     "charge": null,
+     "mass": 493.677,
+     "factor": 1.0,
+     "name": "K"
+    },
+    {
+     "sector": "iso",
+     "key": "1^3S_1:q",
+     "reals": [
+      "0"
+     ],
+     "charge": null,
+     "mass": 782.66,
+     "factor": 1.0,
+     "name": "omega"
+    }
+   ]
+  },
+  "den": {
+   "kind": "strong",
+   "parent": {
+    "sector": "K",
+    "key": "1^3P_2",
+    "real": "+",
+    "mass": 1427.3
+   },
+   "daughters": [
+    {
+     "sector": "K",
+     "key": "1^3S_1",
+     "reals": [
+      "+",
+      "0",
+      "-",
+      "0bar"
+     ],
+     "charge": null,
+     "mass": 891.88,
+     "factor": 1.0,
+     "name": "K*(892)"
+    },
+    {
+     "sector": "ud",
+     "key": "1^1S_0",
+     "reals": [
+      "+",
+      "0",
+      "-"
+     ],
+     "charge": null,
+     "mass": 139.57039,
+     "factor": 1.0,
+     "name": "pi"
+    }
+   ]
+  }
+ },
+ {
+  "id": "R48",
+  "desc": "G(K_2*(1430) --> K eta)/G(K_2*(1430) --> K*(892) pi)",
+  "cls": "strong/strong",
+  "gi_row": 0,
+  "parent_name": "K_2^*(1430)",
+  "data": 0.005984548503824508,
+  "data_err": 0.008792483301348526,
+  "quantity": "ratio",
+  "num": {
+   "kind": "strong",
+   "parent": {
+    "sector": "K",
+    "key": "1^3P_2",
+    "real": "+",
+    "mass": 1427.3
+   },
+   "daughters": [
+    {
+     "sector": "K",
+     "key": "1^1S_0",
+     "reals": [
+      "+",
+      "0"
+     ],
+     "charge": null,
+     "mass": 493.677,
+     "factor": 1.0,
+     "name": "K"
+    },
+    {
+     "sector": "iso",
+     "key": "1^1S_0:q",
+     "reals": [
+      "0"
+     ],
+     "charge": null,
+     "mass": 547.86,
+     "factor": 1.0,
+     "name": "eta"
+    }
+   ]
+  },
+  "den": {
+   "kind": "strong",
+   "parent": {
+    "sector": "K",
+    "key": "1^3P_2",
+    "real": "+",
+    "mass": 1427.3
+   },
+   "daughters": [
+    {
+     "sector": "K",
+     "key": "1^3S_1",
+     "reals": [
+      "+",
+      "0",
+      "-",
+      "0bar"
+     ],
+     "charge": null,
+     "mass": 891.88,
+     "factor": 1.0,
+     "name": "K*(892)"
+    },
+    {
+     "sector": "ud",
+     "key": "1^1S_0",
+     "reals": [
+      "+",
+      "0",
+      "-"
+     ],
+     "charge": null,
+     "mass": 139.57039,
+     "factor": 1.0,
+     "name": "pi"
+    }
+   ]
+  }
+ },
+ {
+  "id": "R49",
+  "desc": "G(K_2*(1430) --> K eta)/G(K_2*(1430) --> K pi)",
+  "cls": "strong/strong",
+  "gi_row": 0,
+  "parent_name": "K_2^*(1430)",
+  "data": 0.002965763900553304,
+  "data_err": 0.004403606650021168,
+  "quantity": "ratio",
+  "num": {
+   "kind": "strong",
+   "parent": {
+    "sector": "K",
+    "key": "1^3P_2",
+    "real": "+",
+    "mass": 1427.3
+   },
+   "daughters": [
+    {
+     "sector": "K",
+     "key": "1^1S_0",
+     "reals": [
+      "+",
+      "0"
+     ],
+     "charge": null,
+     "mass": 493.677,
+     "factor": 1.0,
+     "name": "K"
+    },
+    {
+     "sector": "iso",
+     "key": "1^1S_0:q",
+     "reals": [
+      "0"
+     ],
+     "charge": null,
+     "mass": 547.86,
+     "factor": 1.0,
+     "name": "eta"
+    }
+   ]
+  },
+  "den": {
+   "kind": "strong",
+   "parent": {
+    "sector": "K",
+    "key": "1^3P_2",
+    "real": "+",
+    "mass": 1427.3
+   },
+   "daughters": [
+    {
+     "sector": "K",
+     "key": "1^1S_0",
+     "reals": [
+      "+",
+      "0"
+     ],
+     "charge": null,
+     "mass": 493.677,
+     "factor": 1.0,
+     "name": "K"
+    },
+    {
+     "sector": "ud",
+     "key": "1^1S_0",
+     "reals": [
+      "+",
+      "0",
+      "-"
+     ],
+     "charge": null,
+     "mass": 139.57039,
+     "factor": 1.0,
+     "name": "pi"
+    }
+   ]
+  }
+ },
+ {
+  "id": "R50",
+  "desc": "G(K*(1680) --> K pi)/G(K*(1680) --> K*(892) pi)",
+  "cls": "strong/strong",
+  "gi_row": 1,
+  "parent_name": "K^*(1680)",
+  "data": 1.296090224495359,
+  "data_err": 0.18666924099733978,
+  "quantity": "ratio",
+  "num": {
+   "kind": "strong",
+   "parent": {
+    "sector": "K",
+    "key": "1^3D_1",
+    "real": "+",
+    "mass": 1718.0
+   },
+   "daughters": [
+    {
+     "sector": "K",
+     "key": "1^1S_0",
+     "reals": [
+      "+",
+      "0"
+     ],
+     "charge": null,
+     "mass": 493.677,
+     "factor": 1.0,
+     "name": "K"
+    },
+    {
+     "sector": "ud",
+     "key": "1^1S_0",
+     "reals": [
+      "+",
+      "0",
+      "-"
+     ],
+     "charge": null,
+     "mass": 139.57039,
+     "factor": 1.0,
+     "name": "pi"
+    }
+   ]
+  },
+  "den": {
+   "kind": "strong",
+   "parent": {
+    "sector": "K",
+    "key": "1^3D_1",
+    "real": "+",
+    "mass": 1718.0
+   },
+   "daughters": [
+    {
+     "sector": "K",
+     "key": "1^3S_1",
+     "reals": [
+      "+",
+      "0",
+      "-",
+      "0bar"
+     ],
+     "charge": null,
+     "mass": 891.88,
+     "factor": 1.0,
+     "name": "K*(892)"
+    },
+    {
+     "sector": "ud",
+     "key": "1^1S_0",
+     "reals": [
+      "+",
+      "0",
+      "-"
+     ],
+     "charge": null,
+     "mass": 139.57039,
+     "factor": 1.0,
+     "name": "pi"
+    }
+   ]
+  }
+ },
+ {
+  "id": "R51",
+  "desc": "G(K*(1680) --> K rho)/G(K*(1680) --> K pi)",
+  "cls": "strong/strong",
+  "gi_row": 1,
+  "parent_name": "K^*(1680)",
+  "data": 0.8125773034003295,
+  "data_err": 0.11756888084539702,
+  "quantity": "ratio",
+  "num": {
+   "kind": "strong",
+   "parent": {
+    "sector": "K",
+    "key": "1^3D_1",
+    "real": "+",
+    "mass": 1718.0
+   },
+   "daughters": [
+    {
+     "sector": "K",
+     "key": "1^1S_0",
+     "reals": [
+      "+",
+      "0"
+     ],
+     "charge": null,
+     "mass": 493.677,
+     "factor": 1.0,
+     "name": "K"
+    },
+    {
+     "sector": "ud",
+     "key": "1^3S_1",
+     "reals": [
+      "+",
+      "0",
+      "-"
+     ],
+     "charge": null,
+     "mass": 775.3,
+     "factor": 1.0,
+     "name": "rho"
+    }
+   ]
+  },
+  "den": {
+   "kind": "strong",
+   "parent": {
+    "sector": "K",
+    "key": "1^3D_1",
+    "real": "+",
+    "mass": 1718.0
+   },
+   "daughters": [
+    {
+     "sector": "K",
+     "key": "1^1S_0",
+     "reals": [
+      "+",
+      "0"
+     ],
+     "charge": null,
+     "mass": 493.677,
+     "factor": 1.0,
+     "name": "K"
+    },
+    {
+     "sector": "ud",
+     "key": "1^1S_0",
+     "reals": [
+      "+",
+      "0",
+      "-"
+     ],
+     "charge": null,
+     "mass": 139.57039,
+     "factor": 1.0,
+     "name": "pi"
+    }
+   ]
+  }
+ },
+ {
+  "id": "R52",
+  "desc": "G(K*(1680) --> K rho)/G(K*(1680) --> K*(892) pi)",
+  "cls": "strong/strong",
+  "gi_row": 1,
+  "parent_name": "K^*(1680)",
+  "data": 1.053173499583966,
+  "data_err": 0.1903136462491905,
+  "quantity": "ratio",
+  "num": {
+   "kind": "strong",
+   "parent": {
+    "sector": "K",
+    "key": "1^3D_1",
+    "real": "+",
+    "mass": 1718.0
+   },
+   "daughters": [
+    {
+     "sector": "K",
+     "key": "1^1S_0",
+     "reals": [
+      "+",
+      "0"
+     ],
+     "charge": null,
+     "mass": 493.677,
+     "factor": 1.0,
+     "name": "K"
+    },
+    {
+     "sector": "ud",
+     "key": "1^3S_1",
+     "reals": [
+      "+",
+      "0",
+      "-"
+     ],
+     "charge": null,
+     "mass": 775.3,
+     "factor": 1.0,
+     "name": "rho"
+    }
+   ]
+  },
+  "den": {
+   "kind": "strong",
+   "parent": {
+    "sector": "K",
+    "key": "1^3D_1",
+    "real": "+",
+    "mass": 1718.0
+   },
+   "daughters": [
+    {
+     "sector": "K",
+     "key": "1^3S_1",
+     "reals": [
+      "+",
+      "0",
+      "-",
+      "0bar"
+     ],
+     "charge": null,
+     "mass": 891.88,
+     "factor": 1.0,
+     "name": "K*(892)"
+    },
+    {
+     "sector": "ud",
+     "key": "1^1S_0",
+     "reals": [
+      "+",
+      "0",
+      "-"
+     ],
+     "charge": null,
+     "mass": 139.57039,
+     "factor": 1.0,
+     "name": "pi"
+    }
+   ]
+  }
+ },
+ {
+  "id": "R53",
+  "desc": "G(K*(1680) --> K eta)/G(K*(1680) --> K pi)",
+  "cls": "strong/strong",
+  "gi_row": 1,
+  "parent_name": "K^*(1680)",
+  "data": 0.037,
+  "data_err": 0.02215660395791398,
+  "quantity": "ratio",
+  "num": {
+   "kind": "strong",
+   "parent": {
+    "sector": "K",
+    "key": "1^3D_1",
+    "real": "+",
+    "mass": 1718.0
+   },
+   "daughters": [
+    {
+     "sector": "K",
+     "key": "1^1S_0",
+     "reals": [
+      "+",
+      "0"
+     ],
+     "charge": null,
+     "mass": 493.677,
+     "factor": 1.0,
+     "name": "K"
+    },
+    {
+     "sector": "iso",
+     "key": "1^1S_0:q",
+     "reals": [
+      "0"
+     ],
+     "charge": null,
+     "mass": 547.86,
+     "factor": 1.0,
+     "name": "eta"
+    }
+   ]
+  },
+  "den": {
+   "kind": "strong",
+   "parent": {
+    "sector": "K",
+    "key": "1^3D_1",
+    "real": "+",
+    "mass": 1718.0
+   },
+   "daughters": [
+    {
+     "sector": "K",
+     "key": "1^1S_0",
+     "reals": [
+      "+",
+      "0"
+     ],
+     "charge": null,
+     "mass": 493.677,
+     "factor": 1.0,
+     "name": "K"
+    },
+    {
+     "sector": "ud",
+     "key": "1^1S_0",
+     "reals": [
+      "+",
+      "0",
+      "-"
+     ],
+     "charge": null,
+     "mass": 139.57039,
+     "factor": 1.0,
+     "name": "pi"
+    }
+   ]
+  }
+ },
+ {
+  "id": "R54",
+  "desc": "G(K_3*(1780) --> K rho)/G(K_3*(1780) --> K*(892) pi)",
+  "cls": "strong/strong",
+  "gi_row": 0,
+  "parent_name": "K_3^*(1780)",
+  "data": 1.52,
+  "data_err": 0.2325940669922603,
+  "quantity": "ratio",
+  "num": {
+   "kind": "strong",
+   "parent": {
+    "sector": "K",
+    "key": "1^3D_3",
+    "real": "+",
+    "mass": 1779.0
+   },
+   "daughters": [
+    {
+     "sector": "K",
+     "key": "1^1S_0",
+     "reals": [
+      "+",
+      "0"
+     ],
+     "charge": null,
+     "mass": 493.677,
+     "factor": 1.0,
+     "name": "K"
+    },
+    {
+     "sector": "ud",
+     "key": "1^3S_1",
+     "reals": [
+      "+",
+      "0",
+      "-"
+     ],
+     "charge": null,
+     "mass": 775.3,
+     "factor": 1.0,
+     "name": "rho"
+    }
+   ]
+  },
+  "den": {
+   "kind": "strong",
+   "parent": {
+    "sector": "K",
+    "key": "1^3D_3",
+    "real": "+",
+    "mass": 1779.0
+   },
+   "daughters": [
+    {
+     "sector": "K",
+     "key": "1^3S_1",
+     "reals": [
+      "+",
+      "0",
+      "-",
+      "0bar"
+     ],
+     "charge": null,
+     "mass": 891.88,
+     "factor": 1.0,
+     "name": "K*(892)"
+    },
+    {
+     "sector": "ud",
+     "key": "1^1S_0",
+     "reals": [
+      "+",
+      "0",
+      "-"
+     ],
+     "charge": null,
+     "mass": 139.57039,
+     "factor": 1.0,
+     "name": "pi"
+    }
+   ]
+  }
+ },
+ {
+  "id": "R55",
+  "desc": "G(K_3*(1780) --> K*(892) pi)/G(K_3*(1780) --> K pi)",
+  "cls": "strong/strong",
+  "gi_row": 0,
+  "parent_name": "K_3^*(1780)",
+  "data": 1.09,
+  "data_err": 0.260000000000001,
+  "quantity": "ratio",
+  "num": {
+   "kind": "strong",
+   "parent": {
+    "sector": "K",
+    "key": "1^3D_3",
+    "real": "+",
+    "mass": 1779.0
+   },
+   "daughters": [
+    {
+     "sector": "K",
+     "key": "1^3S_1",
+     "reals": [
+      "+",
+      "0",
+      "-",
+      "0bar"
+     ],
+     "charge": null,
+     "mass": 891.88,
+     "factor": 1.0,
+     "name": "K*(892)"
+    },
+    {
+     "sector": "ud",
+     "key": "1^1S_0",
+     "reals": [
+      "+",
+      "0",
+      "-"
+     ],
+     "charge": null,
+     "mass": 139.57039,
+     "factor": 1.0,
+     "name": "pi"
+    }
+   ]
+  },
+  "den": {
+   "kind": "strong",
+   "parent": {
+    "sector": "K",
+    "key": "1^3D_3",
+    "real": "+",
+    "mass": 1779.0
+   },
+   "daughters": [
+    {
+     "sector": "K",
+     "key": "1^1S_0",
+     "reals": [
+      "+",
+      "0"
+     ],
+     "charge": null,
+     "mass": 493.677,
+     "factor": 1.0,
+     "name": "K"
+    },
+    {
+     "sector": "ud",
+     "key": "1^1S_0",
+     "reals": [
+      "+",
+      "0",
+      "-"
+     ],
+     "charge": null,
+     "mass": 139.57039,
+     "factor": 1.0,
+     "name": "pi"
+    }
+   ]
+  }
+ },
+ {
+  "id": "R56",
+  "desc": "G(K_3*(1780) --> K eta)/G(K_3*(1780) --> K pi)",
+  "cls": "strong/strong",
+  "gi_row": 0,
+  "parent_name": "K_3^*(1780)",
+  "data": 1.580076513317192,
+  "data_err": 0.7370146481048168,
+  "quantity": "ratio",
+  "num": {
+   "kind": "strong",
+   "parent": {
+    "sector": "K",
+    "key": "1^3D_3",
+    "real": "+",
+    "mass": 1779.0
+   },
+   "daughters": [
+    {
+     "sector": "K",
+     "key": "1^1S_0",
+     "reals": [
+      "+",
+      "0"
+     ],
+     "charge": null,
+     "mass": 493.677,
+     "factor": 1.0,
+     "name": "K"
+    },
+    {
+     "sector": "iso",
+     "key": "1^1S_0:q",
+     "reals": [
+      "0"
+     ],
+     "charge": null,
+     "mass": 547.86,
+     "factor": 1.0,
+     "name": "eta"
+    }
+   ]
+  },
+  "den": {
+   "kind": "strong",
+   "parent": {
+    "sector": "K",
+    "key": "1^3D_3",
+    "real": "+",
+    "mass": 1779.0
+   },
+   "daughters": [
+    {
+     "sector": "K",
+     "key": "1^1S_0",
+     "reals": [
+      "+",
+      "0"
+     ],
+     "charge": null,
+     "mass": 493.677,
+     "factor": 1.0,
+     "name": "K"
+    },
+    {
+     "sector": "ud",
+     "key": "1^1S_0",
+     "reals": [
+      "+",
+      "0",
+      "-"
+     ],
+     "charge": null,
+     "mass": 139.57039,
+     "factor": 1.0,
+     "name": "pi"
+    }
+   ]
+  }
+ },
+ {
+  "id": "R57",
+  "desc": "G(K_2*(1980) --> K rho)/G(K_2*(1980) --> K*(892) pi)",
+  "cls": "strong/strong",
+  "gi_row": 0,
+  "parent_name": "K_2^*(1980)",
+  "data": 1.49,
+  "data_err": 0.2563201123595259,
+  "quantity": "ratio",
+  "num": {
+   "kind": "strong",
+   "parent": {
+    "sector": "K",
+    "key": "2^3P_2",
+    "real": "+",
+    "mass": 1990.0
+   },
+   "daughters": [
+    {
+     "sector": "K",
+     "key": "1^1S_0",
+     "reals": [
+      "+",
+      "0"
+     ],
+     "charge": null,
+     "mass": 493.677,
+     "factor": 1.0,
+     "name": "K"
+    },
+    {
+     "sector": "ud",
+     "key": "1^3S_1",
+     "reals": [
+      "+",
+      "0",
+      "-"
+     ],
+     "charge": null,
+     "mass": 775.3,
+     "factor": 1.0,
+     "name": "rho"
+    }
+   ]
+  },
+  "den": {
+   "kind": "strong",
+   "parent": {
+    "sector": "K",
+    "key": "2^3P_2",
+    "real": "+",
+    "mass": 1990.0
+   },
+   "daughters": [
+    {
+     "sector": "K",
+     "key": "1^3S_1",
+     "reals": [
+      "+",
+      "0",
+      "-",
+      "0bar"
+     ],
+     "charge": null,
+     "mass": 891.88,
+     "factor": 1.0,
+     "name": "K*(892)"
+    },
+    {
+     "sector": "ud",
+     "key": "1^1S_0",
+     "reals": [
+      "+",
+      "0",
+      "-"
+     ],
+     "charge": null,
+     "mass": 139.57039,
+     "factor": 1.0,
+     "name": "pi"
+    }
+   ]
+  }
+ },
+ {
+  "id": "R58",
+  "desc": "G(D*(2007)0 --> D0 pi0)/G(D*(2007)0 --> D0 gamma)",
+  "cls": "strong/radiative",
+  "gi_row": 1,
+  "parent_name": "D^*",
+  "data": 1.8306037804049,
+  "data_err": 0.07143777360389328,
+  "quantity": "ratio",
+  "num": {
+   "kind": "strong",
+   "parent": {
+    "sector": "D",
+    "key": "1^3S_1",
+    "real": "0",
+    "mass": 2006.86
+   },
+   "daughters": [
+    {
+     "sector": "D",
+     "key": "1^1S_0",
+     "reals": [
+      "0"
+     ],
+     "charge": 0,
+     "mass": 1864.84,
+     "factor": 1.0,
+     "name": "D0"
+    },
+    {
+     "sector": "ud",
+     "key": "1^1S_0",
+     "reals": [
+      "0"
+     ],
+     "charge": 0,
+     "mass": 134.9768,
+     "factor": 1.0,
+     "name": "pi0"
+    }
+   ]
+  },
+  "den": {
+   "kind": "radiative",
+   "parent": {
+    "sector": "D",
+    "key": "1^3S_1",
+    "real": "0",
+    "mass": 2006.86
+   },
+   "daughters": [
+    {
+     "sector": "D",
+     "key": "1^1S_0",
+     "reals": [
+      "0"
+     ],
+     "charge": 0,
+     "mass": 1864.84,
+     "factor": 1.0,
+     "name": "D0"
+    }
+   ]
+  }
+ },
+ {
+  "id": "R59",
+  "desc": "G(D_2*(2460) --> D pi-)/G(D_2*(2460) --> D*(2010) pi-)",
+  "cls": "strong/strong",
+  "gi_row": 1,
+  "parent_name": "D_2^*(2460)",
+  "data": 1.515267974318789,
+  "data_err": 0.13781940080393434,
+  "quantity": "ratio",
+  "num": {
+   "kind": "strong",
+   "parent": {
+    "sector": "D",
+    "key": "1^3P_2",
+    "real": "0",
+    "mass": 2461.1
+   },
+   "daughters": [
+    {
+     "sector": "D",
+     "key": "1^1S_0",
+     "reals": [
+      "0",
+      "+"
+     ],
+     "charge": null,
+     "mass": 1864.84,
+     "factor": 1.0,
+     "name": "D"
+    },
+    {
+     "sector": "ud",
+     "key": "1^1S_0",
+     "reals": [
+      "-"
+     ],
+     "charge": -1,
+     "mass": 139.57039,
+     "factor": 1.0,
+     "name": "pi-"
+    }
+   ]
+  },
+  "den": {
+   "kind": "strong",
+   "parent": {
+    "sector": "D",
+    "key": "1^3P_2",
+    "real": "0",
+    "mass": 2461.1
+   },
+   "daughters": [
+    {
+     "sector": "D",
+     "key": "1^3S_1",
+     "reals": [
+      "0",
+      "+"
+     ],
+     "charge": null,
+     "mass": 2006.85,
+     "factor": 1.0,
+     "name": "D*(2010)"
+    },
+    {
+     "sector": "ud",
+     "key": "1^1S_0",
+     "reals": [
+      "-"
+     ],
+     "charge": -1,
+     "mass": 139.57039,
+     "factor": 1.0,
+     "name": "pi-"
+    }
+   ]
+  }
+ },
+ {
+  "id": "R60",
+  "desc": "G(D_J*(2600) --> D+ pi-)/G(D_J*(2600) --> D*+ pi-)",
+  "cls": "strong/strong",
+  "gi_row": 0,
+  "parent_name": "D_1^*(2600)",
+  "data": 0.32,
+  "data_err": 0.09219544457292887,
+  "quantity": "ratio",
+  "num": {
+   "kind": "strong",
+   "parent": {
+    "sector": "D",
+    "key": "2^3S_1",
+    "real": "0",
+    "mass": 2627.0
+   },
+   "daughters": [
+    {
+     "sector": "D",
+     "key": "1^1S_0",
+     "reals": [
+      "+"
+     ],
+     "charge": 1,
+     "mass": 1869.66,
+     "factor": 1.0,
+     "name": "D+"
+    },
+    {
+     "sector": "ud",
+     "key": "1^1S_0",
+     "reals": [
+      "-"
+     ],
+     "charge": -1,
+     "mass": 139.57039,
+     "factor": 1.0,
+     "name": "pi-"
+    }
+   ]
+  },
+  "den": {
+   "kind": "strong",
+   "parent": {
+    "sector": "D",
+    "key": "2^3S_1",
+    "real": "0",
+    "mass": 2627.0
+   },
+   "daughters": [
+    {
+     "sector": "D",
+     "key": "1^3S_1",
+     "reals": [
+      "+"
+     ],
+     "charge": 1,
+     "mass": 2010.26,
+     "factor": 1.0,
+     "name": "D*+"
+    },
+    {
+     "sector": "ud",
+     "key": "1^1S_0",
+     "reals": [
+      "-"
+     ],
+     "charge": -1,
+     "mass": 139.57039,
+     "factor": 1.0,
+     "name": "pi-"
+    }
+   ]
+  }
+ },
+ {
+  "id": "R61",
+  "desc": "G(D_3*(2750) --> D+ pi-)/G(D_3*(2750) --> D*+ pi-)",
+  "cls": "strong/strong",
+  "gi_row": 0,
+  "parent_name": "D_3^*(2750)",
+  "data": 0.42,
+  "data_err": 0.1208304597359457,
+  "quantity": "ratio",
+  "num": {
+   "kind": "strong",
+   "parent": {
+    "sector": "D",
+    "key": "1^3D_3",
+    "real": "0",
+    "mass": 2763.1
+   },
+   "daughters": [
+    {
+     "sector": "D",
+     "key": "1^1S_0",
+     "reals": [
+      "+"
+     ],
+     "charge": 1,
+     "mass": 1869.66,
+     "factor": 1.0,
+     "name": "D+"
+    },
+    {
+     "sector": "ud",
+     "key": "1^1S_0",
+     "reals": [
+      "-"
+     ],
+     "charge": -1,
+     "mass": 139.57039,
+     "factor": 1.0,
+     "name": "pi-"
+    }
+   ]
+  },
+  "den": {
+   "kind": "strong",
+   "parent": {
+    "sector": "D",
+    "key": "1^3D_3",
+    "real": "0",
+    "mass": 2763.1
+   },
+   "daughters": [
+    {
+     "sector": "D",
+     "key": "1^3S_1",
+     "reals": [
+      "+"
+     ],
+     "charge": 1,
+     "mass": 2010.26,
+     "factor": 1.0,
+     "name": "D*+"
+    },
+    {
+     "sector": "ud",
+     "key": "1^1S_0",
+     "reals": [
+      "-"
+     ],
+     "charge": -1,
+     "mass": 139.57039,
+     "factor": 1.0,
+     "name": "pi-"
+    }
+   ]
+  }
+ },
+ {
+  "id": "R62",
+  "desc": "G(D_s*+ --> D_s+ pi0)/G(D_s*+ --> D_s+ gamma)",
+  "cls": "strong/radiative",
+  "gi_row": 1,
+  "parent_name": "D_s^*",
+  "data": 0.06171055718286594,
+  "data_err": 0.004002794261532453,
+  "quantity": "ratio",
+  "num": {
+   "kind": "strong",
+   "parent": {
+    "sector": "Ds",
+    "key": "1^3S_1",
+    "real": "+",
+    "mass": 2112.2
+   },
+   "daughters": [
+    {
+     "sector": "Ds",
+     "key": "1^1S_0",
+     "reals": [
+      "+"
+     ],
+     "charge": 1,
+     "mass": 1968.35,
+     "factor": 1.0,
+     "name": "D_s+"
+    },
+    {
+     "sector": "ud",
+     "key": "1^1S_0",
+     "reals": [
+      "0"
+     ],
+     "charge": 0,
+     "mass": 134.9768,
+     "factor": 1.0,
+     "name": "pi0"
+    }
+   ]
+  },
+  "den": {
+   "kind": "radiative",
+   "parent": {
+    "sector": "Ds",
+    "key": "1^3S_1",
+    "real": "+",
+    "mass": 2112.2
+   },
+   "daughters": [
+    {
+     "sector": "Ds",
+     "key": "1^1S_0",
+     "reals": [
+      "+"
+     ],
+     "charge": 1,
+     "mass": 1968.35,
+     "factor": 1.0,
+     "name": "D_s+"
+    }
+   ]
+  }
+ },
+ {
+  "id": "R63",
+  "desc": "G(D_s1(2460)+ --> D_s+ gamma)/G(D_s1(2460)+ --> D_s*+ pi0)",
+  "cls": "radiative/strong",
+  "gi_row": 0,
+  "parent_name": "D_s1(2460)",
+  "data": 0.3753523825450649,
+  "data_err": 0.0523791314430209,
+  "quantity": "ratio",
+  "num": {
+   "kind": "radiative",
+   "parent": {
+    "sector": "Ds",
+    "key": "1^3P_1",
+    "real": "+",
+    "mass": 2459.5
+   },
+   "daughters": [
+    {
+     "sector": "Ds",
+     "key": "1^1S_0",
+     "reals": [
+      "+"
+     ],
+     "charge": 1,
+     "mass": 1968.35,
+     "factor": 1.0,
+     "name": "D_s+"
+    }
+   ]
+  },
+  "den": {
+   "kind": "strong",
+   "parent": {
+    "sector": "Ds",
+    "key": "1^3P_1",
+    "real": "+",
+    "mass": 2459.5
+   },
+   "daughters": [
+    {
+     "sector": "Ds",
+     "key": "1^3S_1",
+     "reals": [
+      "+"
+     ],
+     "charge": 1,
+     "mass": 2112.2,
+     "factor": 1.0,
+     "name": "D_s*+"
+    },
+    {
+     "sector": "ud",
+     "key": "1^1S_0",
+     "reals": [
+      "0"
+     ],
+     "charge": 0,
+     "mass": 134.9768,
+     "factor": 1.0,
+     "name": "pi0"
+    }
+   ]
+  }
+ },
+ {
+  "id": "R64",
+  "desc": "G(D_s1(2536)+ --> K0S D*(2010)+)/G(D_s1(2536)+ --> D*(2007)0 K+)",
+  "cls": "strong/strong",
+  "gi_row": 0,
+  "parent_name": "D_s1(2536)",
+  "data": 0.48,
+  "data_err": 0.07280109889280519,
+  "quantity": "ratio",
+  "num": {
+   "kind": "strong",
+   "parent": {
+    "sector": "Ds",
+    "key": "1^1P_1",
+    "real": "+",
+    "mass": 2535.12
+   },
+   "daughters": [
+    {
+     "sector": "K",
+     "key": "1^1S_0",
+     "reals": [
+      "0",
+      "0bar"
+     ],
+     "charge": 0,
+     "mass": 497.611,
+     "factor": 0.5,
+     "name": "K0S"
+    },
+    {
+     "sector": "D",
+     "key": "1^3S_1",
+     "reals": [
+      "+"
+     ],
+     "charge": 1,
+     "mass": 2010.26,
+     "factor": 1.0,
+     "name": "D*(2010)+"
+    }
+   ]
+  },
+  "den": {
+   "kind": "strong",
+   "parent": {
+    "sector": "Ds",
+    "key": "1^1P_1",
+    "real": "+",
+    "mass": 2535.12
+   },
+   "daughters": [
+    {
+     "sector": "D",
+     "key": "1^3S_1",
+     "reals": [
+      "0"
+     ],
+     "charge": 0,
+     "mass": 2006.85,
+     "factor": 1.0,
+     "name": "D*(2007)0"
+    },
+    {
+     "sector": "K",
+     "key": "1^1S_0",
+     "reals": [
+      "+"
+     ],
+     "charge": 1,
+     "mass": 493.677,
+     "factor": 1.0,
+     "name": "K+"
+    }
+   ]
+  }
+ },
+ {
+  "id": "R65",
+  "desc": "G(D_s1(2536)+ --> D*(2007)0 K+)/G(D_s1(2536)+ --> D*(2010)+ K0)",
+  "cls": "strong/strong",
+  "gi_row": 0,
+  "parent_name": "D_s1(2536)",
+  "data": 1.175778211923611,
+  "data_err": 0.15920183564019375,
+  "quantity": "ratio",
+  "num": {
+   "kind": "strong",
+   "parent": {
+    "sector": "Ds",
+    "key": "1^1P_1",
+    "real": "+",
+    "mass": 2535.12
+   },
+   "daughters": [
+    {
+     "sector": "D",
+     "key": "1^3S_1",
+     "reals": [
+      "0"
+     ],
+     "charge": 0,
+     "mass": 2006.85,
+     "factor": 1.0,
+     "name": "D*(2007)0"
+    },
+    {
+     "sector": "K",
+     "key": "1^1S_0",
+     "reals": [
+      "+"
+     ],
+     "charge": 1,
+     "mass": 493.677,
+     "factor": 1.0,
+     "name": "K+"
+    }
+   ]
+  },
+  "den": {
+   "kind": "strong",
+   "parent": {
+    "sector": "Ds",
+    "key": "1^1P_1",
+    "real": "+",
+    "mass": 2535.12
+   },
+   "daughters": [
+    {
+     "sector": "D",
+     "key": "1^3S_1",
+     "reals": [
+      "+"
+     ],
+     "charge": 1,
+     "mass": 2010.26,
+     "factor": 1.0,
+     "name": "D*(2010)+"
+    },
+    {
+     "sector": "K",
+     "key": "1^1S_0",
+     "reals": [
+      "0"
+     ],
+     "charge": 0,
+     "mass": 497.611,
+     "factor": 1.0,
+     "name": "K0"
+    }
+   ]
+  }
+ },
+ {
+  "id": "R66",
+  "desc": "G(D_s2(2573)+ --> D+ K0S)/G(D_s2(2573)+ --> D0 K+)",
+  "cls": "strong/strong",
+  "gi_row": 0,
+  "parent_name": "D_s2^*(2573)",
+  "data": 0.49,
+  "data_err": 0.1019803902718557,
+  "quantity": "ratio",
+  "num": {
+   "kind": "strong",
+   "parent": {
+    "sector": "Ds",
+    "key": "1^3P_2",
+    "real": "+",
+    "mass": 2569.1
+   },
+   "daughters": [
+    {
+     "sector": "D",
+     "key": "1^1S_0",
+     "reals": [
+      "+"
+     ],
+     "charge": 1,
+     "mass": 1869.66,
+     "factor": 1.0,
+     "name": "D+"
+    },
+    {
+     "sector": "K",
+     "key": "1^1S_0",
+     "reals": [
+      "0",
+      "0bar"
+     ],
+     "charge": 0,
+     "mass": 497.611,
+     "factor": 0.5,
+     "name": "K0S"
+    }
+   ]
+  },
+  "den": {
+   "kind": "strong",
+   "parent": {
+    "sector": "Ds",
+    "key": "1^3P_2",
+    "real": "+",
+    "mass": 2569.1
+   },
+   "daughters": [
+    {
+     "sector": "D",
+     "key": "1^1S_0",
+     "reals": [
+      "0"
+     ],
+     "charge": 0,
+     "mass": 1864.84,
+     "factor": 1.0,
+     "name": "D0"
+    },
+    {
+     "sector": "K",
+     "key": "1^1S_0",
+     "reals": [
+      "+"
+     ],
+     "charge": 1,
+     "mass": 493.677,
+     "factor": 1.0,
+     "name": "K+"
+    }
+   ]
+  }
+ },
+ {
+  "id": "R67",
+  "desc": "G(D_s2(2573)+ --> D*+ K0S)/G(D_s2(2573)+ --> D+ K0S)",
+  "cls": "strong/strong",
+  "gi_row": 0,
+  "parent_name": "D_s2^*(2573)",
+  "data": 0.044,
+  "data_err": 0.01208304597359457,
+  "quantity": "ratio",
+  "num": {
+   "kind": "strong",
+   "parent": {
+    "sector": "Ds",
+    "key": "1^3P_2",
+    "real": "+",
+    "mass": 2569.1
+   },
+   "daughters": [
+    {
+     "sector": "D",
+     "key": "1^3S_1",
+     "reals": [
+      "+"
+     ],
+     "charge": 1,
+     "mass": 2010.26,
+     "factor": 1.0,
+     "name": "D*+"
+    },
+    {
+     "sector": "K",
+     "key": "1^1S_0",
+     "reals": [
+      "0",
+      "0bar"
+     ],
+     "charge": 0,
+     "mass": 497.611,
+     "factor": 0.5,
+     "name": "K0S"
+    }
+   ]
+  },
+  "den": {
+   "kind": "strong",
+   "parent": {
+    "sector": "Ds",
+    "key": "1^3P_2",
+    "real": "+",
+    "mass": 2569.1
+   },
+   "daughters": [
+    {
+     "sector": "D",
+     "key": "1^1S_0",
+     "reals": [
+      "+"
+     ],
+     "charge": 1,
+     "mass": 1869.66,
+     "factor": 1.0,
+     "name": "D+"
+    },
+    {
+     "sector": "K",
+     "key": "1^1S_0",
+     "reals": [
+      "0",
+      "0bar"
+     ],
+     "charge": 0,
+     "mass": 497.611,
+     "factor": 0.5,
+     "name": "K0S"
+    }
+   ]
+  }
+ },
+ {
+  "id": "R68",
+  "desc": "G(D_s1*(2700)+- --> D* K)/G(D_s1*(2700)+- --> D K)",
+  "cls": "strong/strong",
+  "gi_row": 0,
+  "parent_name": "D_s1^*(2700)",
+  "data": 0.91,
+  "data_err": 0.1769180601295413,
+  "quantity": "ratio",
+  "num": {
+   "kind": "strong",
+   "parent": {
+    "sector": "Ds",
+    "key": "2^3S_1",
+    "real": "+",
+    "mass": 2714.0
+   },
+   "daughters": [
+    {
+     "sector": "D",
+     "key": "1^3S_1",
+     "reals": [
+      "0",
+      "+"
+     ],
+     "charge": null,
+     "mass": 2006.85,
+     "factor": 1.0,
+     "name": "D*"
+    },
+    {
+     "sector": "K",
+     "key": "1^1S_0",
+     "reals": [
+      "+",
+      "0"
+     ],
+     "charge": null,
+     "mass": 493.677,
+     "factor": 1.0,
+     "name": "K"
+    }
+   ]
+  },
+  "den": {
+   "kind": "strong",
+   "parent": {
+    "sector": "Ds",
+    "key": "2^3S_1",
+    "real": "+",
+    "mass": 2714.0
+   },
+   "daughters": [
+    {
+     "sector": "D",
+     "key": "1^1S_0",
+     "reals": [
+      "0",
+      "+"
+     ],
+     "charge": null,
+     "mass": 1864.84,
+     "factor": 1.0,
+     "name": "D"
+    },
+    {
+     "sector": "K",
+     "key": "1^1S_0",
+     "reals": [
+      "+",
+      "0"
+     ],
+     "charge": null,
+     "mass": 493.677,
+     "factor": 1.0,
+     "name": "K"
+    }
+   ]
+  }
+ },
+ {
+  "id": "R69",
+  "desc": "G(D_s1*(2700)+- --> D*0 K+)/G(D_s1*(2700)+- --> D0 K+)",
+  "cls": "strong/strong",
+  "gi_row": 0,
+  "parent_name": "D_s1^*(2700)",
+  "data": 0.88,
+  "data_err": 0.1979898987322333,
+  "quantity": "ratio",
+  "num": {
+   "kind": "strong",
+   "parent": {
+    "sector": "Ds",
+    "key": "2^3S_1",
+    "real": "+",
+    "mass": 2714.0
+   },
+   "daughters": [
+    {
+     "sector": "D",
+     "key": "1^3S_1",
+     "reals": [
+      "0"
+     ],
+     "charge": 0,
+     "mass": 2006.85,
+     "factor": 1.0,
+     "name": "D*0"
+    },
+    {
+     "sector": "K",
+     "key": "1^1S_0",
+     "reals": [
+      "+"
+     ],
+     "charge": 1,
+     "mass": 493.677,
+     "factor": 1.0,
+     "name": "K+"
+    }
+   ]
+  },
+  "den": {
+   "kind": "strong",
+   "parent": {
+    "sector": "Ds",
+    "key": "2^3S_1",
+    "real": "+",
+    "mass": 2714.0
+   },
+   "daughters": [
+    {
+     "sector": "D",
+     "key": "1^1S_0",
+     "reals": [
+      "0"
+     ],
+     "charge": 0,
+     "mass": 1864.84,
+     "factor": 1.0,
+     "name": "D0"
+    },
+    {
+     "sector": "K",
+     "key": "1^1S_0",
+     "reals": [
+      "+"
+     ],
+     "charge": 1,
+     "mass": 493.677,
+     "factor": 1.0,
+     "name": "K+"
+    }
+   ]
+  }
+ },
+ {
+  "id": "R70",
+  "desc": "G(D_s1*(2700)+- --> D*+ K0S)/G(D_s1*(2700)+- --> D+ K0S)",
+  "cls": "strong/strong",
+  "gi_row": 0,
+  "parent_name": "D_s1^*(2700)",
+  "data": 1.14,
+  "data_err": 0.4527692569068709,
+  "quantity": "ratio",
+  "num": {
+   "kind": "strong",
+   "parent": {
+    "sector": "Ds",
+    "key": "2^3S_1",
+    "real": "+",
+    "mass": 2714.0
+   },
+   "daughters": [
+    {
+     "sector": "D",
+     "key": "1^3S_1",
+     "reals": [
+      "+"
+     ],
+     "charge": 1,
+     "mass": 2010.26,
+     "factor": 1.0,
+     "name": "D*+"
+    },
+    {
+     "sector": "K",
+     "key": "1^1S_0",
+     "reals": [
+      "0",
+      "0bar"
+     ],
+     "charge": 0,
+     "mass": 497.611,
+     "factor": 0.5,
+     "name": "K0S"
+    }
+   ]
+  },
+  "den": {
+   "kind": "strong",
+   "parent": {
+    "sector": "Ds",
+    "key": "2^3S_1",
+    "real": "+",
+    "mass": 2714.0
+   },
+   "daughters": [
+    {
+     "sector": "D",
+     "key": "1^1S_0",
+     "reals": [
+      "+"
+     ],
+     "charge": 1,
+     "mass": 1869.66,
+     "factor": 1.0,
+     "name": "D+"
+    },
+    {
+     "sector": "K",
+     "key": "1^1S_0",
+     "reals": [
+      "0",
+      "0bar"
+     ],
+     "charge": 0,
+     "mass": 497.611,
+     "factor": 0.5,
+     "name": "K0S"
+    }
+   ]
+  }
+ },
+ {
+  "id": "R71",
+  "desc": "G(D_s3*(2860)+- --> D* K)/G(D_s3*(2860)+- --> D K)",
+  "cls": "strong/strong",
+  "gi_row": 0,
+  "parent_name": "D_s3^*(2860)",
+  "data": 1.1,
+  "data_err": 0.2420743687382041,
+  "quantity": "ratio",
+  "num": {
+   "kind": "strong",
+   "parent": {
+    "sector": "Ds",
+    "key": "1^3D_3",
+    "real": "+",
+    "mass": 2860.5
+   },
+   "daughters": [
+    {
+     "sector": "D",
+     "key": "1^3S_1",
+     "reals": [
+      "0",
+      "+"
+     ],
+     "charge": null,
+     "mass": 2006.85,
+     "factor": 1.0,
+     "name": "D*"
+    },
+    {
+     "sector": "K",
+     "key": "1^1S_0",
+     "reals": [
+      "+",
+      "0"
+     ],
+     "charge": null,
+     "mass": 493.677,
+     "factor": 1.0,
+     "name": "K"
+    }
+   ]
+  },
+  "den": {
+   "kind": "strong",
+   "parent": {
+    "sector": "Ds",
+    "key": "1^3D_3",
+    "real": "+",
+    "mass": 2860.5
+   },
+   "daughters": [
+    {
+     "sector": "D",
+     "key": "1^1S_0",
+     "reals": [
+      "0",
+      "+"
+     ],
+     "charge": null,
+     "mass": 1864.84,
+     "factor": 1.0,
+     "name": "D"
+    },
+    {
+     "sector": "K",
+     "key": "1^1S_0",
+     "reals": [
+      "+",
+      "0"
+     ],
+     "charge": null,
+     "mass": 493.677,
+     "factor": 1.0,
+     "name": "K"
+    }
+   ]
+  }
+ },
+ {
+  "id": "R72",
+  "desc": "G(D_s3*(2860)+- --> D*0 K+)/G(D_s3*(2860)+- --> D0 K+)",
+  "cls": "strong/strong",
+  "gi_row": 0,
+  "parent_name": "D_s3^*(2860)",
+  "data": 1.04,
+  "data_err": 0.2624880949681337,
+  "quantity": "ratio",
+  "num": {
+   "kind": "strong",
+   "parent": {
+    "sector": "Ds",
+    "key": "1^3D_3",
+    "real": "+",
+    "mass": 2860.5
+   },
+   "daughters": [
+    {
+     "sector": "D",
+     "key": "1^3S_1",
+     "reals": [
+      "0"
+     ],
+     "charge": 0,
+     "mass": 2006.85,
+     "factor": 1.0,
+     "name": "D*0"
+    },
+    {
+     "sector": "K",
+     "key": "1^1S_0",
+     "reals": [
+      "+"
+     ],
+     "charge": 1,
+     "mass": 493.677,
+     "factor": 1.0,
+     "name": "K+"
+    }
+   ]
+  },
+  "den": {
+   "kind": "strong",
+   "parent": {
+    "sector": "Ds",
+    "key": "1^3D_3",
+    "real": "+",
+    "mass": 2860.5
+   },
+   "daughters": [
+    {
+     "sector": "D",
+     "key": "1^1S_0",
+     "reals": [
+      "0"
+     ],
+     "charge": 0,
+     "mass": 1864.84,
+     "factor": 1.0,
+     "name": "D0"
+    },
+    {
+     "sector": "K",
+     "key": "1^1S_0",
+     "reals": [
+      "+"
+     ],
+     "charge": 1,
+     "mass": 493.677,
+     "factor": 1.0,
+     "name": "K+"
+    }
+   ]
+  }
+ },
+ {
+  "id": "R73",
+  "desc": "G(D_s3*(2860)+- --> D*+ K0S)/G(D_s3*(2860)+- --> D+ K0S)",
+  "cls": "strong/strong",
+  "gi_row": 0,
+  "parent_name": "D_s3^*(2860)",
+  "data": 1.38,
+  "data_err": 0.6021627686929839,
+  "quantity": "ratio",
+  "num": {
+   "kind": "strong",
+   "parent": {
+    "sector": "Ds",
+    "key": "1^3D_3",
+    "real": "+",
+    "mass": 2860.5
+   },
+   "daughters": [
+    {
+     "sector": "D",
+     "key": "1^3S_1",
+     "reals": [
+      "+"
+     ],
+     "charge": 1,
+     "mass": 2010.26,
+     "factor": 1.0,
+     "name": "D*+"
+    },
+    {
+     "sector": "K",
+     "key": "1^1S_0",
+     "reals": [
+      "0",
+      "0bar"
+     ],
+     "charge": 0,
+     "mass": 497.611,
+     "factor": 0.5,
+     "name": "K0S"
+    }
+   ]
+  },
+  "den": {
+   "kind": "strong",
+   "parent": {
+    "sector": "Ds",
+    "key": "1^3D_3",
+    "real": "+",
+    "mass": 2860.5
+   },
+   "daughters": [
+    {
+     "sector": "D",
+     "key": "1^1S_0",
+     "reals": [
+      "+"
+     ],
+     "charge": 1,
+     "mass": 1869.66,
+     "factor": 1.0,
+     "name": "D+"
+    },
+    {
+     "sector": "K",
+     "key": "1^1S_0",
+     "reals": [
+      "0",
+      "0bar"
+     ],
+     "charge": 0,
+     "mass": 497.611,
+     "factor": 0.5,
+     "name": "K0S"
+    }
+   ]
+  }
+ },
+ {
+  "id": "R74",
+  "desc": "G(B_2*(5747) --> B* pi)/G(B_2*(5747) --> B pi)",
+  "cls": "strong/strong",
+  "gi_row": 0,
+  "parent_name": "B_2^*(5747)",
+  "data": 0.8362473137172747,
+  "data_err": 0.268053092814459,
+  "quantity": "ratio",
+  "num": {
+   "kind": "strong",
+   "parent": {
+    "sector": "B",
+    "key": "1^3P_2",
+    "real": "+",
+    "mass": 5739.6
+   },
+   "daughters": [
+    {
+     "sector": "B",
+     "key": "1^3S_1",
+     "reals": [
+      "+",
+      "0"
+     ],
+     "charge": null,
+     "mass": 5324.75,
+     "factor": 1.0,
+     "name": "B*"
+    },
+    {
+     "sector": "ud",
+     "key": "1^1S_0",
+     "reals": [
+      "+",
+      "0",
+      "-"
+     ],
+     "charge": null,
+     "mass": 139.57039,
+     "factor": 1.0,
+     "name": "pi"
+    }
+   ]
+  },
+  "den": {
+   "kind": "strong",
+   "parent": {
+    "sector": "B",
+    "key": "1^3P_2",
+    "real": "+",
+    "mass": 5739.6
+   },
+   "daughters": [
+    {
+     "sector": "B",
+     "key": "1^1S_0",
+     "reals": [
+      "+",
+      "0"
+     ],
+     "charge": null,
+     "mass": 5279.41,
+     "factor": 1.0,
+     "name": "B"
+    },
+    {
+     "sector": "ud",
+     "key": "1^1S_0",
+     "reals": [
+      "+",
+      "0",
+      "-"
+     ],
+     "charge": null,
+     "mass": 139.57039,
+     "factor": 1.0,
+     "name": "pi"
+    }
+   ]
+  }
+ },
+ {
+  "id": "R75",
+  "desc": "G(B_s1(5830)0 --> B*0 K0S)/G(B_s1(5830)0 --> B*+ K-)",
+  "cls": "strong/strong",
+  "gi_row": 0,
+  "parent_name": "B_s1(5830)",
+  "data": 0.49,
+  "data_err": 0.138924439894498,
+  "quantity": "ratio",
+  "num": {
+   "kind": "strong",
+   "parent": {
+    "sector": "Bs",
+    "key": "1^1P_1",
+    "real": "0",
+    "mass": 5828.73
+   },
+   "daughters": [
+    {
+     "sector": "B",
+     "key": "1^3S_1",
+     "reals": [
+      "0"
+     ],
+     "charge": 0,
+     "mass": 5324.75,
+     "factor": 1.0,
+     "name": "B*0"
+    },
+    {
+     "sector": "K",
+     "key": "1^1S_0",
+     "reals": [
+      "0",
+      "0bar"
+     ],
+     "charge": 0,
+     "mass": 497.611,
+     "factor": 0.5,
+     "name": "K0S"
+    }
+   ]
+  },
+  "den": {
+   "kind": "strong",
+   "parent": {
+    "sector": "Bs",
+    "key": "1^1P_1",
+    "real": "0",
+    "mass": 5828.73
+   },
+   "daughters": [
+    {
+     "sector": "B",
+     "key": "1^3S_1",
+     "reals": [
+      "+"
+     ],
+     "charge": 1,
+     "mass": 5324.75,
+     "factor": 1.0,
+     "name": "B*+"
+    },
+    {
+     "sector": "K",
+     "key": "1^1S_0",
+     "reals": [
+      "-"
+     ],
+     "charge": -1,
+     "mass": 493.677,
+     "factor": 1.0,
+     "name": "K-"
+    }
+   ]
+  }
+ },
+ {
+  "id": "R76",
+  "desc": "G(B_s2*(5840)0 --> B*+ K-)/G(B_s2*(5840)0 --> B+ K-)",
+  "cls": "strong/strong",
+  "gi_row": 0,
+  "parent_name": "B_s2^*(5840)",
+  "data": 0.093,
+  "data_err": 0.01769180601295413,
+  "quantity": "ratio",
+  "num": {
+   "kind": "strong",
+   "parent": {
+    "sector": "Bs",
+    "key": "1^3P_2",
+    "real": "0",
+    "mass": 5839.88
+   },
+   "daughters": [
+    {
+     "sector": "B",
+     "key": "1^3S_1",
+     "reals": [
+      "+"
+     ],
+     "charge": 1,
+     "mass": 5324.75,
+     "factor": 1.0,
+     "name": "B*+"
+    },
+    {
+     "sector": "K",
+     "key": "1^1S_0",
+     "reals": [
+      "-"
+     ],
+     "charge": -1,
+     "mass": 493.677,
+     "factor": 1.0,
+     "name": "K-"
+    }
+   ]
+  },
+  "den": {
+   "kind": "strong",
+   "parent": {
+    "sector": "Bs",
+    "key": "1^3P_2",
+    "real": "0",
+    "mass": 5839.88
+   },
+   "daughters": [
+    {
+     "sector": "B",
+     "key": "1^1S_0",
+     "reals": [
+      "+"
+     ],
+     "charge": 1,
+     "mass": 5279.41,
+     "factor": 1.0,
+     "name": "B+"
+    },
+    {
+     "sector": "K",
+     "key": "1^1S_0",
+     "reals": [
+      "-"
+     ],
+     "charge": -1,
+     "mass": 493.677,
+     "factor": 1.0,
+     "name": "K-"
+    }
+   ]
+  }
+ },
+ {
+  "id": "R77",
+  "desc": "G(B_s2*(5840)0 --> B*0 K0S)/G(B_s2*(5840)0 --> B0 K0S)",
+  "cls": "strong/strong",
+  "gi_row": 0,
+  "parent_name": "B_s2^*(5840)",
+  "data": 0.093,
+  "data_err": 0.08713208364316785,
+  "quantity": "ratio",
+  "num": {
+   "kind": "strong",
+   "parent": {
+    "sector": "Bs",
+    "key": "1^3P_2",
+    "real": "0",
+    "mass": 5839.88
+   },
+   "daughters": [
+    {
+     "sector": "B",
+     "key": "1^3S_1",
+     "reals": [
+      "0"
+     ],
+     "charge": 0,
+     "mass": 5324.75,
+     "factor": 1.0,
+     "name": "B*0"
+    },
+    {
+     "sector": "K",
+     "key": "1^1S_0",
+     "reals": [
+      "0",
+      "0bar"
+     ],
+     "charge": 0,
+     "mass": 497.611,
+     "factor": 0.5,
+     "name": "K0S"
+    }
+   ]
+  },
+  "den": {
+   "kind": "strong",
+   "parent": {
+    "sector": "Bs",
+    "key": "1^3P_2",
+    "real": "0",
+    "mass": 5839.88
+   },
+   "daughters": [
+    {
+     "sector": "B",
+     "key": "1^1S_0",
+     "reals": [
+      "0"
+     ],
+     "charge": 0,
+     "mass": 5279.72,
+     "factor": 1.0,
+     "name": "B0"
+    },
+    {
+     "sector": "K",
+     "key": "1^1S_0",
+     "reals": [
+      "0",
+      "0bar"
+     ],
+     "charge": 0,
+     "mass": 497.611,
+     "factor": 0.5,
+     "name": "K0S"
+    }
+   ]
+  }
+ },
+ {
+  "id": "R78",
+  "desc": "G(B_s2*(5840)0 --> B0 K0S)/G(B_s2*(5840)0 --> B+ K-)",
+  "cls": "strong/strong",
+  "gi_row": 0,
+  "parent_name": "B_s2^*(5840)",
+  "data": 0.432,
+  "data_err": 0.1096038320497965,
+  "quantity": "ratio",
+  "num": {
+   "kind": "strong",
+   "parent": {
+    "sector": "Bs",
+    "key": "1^3P_2",
+    "real": "0",
+    "mass": 5839.88
+   },
+   "daughters": [
+    {
+     "sector": "B",
+     "key": "1^1S_0",
+     "reals": [
+      "0"
+     ],
+     "charge": 0,
+     "mass": 5279.72,
+     "factor": 1.0,
+     "name": "B0"
+    },
+    {
+     "sector": "K",
+     "key": "1^1S_0",
+     "reals": [
+      "0",
+      "0bar"
+     ],
+     "charge": 0,
+     "mass": 497.611,
+     "factor": 0.5,
+     "name": "K0S"
+    }
+   ]
+  },
+  "den": {
+   "kind": "strong",
+   "parent": {
+    "sector": "Bs",
+    "key": "1^3P_2",
+    "real": "0",
+    "mass": 5839.88
+   },
+   "daughters": [
+    {
+     "sector": "B",
+     "key": "1^1S_0",
+     "reals": [
+      "+"
+     ],
+     "charge": 1,
+     "mass": 5279.41,
+     "factor": 1.0,
+     "name": "B+"
+    },
+    {
+     "sector": "K",
+     "key": "1^1S_0",
+     "reals": [
+      "-"
+     ],
+     "charge": -1,
+     "mass": 493.677,
+     "factor": 1.0,
+     "name": "K-"
+    }
+   ]
+  }
+ },
+ {
+  "id": "R79",
+  "desc": "G(B_s2*(5840)0 --> B*+ K-)/G(B_s2*(5840)0 --> B+ K-)",
+  "cls": "strong/strong",
+  "gi_row": 0,
+  "parent_name": "B_s2^*(5840)",
+  "data": 0.081,
+  "data_err": 0.02580697580112788,
+  "quantity": "ratio",
+  "num": {
+   "kind": "strong",
+   "parent": {
+    "sector": "Bs",
+    "key": "1^3P_2",
+    "real": "0",
+    "mass": 5839.88
+   },
+   "daughters": [
+    {
+     "sector": "B",
+     "key": "1^3S_1",
+     "reals": [
+      "+"
+     ],
+     "charge": 1,
+     "mass": 5324.75,
+     "factor": 1.0,
+     "name": "B*+"
+    },
+    {
+     "sector": "K",
+     "key": "1^1S_0",
+     "reals": [
+      "-"
+     ],
+     "charge": -1,
+     "mass": 493.677,
+     "factor": 1.0,
+     "name": "K-"
+    }
+   ]
+  },
+  "den": {
+   "kind": "strong",
+   "parent": {
+    "sector": "Bs",
+    "key": "1^3P_2",
+    "real": "0",
+    "mass": 5839.88
+   },
+   "daughters": [
+    {
+     "sector": "B",
+     "key": "1^1S_0",
+     "reals": [
+      "+"
+     ],
+     "charge": 1,
+     "mass": 5279.41,
+     "factor": 1.0,
+     "name": "B+"
+    },
+    {
+     "sector": "K",
+     "key": "1^1S_0",
+     "reals": [
+      "-"
+     ],
+     "charge": -1,
+     "mass": 493.677,
+     "factor": 1.0,
+     "name": "K-"
+    }
+   ]
+  }
+ }
+]

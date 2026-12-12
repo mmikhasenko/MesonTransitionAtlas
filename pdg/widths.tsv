@@ -1,0 +1,304 @@
+M0	NaN	ok full
+M1	NaN	ok full
+M2	0.23287003604711	ok full
+M3	NaN	ok full
+M4	0.23432006728166724	ok full
+M5	NaN	refused: ArgumentError: initial and final states share no flavor component
+M6	NaN	ok full
+M7	0.05934294240253178	ok full
+M8	NaN	ok full
+M9	NaN	ok full
+M10	NaN	ok full
+M11	0.35881317298393217	ok full
+M12	0.0014697827896566658	ok full
+M13	NaN	ok full
+M14	NaN	ok full
+M15	NaN	ok full
+M16	0.05731588178696386	ok full
+M17	NaN	refused: no sp parent state
+M18	NaN	ok full
+M19	NaN	ok full
+M20	NaN	ok full
+M21	NaN	ok full
+M22	NaN	ok full
+M23	NaN	ok full
+M24	0.0006137039502219324	ok full
+M25	NaN	ok full
+M26	2.1691343198358286	ok full
+M27	NaN	ok full
+M28	0.01624524439256336	ok full
+M29	0.026362683714346316	ok full
+M30	0.0012022882559468491	ok full
+M31	NaN	refused: ArgumentError: parent helicity is outside its J
+M32	NaN	ok full
+M33	NaN	ok full
+M34	0.14653486893608716	ok full
+M35	0.00260742513396056	ok full
+M36	NaN	ok full
+M37	NaN	ok full
+M38	1.8690793786416188e-5	ok full
+M39	NaN	refused: ArgumentError: initial and final states share no flavor component
+M40	0.0006862641428190008	ok full
+M41	NaN	ok full
+M42	NaN	ok full
+M43	NaN	ok full
+M44	0.0037617395481572497	ok full
+M45	0.9085551863509149	ok full
+M46	NaN	ok full
+M47	NaN	ok full
+M48	NaN	ok full
+M49	6.620359454853035e-5	ok full
+M50	NaN	parent level 1^3F_4:q not in the solved set
+M51	NaN	parent level 1^3F_4:q not in the solved set
+M52	NaN	parent level 1^3F_4:q not in the solved set
+M53	0.007655074515500236	ok full
+M54	NaN	refused: no daughter realization with the parent's flavors
+M55	0.0021592420195584786	ok full
+M56	NaN	refused: no daughter realization with the parent's flavors
+M57	NaN	refused: no daughter realization with the parent's flavors
+M58	NaN	refused: no daughter realization with the parent's flavors
+M60	NaN	refused: no daughter realization with the parent's flavors
+M61	NaN	refused: no daughter realization with the parent's flavors
+M62	NaN	refused: no daughter realization with the parent's flavors
+M63	NaN	daughter level not in the solved set
+M64	0.13917901480367892	ok full
+M65	NaN	refused: ArgumentError: two-photon kernel supports only 1S0 and 3P2
+M66	0.24944454152135756	ok full
+M67	NaN	refused: no daughter realization with the parent's flavors
+M68	NaN	refused: no daughter realization with the parent's flavors
+M69	NaN	refused: no daughter realization with the parent's flavors
+M70	NaN	refused: no daughter realization with the parent's flavors
+M71	NaN	refused: no daughter realization with the parent's flavors
+M72	0.33621897381194893	ok full
+M73	0.259456483986276	ok full
+M74	0.0005611347308053141	ok full
+M75	0.00567022028348852	ok full
+M76	0.021343904522320954	ok full
+M77	0.0262265062425765	ok full
+M78	0.02519493021130118	ok full
+M79	0.009430300381404653	ok full
+M80	0.0001743513174032321	ok full
+M81	NaN	refused: no daughter realization with the parent's flavors
+M82	NaN	refused: no daughter realization with the parent's flavors
+M84	NaN	refused: no daughter realization with the parent's flavors
+M85	NaN	refused: no daughter realization with the parent's flavors
+M86	0.09244131290109965	ok full
+M87	0.22272990934777556	ok full
+M88	0.029108807021093103	ok full
+M89	NaN	refused: no daughter realization with the parent's flavors
+M90	NaN	refused: no daughter realization with the parent's flavors
+M91	NaN	refused: no daughter realization with the parent's flavors
+M92	0.0016036801455095934	ok full
+M93	0.0019033949977133526	ok full
+M94	0.0008843673902542706	ok full
+M95	7.174363591669843e-5	ok full
+M96	0.00230675098472388	ok full
+M97	0.0018746703366651493	ok full
+M98	0.000993814927649913	ok full
+M99	0.00021385438749681665	ok full
+M100	6.916493869434604e-6	ok full
+M101	2.2670354610991932e-5	ok full
+M102	7.058970557965434e-5	ok full
+M103	NaN	ok full
+M104	0.32135164084653084	ok full
+M105	0.29538800103273893	ok full
+M106	NaN	refused: below threshold at PDG masses
+M107	NaN	refused: below threshold at PDG masses
+M108	NaN	ok full
+M109	NaN	refused: below threshold at PDG masses
+M110	NaN	refused: below threshold at PDG masses
+M111	NaN	ok full
+M112	NaN	ok full
+M113	NaN	refused: below threshold at PDG masses
+M114	NaN	ok full
+M115	NaN	ok full
+M116	NaN	ok full
+M117	NaN	ok full
+M118	NaN	ok full
+M119	NaN	ok full
+M120	NaN	ok full
+M121	NaN	ok full
+M122	0.2844249933348597	ok full
+M123	NaN	ok full
+M124	NaN	ok full
+M125	NaN	ok full
+M126	NaN	ok full
+M127	NaN	ok full
+M128	NaN	ok full
+M129	NaN	ok full
+M130	NaN	ok full
+M131	NaN	ok full
+M132	NaN	parent level 1^3F_4 not in the solved set
+M133	NaN	parent level 1^3F_4 not in the solved set
+M134	NaN	ok full
+M135	0.07052767030974184	ok full
+M136	NaN	ok full
+M137	NaN	ok full
+M138	0.007004331214853868	ok full
+M139	NaN	ok full
+M140	NaN	ok full
+M141	NaN	ok full
+M142	NaN	ok full
+M143	NaN	ok full
+M144	NaN	ok full
+M145	NaN	ok full
+R0n	NaN	refused: below threshold at PDG masses
+R0d	NaN	ok full
+R1n	NaN	ok full
+R1d	NaN	refused: below threshold at PDG masses
+R2n	NaN	ok full
+R2d	NaN	ok full
+R3n	NaN	ok full
+R3d	NaN	ok full
+R4n	NaN	ok full
+R4d	NaN	ok full
+R5n	NaN	ok full
+R5d	NaN	ok full
+R6n	NaN	refused: ArgumentError: helicity-to-partial-wave projection is implemented for spin-zero pairs and vector-pseudoscalar channels; higher daughter spins require a separate parity/helicity-compression audit
+R6d	NaN	ok full
+R7n	NaN	ok full
+R7d	NaN	refused: no sp parent state
+R8n	NaN	ok full
+R8d	NaN	ok full
+R9n	NaN	refused: no sp parent state
+R9d	NaN	ok full
+R10n	NaN	refused: forbidden by flavor (OZI or isospin)
+R10d	NaN	refused: forbidden by flavor (OZI or isospin)
+R11n	NaN	parent level 1^3F_4 not in the solved set
+R11d	NaN	parent level 1^3F_4 not in the solved set
+R12n	NaN	parent level 1^3F_4 not in the solved set
+R12d	NaN	parent level 1^3F_4 not in the solved set
+R13n	NaN	ok full
+R13d	2.1691680034086773	ok full
+R14n	NaN	ok full
+R14d	NaN	ok full
+R15n	NaN	ok full
+R15d	NaN	ok full
+R16n	1.8690793786416188e-5	ok full
+R16d	0.14653486893608716	ok full
+R17n	1.8690793786416188e-5	ok full
+R17d	NaN	refused: ArgumentError: initial and final states share no flavor component
+R18n	0.0006862641428190008	ok full
+R18d	NaN	ok full
+R19n	0.0006862641428190008	ok full
+R19d	0.14653486893608716	ok full
+R20n	NaN	ok full
+R20d	NaN	ok full
+R21n	NaN	ok full
+R21d	NaN	ok full
+R22n	NaN	ok full
+R22d	NaN	refused: closed at model masses (no reference amplitude for mass_correction_factor)
+R23n	NaN	ok full
+R23d	NaN	ok full
+R24n	NaN	ok full
+R24d	NaN	ok full
+R25n	NaN	refused: no sp parent state
+R25d	NaN	ok full
+R26n	NaN	ok full
+R26d	NaN	ok full
+R27n	NaN	refused: forbidden by flavor (OZI or isospin)
+R27d	NaN	ok full
+R28n	NaN	refused: no sp parent state
+R28d	NaN	refused: no sp parent state
+R29n	NaN	refused: no sp parent state
+R29d	NaN	refused: no sp parent state
+R30n	NaN	refused: no sp parent state
+R30d	NaN	refused: no sp parent state
+R31n	NaN	ok full
+R31d	NaN	ok full
+R32n	NaN	parent level 1^3F_4:q not in the solved set
+R32d	NaN	parent level 1^3F_4:q not in the solved set
+R33n	NaN	parent level 1^3F_2:s not in the solved set
+R33d	NaN	parent level 1^3F_2:s not in the solved set
+R34n	NaN	parent level 1^3F_2:s not in the solved set
+R34d	NaN	parent level 1^3F_2:s not in the solved set
+R35n	NaN	refused: ArgumentError: two-photon kernel supports only 1S0 and 3P2
+R35d	0.13918290976033137	ok full
+R36n	0.0005611356775576263	ok full
+R36d	0.2594594073105936	ok full
+R37n	0.0005611356775576263	ok full
+R37d	0.0005611356775576263	ok full
+R38n	0.06362207984453305	ok full
+R38d	0.22293140385977267	ok full
+R39n	0.06420676613600314	ok full
+R39d	0.029109265023438257	ok full
+R40n	NaN	ok full
+R40d	NaN	refused: below threshold at PDG masses
+R41n	NaN	ok full
+R41d	NaN	ok full
+R42n	NaN	refused: below threshold at PDG masses
+R42d	NaN	ok full
+R43n	NaN	ok full
+R43d	NaN	ok full
+R44n	NaN	ok full
+R44d	NaN	ok full
+R45n	NaN	ok full
+R45d	NaN	ok full
+R46n	NaN	ok full
+R46d	NaN	ok full
+R47n	NaN	ok full
+R47d	NaN	ok full
+R48n	NaN	ok full
+R48d	NaN	ok full
+R49n	NaN	ok full
+R49d	NaN	ok full
+R50n	NaN	ok full
+R50d	NaN	ok full
+R51n	NaN	ok full
+R51d	NaN	ok full
+R52n	NaN	ok full
+R52d	NaN	ok full
+R53n	NaN	ok full
+R53d	NaN	ok full
+R54n	NaN	ok full
+R54d	NaN	ok full
+R55n	NaN	ok full
+R55d	NaN	ok full
+R56n	NaN	ok full
+R56d	NaN	ok full
+R57n	NaN	ok full
+R57d	NaN	ok full
+R58n	NaN	ok full
+R58d	0.07053192831077697	ok full
+R59n	NaN	ok full
+R59d	NaN	ok full
+R60n	NaN	ok full
+R60d	NaN	ok full
+R61n	NaN	ok full
+R61d	NaN	ok full
+R62n	NaN	refused: forbidden by flavor (OZI or isospin)
+R62d	0.0009170893714772864	ok full
+R63n	0.020228929037333	ok full
+R63d	NaN	refused: forbidden by flavor (OZI or isospin)
+R64n	NaN	ok full
+R64d	NaN	ok full
+R65n	NaN	ok full
+R65d	NaN	ok full
+R66n	NaN	ok full
+R66d	NaN	ok full
+R67n	NaN	ok full
+R67d	NaN	ok full
+R68n	NaN	ok full
+R68d	NaN	ok full
+R69n	NaN	ok full
+R69d	NaN	ok full
+R70n	NaN	ok full
+R70d	NaN	ok full
+R71n	NaN	ok full
+R71d	NaN	ok full
+R72n	NaN	ok full
+R72d	NaN	ok full
+R73n	NaN	ok full
+R73d	NaN	ok full
+R74n	NaN	ok full
+R74d	NaN	ok full
+R75n	NaN	ok full
+R75d	NaN	ok full
+R76n	NaN	ok full
+R76d	NaN	ok full
+R77n	NaN	ok full
+R77d	NaN	ok full
+R78n	NaN	ok full
+R78d	NaN	ok full
+R79n	NaN	ok full
+R79d	NaN	ok full

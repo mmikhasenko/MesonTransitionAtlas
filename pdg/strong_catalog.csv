@@ -1,0 +1,283 @@
+parent,panel,level,mode,desc,d1,d2,pdg,width_known
+rho(770),light isovector,1^3S_1,M009.1,rho(770) --> pi pi,pi,pi,value (~100%),1
+rho(770),light isovector,1^3S_1,M009.11,rho(770) --> pi+- pi0,pi+-,pi0,value,1
+rho(770),light isovector,1^3S_1,M009.5,rho(770) --> pi+- eta,pi+-,eta,limit,1
+rho(770),light isovector,1^3S_1,M009.12,rho(770) --> pi+ pi-,pi+,pi-,value,1
+a_0(980),light isovector,1^3P_0,M036.1,a_0(980) --> eta pi,eta,pi,seen,0
+a_0(980),light isovector,1^3P_0,M036.3,a_0(980) --> K Kbar,K,Kbar,seen,0
+a_0(980),light isovector,1^3P_0,M036.8,a_0(980) --> eta^' pi,eta^',pi,seen,0
+a_0(980),light isovector,1^3P_0,M036.2,a_0(980) --> rho pi,rho,pi,not seen,0
+b_1(1235),light isovector,1^1P_1,M011.1,b_1(1235) --> omega pi,omega,pi,seen,1
+b_1(1235),light isovector,1^1P_1,M011.8,b_1(1235) --> eta rho,eta,rho,seen,1
+b_1(1235),light isovector,1^1P_1,M011.74,b_1(1235) --> K^*(892)+- K-+,K^*(892)+-,K-+,seen,1
+b_1(1235),light isovector,1^1P_1,M011.5,b_1(1235) --> phi pi,phi,pi,limit,1
+a_1(1260),light isovector,1^3P_1,M010.14,a_1(1260) --> K^*(892) K,K^*(892),K,seen,1
+pi(1300),light isovector,2^1S_0,M058.1,pi(1300) --> rho pi,rho,pi,seen,0
+a_2(1320),light isovector,1^3P_2,M012.3,a_2(1320) --> eta pi,eta,pi,value,1
+a_2(1320),light isovector,1^3P_2,M012.2,a_2(1320) --> K Kbar,K,Kbar,value,1
+a_2(1320),light isovector,1^3P_2,M012.8,a_2(1320) --> eta^'(958) pi,eta^'(958),pi,value,1
+a_2(1320),light isovector,1^3P_2,M012.11,a_2(1320) --> rho(770) pi,rho(770),pi,no entry,1
+a_2(1320),light isovector,1^3P_2,M012.12,a_2(1320) --> f_2(1270) pi,f_2(1270),pi,no entry,1
+a_2(1320),light isovector,1^3P_2,M012.13,a_2(1320) --> rho(1450) pi,rho(1450),pi,no entry,1
+a_0(1450),light isovector,2^3P_0,M149.1,a_0(1450) --> pi eta,pi,eta,value,1
+a_0(1450),light isovector,2^3P_0,M149.2,a_0(1450) --> pi eta^'(958),pi,eta^'(958),value,1
+a_0(1450),light isovector,2^3P_0,M149.3,a_0(1450) --> K Kbar,K,Kbar,value,1
+rho(1450),light isovector,2^3S_1,M105.1,rho(1450) --> pi pi,pi,pi,seen,1
+rho(1450),light isovector,2^3S_1,M105.3,rho(1450) --> eta rho,eta,rho,seen,1
+rho(1450),light isovector,2^3S_1,M105.8,rho(1450) --> a_2(1320) pi,a_2(1320),pi,not seen,1
+rho(1450),light isovector,2^3S_1,M105.7,rho(1450) --> K Kbar,K,Kbar,seen,1
+rho(1450),light isovector,2^3S_1,M105.21,rho(1450) --> K+ K-,K+,K-,seen,1
+rho(1450),light isovector,2^3S_1,M105.6,rho(1450) --> omega pi,omega,pi,no entry,1
+rho(1450),light isovector,2^3S_1,M105.10,rho(1450) --> a_1(1260) pi,a_1(1260),pi,no entry,1
+rho(1450),light isovector,2^3S_1,M105.11,rho(1450) --> h_1(1170) pi,h_1(1170),pi,no entry,1
+rho(1450),light isovector,2^3S_1,M105.12,rho(1450) --> pi(1300) pi,pi(1300),pi,no entry,1
+rho(1450),light isovector,2^3S_1,M105.20,rho(1450) --> pi+ pi-,pi+,pi-,seen,1
+a_1(1640),light isovector,2^3P_1,M161.6,a_1(1640) --> f_1(1285) pi,f_1(1285),pi,seen,1
+a_1(1640),light isovector,2^3P_1,M161.8,a_1(1640) --> a_1(1260) eta,a_1(1260),eta,not seen,1
+a_1(1640),light isovector,2^3P_1,M161.1,a_1(1640) --> f_2(1270) pi,f_2(1270),pi,seen,1
+a_1(1640),light isovector,2^3P_1,M161.2,a_1(1640) --> sigma pi,sigma,pi,seen,1
+pi_2(1670),light isovector,1^1D_2,M034.3,pi_2(1670) --> eta pi,eta,pi,limit,1
+pi_2(1670),light isovector,1^1D_2,M034.15,pi_2(1670) --> rho(1450) pi,rho(1450),pi,limit,1
+pi_2(1670),light isovector,1^1D_2,M034.16,pi_2(1670) --> b_1(1235) pi,b_1(1235),pi,limit,1
+pi_2(1670),light isovector,1^1D_2,M034.25,pi_2(1670) --> f_1(1285) pi,f_1(1285),pi,possibly seen,1
+pi_2(1670),light isovector,1^1D_2,M034.26,pi_2(1670) --> a_2(1320) pi,a_2(1320),pi,not seen,1
+pi_2(1670),light isovector,1^1D_2,M034.8,pi_2(1670) --> f_2(1270) pi,f_2(1270),pi,value,1
+pi_2(1670),light isovector,1^1D_2,M034.2,pi_2(1670) --> rho pi,rho,pi,value,1
+pi_2(1670),light isovector,1^1D_2,M034.13,pi_2(1670) --> sigma pi,sigma,pi,value,1
+rho_3(1690),light isovector,1^3D_3,M015.1,rho_3(1690) --> pi pi,pi,pi,value,1
+rho_3(1690),light isovector,1^3D_3,M015.4,rho_3(1690) --> K Kbar,K,Kbar,value,1
+rho_3(1690),light isovector,1^3D_3,M015.14,rho_3(1690) --> rho(770) eta,rho(770),eta,seen,1
+rho_3(1690),light isovector,1^3D_3,M015.6,rho_3(1690) --> a_2(1320) pi,a_2(1320),pi,seen,1
+rho_3(1690),light isovector,1^3D_3,M015.9,rho_3(1690) --> phi pi,phi,pi,no entry,1
+rho_3(1690),light isovector,1^3D_3,M015.10,rho_3(1690) --> eta pi,eta,pi,no entry,1
+rho_3(1690),light isovector,1^3D_3,M015.7,rho_3(1690) --> omega pi,omega,pi,value,1
+rho(1700),light isovector,1^3D_1,M065.4,rho(1700) --> pi+ pi-,pi+,pi-,seen,1
+rho(1700),light isovector,1^3D_1,M065.13,rho(1700) --> pi pi,pi,pi,seen,1
+rho(1700),light isovector,1^3D_1,M065.11,rho(1700) --> eta rho,eta,rho,seen,1
+rho(1700),light isovector,1^3D_1,M065.14,rho(1700) --> a_2(1320) pi,a_2(1320),pi,not seen,1
+rho(1700),light isovector,1^3D_1,M065.5,rho(1700) --> K Kbar,K,Kbar,seen,1
+rho(1700),light isovector,1^3D_1,M065.6,rho(1700) --> pi0 omega,pi0,omega,seen,1
+rho(1700),light isovector,1^3D_1,M065.15,rho(1700) --> a_1(1260) pi,a_1(1260),pi,seen,1
+rho(1700),light isovector,1^3D_1,M065.16,rho(1700) --> h_1(1170) pi,h_1(1170),pi,seen,1
+rho(1700),light isovector,1^3D_1,M065.17,rho(1700) --> pi(1300) pi,pi(1300),pi,seen,1
+a_2(1700),light isovector,2^3P_2,M162.4,a_2(1700) --> eta pi,eta,pi,value,1
+a_2(1700),light isovector,2^3P_2,M162.8,a_2(1700) --> eta^' pi,eta^',pi,seen,1
+a_2(1700),light isovector,2^3P_2,M162.2,a_2(1700) --> rho pi,rho,pi,seen,1
+a_2(1700),light isovector,2^3P_2,M162.3,a_2(1700) --> f_2(1270) pi,f_2(1270),pi,seen,1
+a_2(1700),light isovector,2^3P_2,M162.5,a_2(1700) --> K Kbar,K,Kbar,value,1
+pi(1800),light isovector,3^1S_0,M075.4,pi(1800) --> K_0^*(1430) K-,K_0^*(1430),K-,seen,1
+pi(1800),light isovector,3^1S_0,M075.9,pi(1800) --> K^*(892) K-,K^*(892),K-,not seen,1
+pi(1800),light isovector,3^1S_0,M075.5,pi(1800) --> a_0(980) eta,a_0(980),eta,seen,1
+pi(1800),light isovector,3^1S_0,M075.13,pi(1800) --> a_2(1320) eta,a_2(1320),eta,not seen,1
+pi(1800),light isovector,3^1S_0,M075.14,pi(1800) --> f_2(1270) pi,f_2(1270),pi,not seen,1
+pi(1800),light isovector,3^1S_0,M075.15,pi(1800) --> f_0(1370) pi-,f_0(1370),pi-,not seen,1
+pi(1800),light isovector,3^1S_0,M075.6,pi(1800) --> f_0(1500) pi-,f_0(1500),pi-,seen,1
+pi(1800),light isovector,3^1S_0,M075.11,pi(1800) --> f_0(500) pi-,f_0(500),pi-,seen,1
+pi(1800),light isovector,3^1S_0,M075.3,pi(1800) --> f_0(980) pi-,f_0(980),pi-,seen,1
+pi(1800),light isovector,3^1S_0,M075.1,pi(1800) --> f_0(1370) pi-,f_0(1370),pi-,seen,1
+pi(1800),light isovector,3^1S_0,M075.12,pi(1800) --> f_0(1500) pi-,f_0(1500),pi-,not seen,1
+pi(1800),light isovector,3^1S_0,M075.2,pi(1800) --> rho pi-,rho,pi-,not seen,1
+a_4(1970),light isovector,1^3F_4,M017.1,a_4(1970) --> K Kbar,K,Kbar,seen,1
+a_4(1970),light isovector,1^3F_4,M017.3,a_4(1970) --> eta pi,eta,pi,seen,1
+a_4(1970),light isovector,1^3F_4,M017.4,a_4(1970) --> eta^'(958) pi,eta^'(958),pi,seen,1
+a_4(1970),light isovector,1^3F_4,M017.5,a_4(1970) --> rho pi,rho,pi,seen,1
+a_4(1970),light isovector,1^3F_4,M017.6,a_4(1970) --> f_2(1270) pi,f_2(1270),pi,seen,1
+eta,light isoscalar,1^1S_0,S014.15,eta --> pi+ pi-,pi+,pi-,limit,1
+f_0(500),light isoscalar,1^3P_0,M014.1,f_0(400-1200) --> pi pi,pi,pi,seen,0
+omega(782),light isoscalar,1^3S_1,M001.2,omega(782) --> pi+ pi-,pi+,pi-,value,1
+omega(782),light isoscalar,1^3S_1,M001.9,omega(782) --> eta pi0,eta,pi0,limit,1
+eta'(958),light isoscalar,1^1S_0,M002.210,eta^'(958) --> pi-+ rho+-,pi-+,rho+-,value,1
+eta'(958),light isoscalar,1^1S_0,M002.207,eta^'(958) --> K+- pi-+,K+-,pi-+,limit,1
+eta'(958),light isoscalar,1^1S_0,M002.111,eta^'(958) --> pi+ pi-,pi+,pi-,limit,1
+eta'(958),light isoscalar,1^1S_0,M002.25,eta^'(958) --> pi0 pi0,pi0,pi0,limit,1
+eta'(958),light isoscalar,1^1S_0,M002.18,eta^'(958) --> pi0 rho0,pi0,rho0,limit,1
+f_0(980),light isoscalar,1^3P_0,M003.2,f_0(980) --> pi pi,pi,pi,seen,0
+f_0(980),light isoscalar,1^3P_0,M003.1,f_0(980) --> K Kbar,K,Kbar,seen,0
+phi(1020),light isoscalar,1^3S_1,M004.1,phi(1020) --> K+ K-,K+,K-,value,1
+phi(1020),light isoscalar,1^3S_1,M004.2,phi(1020) --> K0L K0S,K0L,K0S,value,1
+phi(1020),light isoscalar,1^3S_1,M004.8,phi(1020) --> pi+ pi-,pi+,pi-,value,1
+phi(1020),light isoscalar,1^3S_1,M004.25,phi(1020) --> omega pi0,omega,pi0,value,1
+h_1(1170),light isoscalar,1^1P_1,M030.1,h_1(1170) --> rho pi,rho,pi,seen,1
+f_2(1270),light isoscalar,1^3P_2,M005.1,f_2(1270) --> pi pi,pi,pi,value,1
+f_2(1270),light isoscalar,1^3P_2,M005.4,f_2(1270) --> K Kbar,K,Kbar,value,1
+f_2(1270),light isoscalar,1^3P_2,M005.7,f_2(1270) --> eta eta,eta,eta,value,1
+f_1(1285),light isoscalar,1^3P_1,M008.199,f_1(1285) --> rho+- pi-+,rho+-,pi-+,limit,1
+f_1(1285),light isoscalar,1^3P_1,M008.6,f_1(1285) --> K Kbar^*(892),K,Kbar^*(892),not seen,1
+eta(1295),light isoscalar,2^1S_0,M037.6,eta(1295) --> sigma eta,sigma,eta,seen,1
+eta(1295),light isoscalar,2^1S_0,M037.1,eta(1295) --> a_0(980) pi,a_0(980),pi,seen,1
+f_0(1370),light isoscalar,2^3P_0,M147.1,f_0(1370) --> pi pi,pi,pi,seen,0
+f_0(1370),light isoscalar,2^3P_0,M147.2,f_0(1370) --> eta eta,eta,eta,seen,0
+f_0(1370),light isoscalar,2^3P_0,M147.11,f_0(1370) --> K Kbar,K,Kbar,seen,0
+f_0(1370),light isoscalar,2^3P_0,M147.16,f_0(1370) --> pi(1300) pi,pi(1300),pi,seen,0
+f_0(1370),light isoscalar,2^3P_0,M147.17,f_0(1370) --> a_1(1260) pi,a_1(1260),pi,seen,0
+f_1(1420),light isoscalar,1^3P_1,M006.4,f_1(1420) --> a_0(980) pi,a_0(980),pi,no entry,1
+omega(1420),light isoscalar,2^3S_1,M125.1,omega(1420) --> rho pi,rho,pi,seen,1
+omega(1420),light isoscalar,2^3S_1,M125.8,omega(1420) --> rho(1450) pi,rho(1450),pi,possibly seen,1
+omega(1420),light isoscalar,2^3S_1,M125.7,omega(1420) --> omega eta,omega,eta,possibly seen,1
+omega(1420),light isoscalar,2^3S_1,M125.5,omega(1420) --> b_1(1235) pi,b_1(1235),pi,seen,1
+eta(1475),light isoscalar,2^1S_0,M175.4,eta(1475) --> a_0(980) pi,a_0(980),pi,seen,1
+f_2'(1525),light isoscalar,1^3P_2,M013.2,f_2^'(1525) --> K Kbar,K,Kbar,value,1
+f_2'(1525),light isoscalar,1^3P_2,M013.4,f_2^'(1525) --> eta eta,eta,eta,value,1
+f_2'(1525),light isoscalar,1^3P_2,M013.1,f_2^'(1525) --> pi pi,pi,pi,value,1
+eta_2(1645),light isoscalar,1^1D_2,M154.1,eta_2(1645) --> a_2(1320) pi,a_2(1320),pi,seen,1
+eta_2(1645),light isoscalar,1^1D_2,M154.5,eta_2(1645) --> a_0(980) pi,a_0(980),pi,seen,1
+eta_2(1645),light isoscalar,1^1D_2,M154.6,eta_2(1645) --> f_2(1270) eta,f_2(1270),eta,not seen,1
+eta_2(1645),light isoscalar,1^1D_2,M154.3,eta_2(1645) --> K^* Kbar,K^*,Kbar,seen,1
+omega(1650),light isoscalar,1^3D_1,M126.1,omega(1650) --> rho pi,rho,pi,seen,1
+omega(1650),light isoscalar,1^3D_1,M126.6,omega(1650) --> rho(1450) pi,rho(1450),pi,seen,1
+omega(1650),light isoscalar,1^3D_1,M126.4,omega(1650) --> omega eta,omega,eta,seen,1
+omega_3(1670),light isoscalar,1^3D_3,M045.1,omega_3(1670) --> rho pi,rho,pi,seen,1
+omega_3(1670),light isoscalar,1^3D_3,M045.3,omega_3(1670) --> b_1(1235) pi,b_1(1235),pi,possibly seen,1
+phi(1680),light isoscalar,2^3S_1,M067.3,phi(1680) --> K Kbar,K,Kbar,seen,1
+phi(1680),light isoscalar,2^3S_1,M067.9,phi(1680) --> K0L K0S,K0L,K0S,no entry,1
+phi(1680),light isoscalar,2^3S_1,M067.10,phi(1680) --> eta phi,eta,phi,seen,1
+phi(1680),light isoscalar,2^3S_1,M067.17,phi(1680) --> rho(770) pi,rho(770),pi,not seen,1
+f_0(1710),light isoscalar,2^3P_0,M068.2,f_0(1710) --> K Kbar,K,Kbar,seen,1
+f_0(1710),light isoscalar,2^3P_0,M068.1,f_0(1710) --> eta eta,eta,eta,seen,1
+f_0(1710),light isoscalar,2^3P_0,M068.7,f_0(1710) --> eta eta^',eta,eta^',not seen,1
+f_0(1710),light isoscalar,2^3P_0,M068.5,f_0(1710) --> pi pi,pi,pi,seen,1
+phi_3(1850),light isoscalar,1^3D_3,M054.1,phi_3(1850) --> K Kbar,K,Kbar,seen,1
+eta_2(1870),light isoscalar,1^1D_2,M101.4,eta_2(1870) --> a_2(1320) pi,a_2(1320),pi,seen,1
+eta_2(1870),light isoscalar,1^1D_2,M101.8,eta_2(1870) --> f_2(1270) eta,f_2(1270),eta,seen,1
+eta_2(1870),light isoscalar,1^1D_2,M101.2,eta_2(1870) --> a_0(980) pi,a_0(980),pi,seen,1
+f_2(1950),light isoscalar,2^3P_2,M135.11,f_2(1950) --> pi pi,pi,pi,no entry,1
+f_2(1950),light isoscalar,2^3P_2,M135.2,f_2(1950) --> pi+ pi-,pi+,pi-,seen,1
+f_2(1950),light isoscalar,2^3P_2,M135.10,f_2(1950) --> pi0 pi0,pi0,pi0,seen,1
+f_2(1950),light isoscalar,2^3P_2,M135.6,f_2(1950) --> eta eta,eta,eta,seen,1
+f_2(1950),light isoscalar,2^3P_2,M135.8,f_2(1950) --> K Kbar,K,Kbar,seen,1
+f_2(1950),light isoscalar,2^3P_2,M135.4,f_2(1950) --> a_2(1320) pi,a_2(1320),pi,no entry,1
+f_2(2010),light isoscalar,2^3P_2,M106.2,f_2(2010) --> K Kbar,K,Kbar,seen,1
+f_4(2050),light isoscalar,1^3F_4,M016.1,f_4(2050) --> pi pi,pi,pi,value,1
+f_4(2050),light isoscalar,1^3F_4,M016.2,f_4(2050) --> K Kbar,K,Kbar,value,1
+f_4(2050),light isoscalar,1^3F_4,M016.3,f_4(2050) --> eta eta,eta,eta,value,1
+f_4(2050),light isoscalar,1^3F_4,M016.7,f_4(2050) --> a_2(1320) pi,a_2(1320),pi,seen,1
+f_2(2150),light isoscalar,1^3F_2,M042.1,f_2(2150) --> pi pi,pi,pi,no entry,1
+f_2(2150),light isoscalar,1^3F_2,M042.2,f_2(2150) --> eta eta,eta,eta,seen,1
+f_2(2150),light isoscalar,1^3F_2,M042.3,f_2(2150) --> K Kbar,K,Kbar,seen,1
+f_2(2150),light isoscalar,1^3F_2,M042.4,f_2(2150) --> f_2(1270) eta,f_2(1270),eta,seen,1
+f_2(2150),light isoscalar,1^3F_2,M042.5,f_2(2150) --> a_2(1320) pi,a_2(1320),pi,seen,1
+phi(2170),light isoscalar,3^3S_1,M103.5,phi(2170) --> phi eta,phi,eta,seen,1
+phi(2170),light isoscalar,3^3S_1,M103.17,phi(2170) --> K0S K0L,K0S,K0L,no entry,1
+phi(2170),light isoscalar,3^3S_1,M103.21,phi(2170) --> K^*(892)0 Kbar0,K^*(892)0,Kbar0,no entry,1
+K_0^*(700),kaons,1^3P_0,M174.1,K_0^*(700) --> K pi,K,pi,text: (100),1
+K^*(892),kaons,1^3S_1,M018.1,K^*(892) --> K pi,K,pi,value (~100%),1
+K_1(1270),kaons,1^1P_1,M028.2,K_1(1270) --> K rho,K,rho,value,1
+K_1(1270),kaons,1^1P_1,M028.7,K_1(1270) --> K_0^*(1430) pi,K_0^*(1430),pi,value,1
+K_1(1270),kaons,1^1P_1,M028.1,K_1(1270) --> K^*(892) pi,K^*(892),pi,value,1
+K_1(1270),kaons,1^1P_1,M028.5,K_1(1270) --> K omega,K,omega,value,1
+K_1(1270),kaons,1^1P_1,M028.8,K_1(1270) --> K f_0(1370),K,f_0(1370),value,1
+K_1(1400),kaons,1^3P_1,M064.1,K_1(1400) --> K^*(892) pi,K^*(892),pi,value,1
+K_1(1400),kaons,1^3P_1,M064.2,K_1(1400) --> K rho,K,rho,value,1
+K_1(1400),kaons,1^3P_1,M064.8,K_1(1400) --> K f_0(1370),K,f_0(1370),value,1
+K_1(1400),kaons,1^3P_1,M064.5,K_1(1400) --> K omega,K,omega,value,1
+K_1(1400),kaons,1^3P_1,M064.7,K_1(1400) --> K_0^*(1430) pi,K_0^*(1430),pi,not seen,1
+K_1(1400),kaons,1^3P_1,M064.10,K_1(1400) --> K phi,K,phi,seen,1
+K^*(1410),kaons,2^3S_1,M094.2,K^*(1410) --> K^*(892) pi,K^*(892),pi,limit,1
+K^*(1410),kaons,2^3S_1,M094.1,K^*(1410) --> K pi,K,pi,value,1
+K^*(1410),kaons,2^3S_1,M094.3,K^*(1410) --> K rho,K,rho,limit,1
+K^*(1410),kaons,2^3S_1,M094.5,K^*(1410) --> K phi,K,phi,seen,1
+K_0^*(1430),kaons,2^3P_0,M019.1,K_0^*(1430) --> K pi,K,pi,value,1
+K_0^*(1430),kaons,2^3P_0,M019.2,K_0^*(1430) --> K eta,K,eta,value,1
+K_0^*(1430),kaons,2^3P_0,M019.3,K_0^*(1430) --> K eta^'(958),K,eta^'(958),seen,1
+K_2^*(1430),kaons,1^3P_2,M022.1,K_2^*(1430) --> K pi,K,pi,value,1
+K_2^*(1430),kaons,1^3P_2,M022.2,K_2^*(1430) --> K^*(892) pi,K^*(892),pi,value,1
+K_2^*(1430),kaons,1^3P_2,M022.3,K_2^*(1430) --> K rho,K,rho,value,1
+K_2^*(1430),kaons,1^3P_2,M022.4,K_2^*(1430) --> K omega,K,omega,value,1
+K_2^*(1430),kaons,1^3P_2,M022.5,K_2^*(1430) --> K eta,K,eta,value,1
+K(1460),kaons,2^1S_0,M021.1,K(1460) --> K^*(892) pi,K^*(892),pi,seen,0
+K(1460),kaons,2^1S_0,M021.2,K(1460) --> K rho,K,rho,seen,0
+K(1460),kaons,2^1S_0,M021.3,K(1460) --> K_0^*(1430) pi,K_0^*(1430),pi,seen,0
+K(1460),kaons,2^1S_0,M021.4,K(1460) --> K phi,K,phi,seen,0
+K_1(1650),kaons,2^1P_1,M099.2,K_1(1650) --> K phi,K,phi,no entry,1
+K^*(1680),kaons,1^3D_1,M095.1,K^*(1680) --> K pi,K,pi,value,1
+K^*(1680),kaons,1^3D_1,M095.3,K^*(1680) --> K rho,K,rho,value,1
+K^*(1680),kaons,1^3D_1,M095.2,K^*(1680) --> K^*(892) pi,K^*(892),pi,value,1
+K^*(1680),kaons,1^3D_1,M095.4,K^*(1680) --> K phi,K,phi,seen,1
+K^*(1680),kaons,1^3D_1,M095.6,K^*(1680) --> K eta,K,eta,value,1
+K_2(1770),kaons,1^1D_2,M023.10,K_2(1770) --> K phi,K,phi,seen,1
+K_2(1770),kaons,1^1D_2,M023.8,K_2(1770) --> K omega,K,omega,seen,1
+K_2(1770),kaons,1^1D_2,M023.2,K_2(1770) --> K_2^*(1430) pi,K_2^*(1430),pi,seen,1
+K_2(1770),kaons,1^1D_2,M023.4,K_2(1770) --> K^*(892) pi,K^*(892),pi,seen,1
+K_2(1770),kaons,1^1D_2,M023.9,K_2(1770) --> K f_2(1270),K,f_2(1270),seen,1
+K_2(1770),kaons,1^1D_2,M023.11,K_2(1770) --> K f_0(980),K,f_0(980),possibly seen,1
+K_3^*(1780),kaons,1^3D_3,M060.3,K_3^*(1780) --> K rho,K,rho,value,1
+K_3^*(1780),kaons,1^3D_3,M060.2,K_3^*(1780) --> K^*(892) pi,K^*(892),pi,value,1
+K_3^*(1780),kaons,1^3D_3,M060.1,K_3^*(1780) --> K pi,K,pi,value,1
+K_3^*(1780),kaons,1^3D_3,M060.6,K_3^*(1780) --> K eta,K,eta,value,1
+K_3^*(1780),kaons,1^3D_3,M060.4,K_3^*(1780) --> K_2^*(1430) pi,K_2^*(1430),pi,limit,1
+K_2(1820),kaons,1^3D_2,M146.1,K_2(1820) --> K_2^*(1430) pi,K_2^*(1430),pi,seen,1
+K_2(1820),kaons,1^3D_2,M146.2,K_2(1820) --> K^*(892) pi,K^*(892),pi,seen,1
+K_2(1820),kaons,1^3D_2,M146.3,K_2(1820) --> K f_2(1270),K,f_2(1270),seen,1
+K_2(1820),kaons,1^3D_2,M146.6,K_2(1820) --> K omega,K,omega,seen,1
+K_2(1820),kaons,1^3D_2,M146.7,K_2(1820) --> K phi,K,phi,seen,1
+K(1830),kaons,3^1S_0,M088.1,K(1830) --> K phi,K,phi,no entry,0
+K_2^*(1980),kaons,2^3P_2,M104.2,K_2^*(1980) --> K^*(892) pi,K^*(892),pi,possibly seen,1
+K_2^*(1980),kaons,2^3P_2,M104.3,K_2^*(1980) --> K rho,K,rho,possibly seen,1
+K_2^*(1980),kaons,2^3P_2,M104.4,K_2^*(1980) --> K f_2(1270),K,f_2(1270),possibly seen,1
+K_2^*(1980),kaons,2^3P_2,M104.5,K_2^*(1980) --> K phi,K,phi,seen,1
+K_2^*(1980),kaons,2^3P_2,M104.6,K_2^*(1980) --> K eta,K,eta,seen,1
+K_4^*(2045),kaons,1^3F_4,M035.1,K_4^*(2045) --> K pi,K,pi,value,1
+D^*,D,1^3S_1,M061.1,D^*(2007)0 --> D0 pi0,D0,pi0,value,1
+D^*,D,1^3S_1,M062.1,D^*(2010)+ --> D0 pi+,D0,pi+,value,1
+D^*,D,1^3S_1,M062.3,D^*(2010)+ --> D+ pi0,D+,pi0,value,1
+D_0^*(2300),D,1^3P_0,M252.1,D_0^*(2300) --> D pi+-,D,pi+-,seen,1
+D_1(2430),D,1^1P_1,M180.1,D_1(2430)0 --> D^*(2010)+ pi-,D^*(2010)+,pi-,seen,1
+D_1(2420),D,1^3P_1,M253.1,D_1(2420) --> D^*(2007)0 pi,D^*(2007)0,pi,seen,1
+D_1(2420),D,1^3P_1,M253.2,D_1(2420) --> D0 pi,D0,pi,no entry,1
+D_1(2420),D,1^3P_1,M253.6,D_1(2420) --> D_0^*(2300)0 pi,D_0^*(2300)0,pi,no entry,1
+D_2^*(2460),D,1^3P_2,M254.1,D_2^*(2460) --> D pi-,D,pi-,seen,1
+D_2^*(2460),D,1^3P_2,M254.2,D_2^*(2460) --> D^*(2010) pi-,D^*(2010),pi-,seen,1
+D_0(2550),D,2^1S_0,M198.1,D(2550)0 --> D^*()+ pi-,D^*()+,pi-,seen,1
+D_1^*(2600),D,2^3S_1,M199.1,D_J^*(2600) --> D pi,D,pi,seen,1
+D_1^*(2600),D,2^3S_1,M199.4,D_J^*(2600) --> D^* pi,D^*,pi,seen,1
+D_1^*(2600),D,2^3S_1,M199.5,D_J^*(2600) --> D^*()+ pi-,D^*()+,pi-,seen,1
+D_1^*(2600),D,2^3S_1,M199.2,D_J^*(2600) --> D+ pi-,D+,pi-,seen,1
+D_1^*(2600),D,2^3S_1,M199.3,D_J^*(2600) --> D0 pi+-,D0,pi+-,seen,1
+D_2(2740),D,1^1D_2,M228.1,D(2740)0 --> D^*()+ pi-,D^*()+,pi-,seen,1
+D_3^*(2750),D,1^3D_3,M203.1,D_3^*(2750) --> D pi,D,pi,seen,1
+D_3^*(2750),D,1^3D_3,M203.4,D_3^*(2750) --> D^* pi,D^*,pi,seen,1
+D_3^*(2750),D,1^3D_3,M203.5,D_3^*(2750) --> D^*()+ pi-,D^*()+,pi-,seen,1
+D_3^*(2750),D,1^3D_3,M203.2,D_3^*(2750) --> D+ pi-,D+,pi-,seen,1
+D_3^*(2750),D,1^3D_3,M203.3,D_3^*(2750) --> D0 pi+-,D0,pi+-,seen,1
+D_1^*(2760),D,1^3D_1,M249.1,D_1^*(2760)0 --> D+ pi-,D+,pi-,seen,1
+D_s^*,Ds,1^3S_1,S074.2,D_s^*()+ --> D_s()+ pi0,D_s()+,pi0,value,0
+D_s0^*(2317),Ds,1^3P_0,M172.1,D_s0^*(2317) --> D_s()+ pi0,D_s()+,pi0,value,0
+D_s0^*(2317),Ds,1^3P_0,M172.5,D_s0^*(2317) --> D_s^*(2112)+ pi0,D_s^*(2112)+,pi0,limit,0
+D_s1(2460),Ds,1^1P_1,M173.1,D_s1(2460)+ --> D_s^*()+ pi0,D_s^*()+,pi0,value,0
+D_s1(2460),Ds,1^1P_1,M173.7,D_s1(2460)+ --> D_s()+ pi0,D_s()+,pi0,no entry,0
+D_s1(2536),Ds,1^3P_1,M121.1,D_s1(2536)+ --> D^*(2010)+ K0,D^*(2010)+,K0,value,1
+D_s1(2536),Ds,1^3P_1,M121.10,D_s1(2536)+ --> K0S D^*(2010)+,K0S,D^*(2010)+,value,1
+D_s1(2536),Ds,1^3P_1,M121.4,D_s1(2536)+ --> D^*(2007)0 K+,D^*(2007)0,K+,value,1
+D_s1(2536),Ds,1^3P_1,M121.2,D_s1(2536)+ --> D+ K0,D+,K0,limit,1
+D_s1(2536),Ds,1^3P_1,M121.5,D_s1(2536)+ --> D0 K+,D0,K+,limit,1
+D_s2^*(2573),Ds,1^3P_2,M148.1,D_s2(2573)+ --> D0 K+,D0,K+,value,1
+D_s2^*(2573),Ds,1^3P_2,M148.2,D_s2(2573)+ --> D^*(2007)0 K+,D^*(2007)0,K+,not seen,1
+D_s2^*(2573),Ds,1^3P_2,M148.4,D_s2(2573)+ --> D+ K0S,D+,K0S,seen,1
+D_s2^*(2573),Ds,1^3P_2,M148.5,D_s2(2573)+ --> D^*()+ K0S,D^*()+,K0S,seen,1
+D_s1^*(2700),Ds,2^3S_1,M182.2,D_s1^*(2700)+- --> D K,D,K,no entry,1
+D_s1^*(2700),Ds,2^3S_1,M182.4,D_s1^*(2700)+- --> D^* K,D^*,K,no entry,1
+D_s1^*(2700),Ds,2^3S_1,M182.5,D_s1^*(2700)+- --> D^*()0 K+,D^*()0,K+,seen,1
+D_s1^*(2700),Ds,2^3S_1,M182.6,D_s1^*(2700)+- --> D^*()+ K0S,D^*()+,K0S,seen,1
+D_s1^*(2700),Ds,2^3S_1,M182.1,D_s1^*(2700)+- --> D0 K+,D0,K+,seen,1
+D_s1^*(2700),Ds,2^3S_1,M182.3,D_s1^*(2700)+- --> D+ K0S,D+,K0S,seen,1
+D_s1^*(2860),Ds,1^3D_1,M196.1,D_s1^*(2860)+- --> D K,D,K,no entry,1
+D_s1^*(2860),Ds,1^3D_1,M196.4,D_s1^*(2860)+- --> D^* K,D^*,K,no entry,1
+D_s1^*(2860),Ds,1^3D_1,M196.5,D_s1^*(2860)+- --> D^*()0 K+,D^*()0,K+,no entry,1
+D_s1^*(2860),Ds,1^3D_1,M196.6,D_s1^*(2860)+- --> D^*()+ K0S,D^*()+,K0S,no entry,1
+D_s1^*(2860),Ds,1^3D_1,M196.2,D_s1^*(2860)+- --> D0 K+,D0,K+,no entry,1
+D_s1^*(2860),Ds,1^3D_1,M196.3,D_s1^*(2860)+- --> D+ K0S,D+,K0S,no entry,1
+D_s3^*(2860),Ds,1^3D_3,M226.1,D_s3^*(2860)+- --> D K,D,K,no entry,1
+D_s3^*(2860),Ds,1^3D_3,M226.4,D_s3^*(2860)+- --> D^* K,D^*,K,no entry,1
+D_s3^*(2860),Ds,1^3D_3,M226.5,D_s3^*(2860)+- --> D^*()0 K+,D^*()0,K+,seen,1
+D_s3^*(2860),Ds,1^3D_3,M226.6,D_s3^*(2860)+- --> D^*()+ K0S,D^*()+,K0S,seen,1
+D_s3^*(2860),Ds,1^3D_3,M226.2,D_s3^*(2860)+- --> D0 K+,D0,K+,seen,1
+D_s3^*(2860),Ds,1^3D_3,M226.3,D_s3^*(2860)+- --> D+ K0S,D+,K0S,seen,1
+B_1(5721),B,1^3P_1,M244.1,B_1(5721) --> B^*() pi,B^*(),pi,seen,1
+B_2^*(5747),B,1^3P_2,M245.1,B_2^*(5747) --> B pi,B,pi,seen,1
+B_2^*(5747),B,1^3P_2,M245.2,B_2^*(5747) --> B^* pi,B^*,pi,seen,1
+B_s1(5830),Bs,1^3P_1,M187.1,B_s1(5830)0 --> B^*()+ K-,B^*()+,K-,seen,1
+B_s1(5830),Bs,1^3P_1,M187.2,B_s1(5830)0 --> B^*0 K0S,B^*0,K0S,no entry,1
+B_s2^*(5840),Bs,1^3P_2,M186.1,B_s2^*(5840)0 --> B+ K-,B+,K-,text: DEFINEDAS1,1
+B_s2^*(5840),Bs,1^3P_2,M186.2,B_s2^*(5840)0 --> B^*()+ K-,B^*()+,K-,value,1
+B_s2^*(5840),Bs,1^3P_2,M186.4,B_s2^*(5840)0 --> B0 K0S,B0,K0S,value,1
+B_s2^*(5840),Bs,1^3P_2,M186.3,B_s2^*(5840)0 --> B^*0 K0S,B^*0,K0S,value,1

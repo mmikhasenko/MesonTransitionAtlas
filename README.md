@@ -54,6 +54,7 @@ admixtures, and exact zeros.
 | [`compute.jl`](compute.jl) | the precompute: solves all sectors, evaluates all operators, writes the data |
 | [`run.sh`](run.sh) | full run: spectra, parallel strong pass, assembly |
 | [`data/transitions.json`](data/transitions.json) | the result: levels, widths, refused calls, metadata |
+| [`pdg/`](pdg/README.md) | widths against PDG 2026 on the solved waves, and the fit of the strong couplings; not used by the site |
 | [`site/index.html`](site/index.html) | the renderer, a single HTML file without dependencies |
 | [`site/data.js`](site/data.js) | the same data as a script, so the page also opens from disk |
 | [`.github/workflows/pages.yml`](.github/workflows/pages.yml) | deploys `site/` to GitHub Pages |

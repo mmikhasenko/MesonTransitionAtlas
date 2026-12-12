@@ -1,0 +1,242 @@
+parent,level,panel,decay,pdg,width,width_err,n_ratios,model,status
+B_1(5721),1^3P_1,B,B_1(5721) → B^* pi,seen,,,0,,
+B_2^*(5747),1^3P_2,B,B_2^*(5747) → B pi,ratio only,,,1,,ok
+B_2^*(5747),1^3P_2,B,B_2^*(5747) → B^* pi,seen,,,0,,
+B_s1(5830),1^3P_1,Bs,B_s1(5830) → B^* K,seen,,,0,,
+B_s2^*(5840),1^3P_2,Bs,B_s2^*(5840) → B K,value,0.6433815220109254,0.19977541259025122,5,0.6720787384980066,ok
+B_s2^*(5840),1^3P_2,Bs,B_s2^*(5840) → B^* K,value,0.13850574432179644,0.03618012763276931,0,0.1509738726374288,ok
+D^*,1^3S_1,D,D^* → D pi,value,0.056442450420608595,0.0013106730497672253,0,0.208127627144809,ok
+D_0(2550),2^1S_0,D,D_0(2550) → D^* pi,seen,,,0,,
+D_0^*(2300),1^3P_0,D,D_0^*(2300) → D pi,seen,,,0,,
+D_1(2420),1^3P_1,D,D_1(2420) → D pi,no entry,,,0,,
+D_1(2420),1^3P_1,D,D_1(2420) → D^* pi,seen,,,0,,
+D_1(2420),1^3P_1,D,D_1(2420) → D_0^*(2300) pi,no entry,,,0,,
+D_1(2430),1^1P_1,D,D_1(2430) → D^* pi,seen,,,0,,
+D_1^*(2600),2^3S_1,D,D_1^*(2600) → D pi,ratio only,,,1,,ok
+D_1^*(2600),2^3S_1,D,D_1^*(2600) → D^* pi,seen,,,0,,
+D_1^*(2760),1^3D_1,D,D_1^*(2760) → D pi,seen,,,0,,
+D_2(2740),1^1D_2,D,D_2(2740) → D^* pi,seen,,,0,,
+D_2^*(2460),1^3P_2,D,D_2^*(2460) → D pi,ratio only,,,1,,ok
+D_2^*(2460),1^3P_2,D,D_2^*(2460) → D^* pi,seen,,,0,,
+D_3^*(2750),1^3D_3,D,D_3^*(2750) → D pi,ratio only,,,1,,ok
+D_3^*(2750),1^3D_3,D,D_3^*(2750) → D^* pi,seen,,,0,,
+D_s0^*(2317),1^3P_0,Ds,D_s0^*(2317) → D_s pi,ratio only,,,0,,
+D_s0^*(2317),1^3P_0,Ds,D_s0^*(2317) → D_s^*(2112) pi,limit,,,0,,
+D_s1(2460),1^1P_1,Ds,D_s1(2460) → D_s pi,no entry,,,0,,
+D_s1(2460),1^1P_1,Ds,D_s1(2460) → D_s^* pi,ratio only,,,0,,
+D_s1(2536),1^3P_1,Ds,D_s1(2536) → D K,limit,,,0,,
+D_s1(2536),1^3P_1,Ds,D_s1(2536) → D^* K,value,0.33066837725381415,0.057582376333158304,0,2.3785532098311912,ok
+D_s1^*(2700),2^3S_1,Ds,D_s1^*(2700) → D K,ratio only,,,3,,ok
+D_s1^*(2700),2^3S_1,Ds,D_s1^*(2700) → D^* K,seen,,,0,,
+D_s1^*(2860),1^3D_1,Ds,D_s1^*(2860) → D K,no entry,,,0,,
+D_s1^*(2860),1^3D_1,Ds,D_s1^*(2860) → D^* K,no entry,,,0,,
+D_s2^*(2573),1^3P_2,Ds,D_s2^*(2573) → D K,value,6.324395105526953,0.9778523434346021,3,12.8389214833657,ok
+D_s2^*(2573),1^3P_2,Ds,D_s2^*(2573) → D^* K,seen,,,0,,
+D_s3^*(2860),1^3D_3,Ds,D_s3^*(2860) → D K,ratio only,,,3,,ok
+D_s3^*(2860),1^3D_3,Ds,D_s3^*(2860) → D^* K,seen,,,0,,
+D_s^*,1^3S_1,Ds,D_s^* → D_s pi,ratio only,,,0,,
+K(1460),2^1S_0,kaons,K(1460) → K phi,seen,,,0,,
+K(1460),2^1S_0,kaons,K(1460) → K rho,seen,,,0,,
+K(1460),2^1S_0,kaons,K(1460) → K^*(892) pi,seen,,,0,,
+K(1460),2^1S_0,kaons,K(1460) → K_0^*(1430) pi,seen,,,0,,
+K(1830),3^1S_0,kaons,K(1830) → K phi,no entry,,,0,,
+K^*(1410),2^3S_1,kaons,K^*(1410) → K phi,seen,,,0,,
+K^*(1410),2^3S_1,kaons,K^*(1410) → K pi,value,15.29929102844639,3.2869556823222856,0,58.70549024541805,ok
+K^*(1410),2^3S_1,kaons,K^*(1410) → K rho,limit,,,0,,
+K^*(1410),2^3S_1,kaons,K^*(1410) → K^*(892) pi,limit,,,0,,
+K^*(1680),1^3D_1,kaons,K^*(1680) → K eta,value,4.616494076594823,3.1791551933443873,1,16.84829025063789,ok
+K^*(1680),1^3D_1,kaons,K^*(1680) → K phi,seen,,,0,,
+K^*(1680),1^3D_1,kaons,K^*(1680) → K pi,value,124.77011017823844,42.41750016887785,3,14.78420645547747,ok
+K^*(1680),1^3D_1,kaons,K^*(1680) → K rho,value,101.38535967359502,35.56485661805584,2,19.443112402012375,ok
+K^*(1680),1^3D_1,kaons,K^*(1680) → K^*(892) pi,value,96.26653131098072,33.99120454768939,0,24.056569771618697,ok
+K^*(892),1^3S_1,kaons,K^*(892) → K pi,value (~100%),48.46220245736426,1.189202181804293,0,95.41291167785116,ok
+K_0^*(1430),2^3P_0,kaons,K_0^*(1430) → K eta,value,23.1012,10.68086395594024,1,30.689979387663573,ok
+K_0^*(1430),2^3P_0,kaons,K_0^*(1430) → K eta^'(958),seen,,,0,,
+K_0^*(1430),2^3P_0,kaons,K_0^*(1430) → K pi,value,251.10000000000002,79.00942981695287,2,277.68829071595354,ok
+K_0^*(700),1^3P_0,kaons,K_0^*(700) → K pi,value (~100%),,,0,,
+K_1(1270),1^1P_1,kaons,K_1(1270) → K f_0(1370),value,2.6999999999999997,1.8973665961010278,0,,refused: below threshold at PDG masses
+K_1(1270),1^1P_1,kaons,K_1(1270) → K omega,value,8.656796473181485,2.7228556361733744,0,,refused: below threshold at PDG masses
+K_1(1270),1^1P_1,kaons,K_1(1270) → K rho,value,47.85458316922946,12.628538890136856,1,,refused: below threshold at PDG masses
+K_1(1270),1^1P_1,kaons,K_1(1270) → K^*(892) pi,value,16.21038039503595,4.905638814437051,0,72.19754012031174,ok
+K_1(1270),1^1P_1,kaons,K_1(1270) → K_0^*(1430) pi,value,12.693282149712095,7.434578283195261,0,,refused: below threshold at PDG masses
+K_1(1400),1^3P_1,kaons,K_1(1400) → K f_0(1370),value,3.4776297490278605,3.4867570321030974,0,,refused: below threshold at PDG masses
+K_1(1400),1^3P_1,kaons,K_1(1400) → K omega,value,1.7388148745139302,1.7433785160515487,0,77.31791396348181,ok
+K_1(1400),1^3P_1,kaons,K_1(1400) → K phi,seen,,,0,,
+K_1(1400),1^3P_1,kaons,K_1(1400) → K rho,value,5.21644462354179,5.230135548154645,0,218.50920767682774,ok
+K_1(1400),1^3P_1,kaons,K_1(1400) → K^*(892) pi,value,163.44859820430943,15.788043467171178,0,237.35545947224523,ok
+K_1(1400),1^3P_1,kaons,K_1(1400) → K_0^*(1430) pi,not seen,,,0,,
+K_1(1650),2^1P_1,kaons,K_1(1650) → K phi,no entry,,,0,,
+K_2(1770),1^1D_2,kaons,K_2(1770) → K f_0(980),possibly seen,,,0,,
+K_2(1770),1^1D_2,kaons,K_2(1770) → K f_2(1270),seen,,,0,,
+K_2(1770),1^1D_2,kaons,K_2(1770) → K omega,seen,,,0,,
+K_2(1770),1^1D_2,kaons,K_2(1770) → K phi,seen,,,0,,
+K_2(1770),1^1D_2,kaons,K_2(1770) → K^*(892) pi,seen,,,0,,
+K_2(1770),1^1D_2,kaons,K_2(1770) → K_2^*(1430) pi,seen,,,0,,
+K_2(1820),1^3D_2,kaons,K_2(1820) → K f_2(1270),seen,,,0,,
+K_2(1820),1^3D_2,kaons,K_2(1820) → K omega,seen,,,0,,
+K_2(1820),1^3D_2,kaons,K_2(1820) → K phi,seen,,,0,,
+K_2(1820),1^3D_2,kaons,K_2(1820) → K^*(892) pi,seen,,,0,,
+K_2(1820),1^3D_2,kaons,K_2(1820) → K_2^*(1430) pi,seen,,,0,,
+K_2^*(1430),1^3P_2,kaons,K_2^*(1430) → K eta,value,0.14794961762349548,0.21931504412237432,2,1.5457404332791942,ok
+K_2^*(1430),1^3P_2,kaons,K_2^*(1430) → K omega,value,2.923606950468267,0.8390379968271239,2,0.7337986518360292,ok
+K_2^*(1430),1^3P_2,kaons,K_2^*(1430) → K pi,value,49.88583804526497,1.6321358224221894,4,54.79882325437592,ok
+K_2^*(1430),1^3P_2,kaons,K_2^*(1430) → K rho,value,8.663357906583181,0.8129231060882723,2,2.1272769292580516,ok
+K_2^*(1430),1^3P_2,kaons,K_2^*(1430) → K^*(892) pi,value,24.721934750624246,1.6046450383563418,0,27.40101286978509,ok
+K_2^*(1980),2^3P_2,kaons,K_2^*(1980) → K eta,seen,,,0,,
+K_2^*(1980),2^3P_2,kaons,K_2^*(1980) → K f_2(1270),possibly seen,,,0,,
+K_2^*(1980),2^3P_2,kaons,K_2^*(1980) → K phi,seen,,,0,,
+K_2^*(1980),2^3P_2,kaons,K_2^*(1980) → K rho,ratio only,,,1,,ok
+K_2^*(1980),2^3P_2,kaons,K_2^*(1980) → K^*(892) pi,possibly seen,,,0,,
+K_3^*(1780),1^3D_3,kaons,K_3^*(1780) → K eta,value,47.82513145305551,22.21420006348286,1,3.554975188543751,ok
+K_3^*(1780),1^3D_3,kaons,K_3^*(1780) → K pi,value,30.26760479633487,3.6034650299447453,2,17.335072128422045,ok
+K_3^*(1780),1^3D_3,kaons,K_3^*(1780) → K rho,value,50.14736762656761,15.414681537356643,1,1.4541358392691124,ok
+K_3^*(1780),1^3D_3,kaons,K_3^*(1780) → K^*(892) pi,value,32.991689228005015,8.795321329379664,0,17.36477865644888,ok
+K_3^*(1780),1^3D_3,kaons,K_3^*(1780) → K_2^*(1430) pi,limit,,,0,,
+K_4^*(2045),1^3F_4,kaons,K_4^*(2045) → K pi,value,19.73698257329282,3.2962465389048803,0,,parent level 1^3F_4 not in the solved set
+eta,1^1S_0,light isoscalar,eta → pi pi,limit,,,0,,
+eta'(958),1^1S_0,light isoscalar,eta'(958) → K pi,limit,,,0,,
+eta'(958),1^1S_0,light isoscalar,eta'(958) → pi pi,limit,,,0,,
+eta'(958),1^1S_0,light isoscalar,eta'(958) → pi rho,value,0.0001399368578642248,4.3698922360248584e-05,0,,refused: ArgumentError: parent helicity is outside its J
+eta(1295),2^1S_0,light isoscalar,eta(1295) → a_0(980) pi,ratio only,,,1,,refused: closed at model masses (no reference amplitude for mass_correction_factor)
+eta(1295),2^1S_0,light isoscalar,eta(1295) → eta sigma,ratio only,,,1,,refused: closed at model masses (no reference amplitude for mass_correction_factor)
+eta(1475),2^1S_0,light isoscalar,eta(1475) → a_0(980) pi,seen,,,0,,
+eta_2(1645),1^1D_2,light isoscalar,eta_2(1645) → K K^*,seen,,,0,,
+eta_2(1645),1^1D_2,light isoscalar,eta_2(1645) → a_0(980) pi,ratio only,,,1,,refused: no sp parent state
+eta_2(1645),1^1D_2,light isoscalar,eta_2(1645) → a_2(1320) pi,ratio only,,,1,,refused: no sp parent state
+eta_2(1645),1^1D_2,light isoscalar,eta_2(1645) → eta f_2(1270),not seen,,,0,,
+eta_2(1870),1^1D_2,light isoscalar,eta_2(1870) → a_0(980) pi,ratio only,,,2,,refused: no sp parent state
+eta_2(1870),1^1D_2,light isoscalar,eta_2(1870) → a_2(1320) pi,ratio only,,,2,,refused: no sp parent state
+eta_2(1870),1^1D_2,light isoscalar,eta_2(1870) → eta f_2(1270),ratio only,,,2,,refused: no sp parent state
+f_0(1370),2^3P_0,light isoscalar,f_0(1370) → K K,seen,,,0,,
+f_0(1370),2^3P_0,light isoscalar,f_0(1370) → a_1(1260) pi,seen,,,0,,
+f_0(1370),2^3P_0,light isoscalar,f_0(1370) → eta eta,seen,,,0,,
+f_0(1370),2^3P_0,light isoscalar,f_0(1370) → pi pi,seen,,,0,,
+f_0(1370),2^3P_0,light isoscalar,f_0(1370) → pi pi(1300),seen,,,0,,
+f_0(1710),2^3P_0,light isoscalar,f_0(1710) → K K,ratio only,,,2,,ok
+f_0(1710),2^3P_0,light isoscalar,f_0(1710) → eta eta,ratio only,,,1,,ok
+f_0(1710),2^3P_0,light isoscalar,f_0(1710) → eta eta^',not seen,,,0,,
+f_0(1710),2^3P_0,light isoscalar,f_0(1710) → pi pi,ratio only,,,1,,refused: forbidden by flavor (OZI or isospin)
+f_0(500),1^3P_0,light isoscalar,f_0(500) → pi pi,seen,,,0,,
+f_0(980),1^3P_0,light isoscalar,f_0(980) → K K,seen,,,0,,
+f_0(980),1^3P_0,light isoscalar,f_0(980) → pi pi,seen,,,0,,
+f_1(1285),1^3P_1,light isoscalar,f_1(1285) → K Kbar^*(892),not seen,,,0,,
+f_1(1285),1^3P_1,light isoscalar,f_1(1285) → pi rho,limit,,,0,,
+f_1(1420),1^3P_1,light isoscalar,f_1(1420) → a_0(980) pi,no entry,,,0,,
+f_2'(1525),1^3P_2,light isoscalar,f_2'(1525) → K K,value,63.91637669145672,5.852336410368087,2,30.99610733278758,ok
+f_2'(1525),1^3P_2,light isoscalar,f_2'(1525) → eta eta,value,7.433114867497287,1.7271670326630109,1,4.011089935712405,ok
+f_2'(1525),1^3P_2,light isoscalar,f_2'(1525) → pi pi,value,0.5891095671866828,0.12047185043657728,1,0.5721259099775926,ok
+f_2(1270),1^3P_2,light isoscalar,f_2(1270) → K K,value,8.531487539124122,0.7997108547095566,1,3.483748500932549,ok
+f_2(1270),1^3P_2,light isoscalar,f_2(1270) → eta eta,value,0.7468814514585296,0.1414470889681702,1,0.4543472246382996,ok
+f_2(1270),1^3P_2,light isoscalar,f_2(1270) → pi pi,value,157.1968148536663,4.126468800475878,2,64.640107164886,ok
+f_2(1950),2^3P_2,light isoscalar,f_2(1950) → K K,seen,,,0,,
+f_2(1950),2^3P_2,light isoscalar,f_2(1950) → a_2(1320) pi,no entry,,,0,,
+f_2(1950),2^3P_2,light isoscalar,f_2(1950) → eta eta,ratio only,,,1,,ok
+f_2(1950),2^3P_2,light isoscalar,f_2(1950) → pi pi,ratio only,,,1,,ok
+f_2(2010),2^3P_2,light isoscalar,f_2(2010) → K K,seen,,,0,,
+f_2(2150),1^3F_2,light isoscalar,f_2(2150) → K K,ratio only,,,1,,parent level 1^3F_2:s not in the solved set
+f_2(2150),1^3F_2,light isoscalar,f_2(2150) → a_2(1320) pi,ratio only,,,1,,parent level 1^3F_2:s not in the solved set
+f_2(2150),1^3F_2,light isoscalar,f_2(2150) → eta eta,ratio only,,,1,,parent level 1^3F_2:s not in the solved set
+f_2(2150),1^3F_2,light isoscalar,f_2(2150) → eta f_2(1270),ratio only,,,1,,parent level 1^3F_2:s not in the solved set
+f_2(2150),1^3F_2,light isoscalar,f_2(2150) → pi pi,no entry,,,0,,
+f_4(2050),1^3F_4,light isoscalar,f_4(2050) → K K,value,1.6137086455654792,0.6344656541976419,1,,parent level 1^3F_4:q not in the solved set
+f_4(2050),1^3F_4,light isoscalar,f_4(2050) → a_2(1320) pi,seen,,,0,,
+f_4(2050),1^3F_4,light isoscalar,f_4(2050) → eta eta,value,0.49835119936580974,0.1935868936006025,0,,parent level 1^3F_4:q not in the solved set
+f_4(2050),1^3F_4,light isoscalar,f_4(2050) → pi pi,value,40.34271613913698,4.617413667267711,1,,parent level 1^3F_4:q not in the solved set
+h_1(1170),1^1P_1,light isoscalar,h_1(1170) → pi rho,seen,,,0,,
+omega(1420),2^3S_1,light isoscalar,omega(1420) → b_1(1235) pi,seen,,,0,,
+omega(1420),2^3S_1,light isoscalar,omega(1420) → eta omega,possibly seen,,,0,,
+omega(1420),2^3S_1,light isoscalar,omega(1420) → pi rho,seen,,,0,,
+omega(1420),2^3S_1,light isoscalar,omega(1420) → pi rho(1450),possibly seen,,,0,,
+omega(1650),1^3D_1,light isoscalar,omega(1650) → eta omega,seen,,,0,,
+omega(1650),1^3D_1,light isoscalar,omega(1650) → pi rho,seen,,,0,,
+omega(1650),1^3D_1,light isoscalar,omega(1650) → pi rho(1450),seen,,,0,,
+omega(782),1^3S_1,light isoscalar,omega(782) → eta pi,limit,,,0,,
+omega(782),1^3S_1,light isoscalar,omega(782) → pi pi,value,0.1332268985938536,0.010887247199524459,0,,forbidden (model zero)
+omega_3(1670),1^3D_3,light isoscalar,omega_3(1670) → b_1(1235) pi,possibly seen,,,0,,
+omega_3(1670),1^3D_3,light isoscalar,omega_3(1670) → pi rho,seen,,,0,,
+phi(1020),1^3S_1,light isoscalar,phi(1020) → K K,value,2.1293057387687355,0.02441767394395917,4,5.141990004162721,ok
+phi(1020),1^3S_1,light isoscalar,phi(1020) → omega pi,value,0.00020104453868936465,2.2173361283393873e-05,0,,forbidden (model zero)
+phi(1020),1^3S_1,light isoscalar,phi(1020) → pi pi,value,0.0004037853282938244,7.924154879658344e-05,0,,forbidden (model zero)
+phi(1680),2^3S_1,light isoscalar,phi(1680) → K K,seen,,,0,,
+phi(1680),2^3S_1,light isoscalar,phi(1680) → eta phi,seen,,,0,,
+phi(1680),2^3S_1,light isoscalar,phi(1680) → pi rho(770),not seen,,,0,,
+phi(2170),3^3S_1,light isoscalar,phi(2170) → K K,no entry,,,0,,
+phi(2170),3^3S_1,light isoscalar,phi(2170) → K K^*(892),no entry,,,0,,
+phi(2170),3^3S_1,light isoscalar,phi(2170) → eta phi,seen,,,0,,
+phi_3(1850),1^3D_3,light isoscalar,phi_3(1850) → K K,seen,,,0,,
+a_0(1450),2^3P_0,light isovector,a_0(1450) → K K,value,21.21869158878505,7.272175088473944,1,175.75766361992606,ok
+a_0(1450),2^3P_0,light isovector,a_0(1450) → eta pi,value,24.112149532710283,5.345584881836811,2,151.52784505764026,ok
+a_0(1450),2^3P_0,light isovector,a_0(1450) → eta^'(958) pi,value,8.439252336448599,4.287680357960485,0,3.8240025978643537,ok
+a_0(980),1^3P_0,light isovector,a_0(980) → K K,ratio only,,,1,,refused: below threshold at PDG masses
+a_0(980),1^3P_0,light isovector,a_0(980) → eta pi,ratio only,,,1,,refused: below threshold at PDG masses
+a_0(980),1^3P_0,light isovector,a_0(980) → eta^' pi,seen,,,0,,
+a_0(980),1^3P_0,light isovector,a_0(980) → pi rho,not seen,,,0,,
+a_1(1260),1^3P_1,light isovector,a_1(1260) → K K^*(892),seen,,,0,,
+a_1(1640),2^3P_1,light isovector,a_1(1640) → a_1(1260) eta,not seen,,,0,,
+a_1(1640),2^3P_1,light isovector,a_1(1640) → f_1(1285) pi,seen,,,0,,
+a_1(1640),2^3P_1,light isovector,a_1(1640) → f_2(1270) pi,ratio only,,,1,,refused: ArgumentError: helicity-to-partial-wave projection is implemented for spin-zero pairs and vector-pseudoscalar channels; higher daughter spins require a separate parity/helicity-compression audit
+a_1(1640),2^3P_1,light isovector,a_1(1640) → pi sigma,ratio only,,,1,,refused: ArgumentError: helicity-to-partial-wave projection is implemented for spin-zero pairs and vector-pseudoscalar channels; higher daughter spins require a separate parity/helicity-compression audit
+a_2(1320),1^3P_2,light isovector,a_2(1320) → K K,value,5.213783465403769,0.8955814589315167,0,4.265446575508812,ok
+a_2(1320),1^3P_2,light isovector,a_2(1320) → eta pi,value,15.497052170674234,1.4834713517976768,1,14.46240758283381,ok
+a_2(1320),1^3P_2,light isovector,a_2(1320) → eta^'(958) pi,value,0.5837829221593467,0.10021711017191452,0,2.0033831584051,ok
+a_2(1320),1^3P_2,light isovector,a_2(1320) → f_2(1270) pi,ratio only,,,1,,refused: below threshold at PDG masses
+a_2(1320),1^3P_2,light isovector,a_2(1320) → pi rho(1450),no entry,,,0,,
+a_2(1320),1^3P_2,light isovector,a_2(1320) → pi rho(770),ratio only,,,1,,refused: below threshold at PDG masses
+a_2(1700),2^3P_2,light isovector,a_2(1700) → K K,value,5.0,3.161955691391457,0,6.327923079966271,ok
+a_2(1700),2^3P_2,light isovector,a_2(1700) → eta pi,value,9.499999999999998,2.7569412278615344,0,3.5958315083120027,ok
+a_2(1700),2^3P_2,light isovector,a_2(1700) → eta^' pi,seen,,,0,,
+a_2(1700),2^3P_2,light isovector,a_2(1700) → f_2(1270) pi,seen,,,0,,
+a_2(1700),2^3P_2,light isovector,a_2(1700) → pi rho,seen,,,0,,
+a_4(1970),1^3F_4,light isovector,a_4(1970) → K K,seen,,,0,,
+a_4(1970),1^3F_4,light isovector,a_4(1970) → eta pi,ratio only,,,1,,parent level 1^3F_4 not in the solved set
+a_4(1970),1^3F_4,light isovector,a_4(1970) → eta^'(958) pi,seen,,,0,,
+a_4(1970),1^3F_4,light isovector,a_4(1970) → f_2(1270) pi,ratio only,,,1,,parent level 1^3F_4 not in the solved set
+a_4(1970),1^3F_4,light isovector,a_4(1970) → pi rho,ratio only,,,1,,parent level 1^3F_4 not in the solved set
+b_1(1235),1^1P_1,light isovector,b_1(1235) → K K^*(892),seen,,,0,,
+b_1(1235),1^1P_1,light isovector,b_1(1235) → eta rho,seen,,,0,,
+b_1(1235),1^1P_1,light isovector,b_1(1235) → omega pi,seen,142.3751707362683,8.50576301057597,0,121.40784556374165,ok
+b_1(1235),1^1P_1,light isovector,b_1(1235) → phi pi,limit,,,0,,
+pi(1300),2^1S_0,light isovector,pi(1300) → pi rho,seen,,,0,,
+pi(1800),3^1S_0,light isovector,pi(1800) → K K^*(892),not seen,,,0,,
+pi(1800),3^1S_0,light isovector,pi(1800) → K K_0^*(1430),seen,,,0,,
+pi(1800),3^1S_0,light isovector,pi(1800) → a_0(980) eta,seen,,,0,,
+pi(1800),3^1S_0,light isovector,pi(1800) → a_2(1320) eta,not seen,,,0,,
+pi(1800),3^1S_0,light isovector,pi(1800) → f_0(1370) pi,seen,,,0,,
+pi(1800),3^1S_0,light isovector,pi(1800) → f_0(1500) pi,seen,,,0,,
+pi(1800),3^1S_0,light isovector,pi(1800) → f_0(500) pi,ratio only,,,1,,refused: forbidden by flavor (OZI or isospin)
+pi(1800),3^1S_0,light isovector,pi(1800) → f_0(980) pi,ratio only,,,1,,refused: forbidden by flavor (OZI or isospin)
+pi(1800),3^1S_0,light isovector,pi(1800) → f_2(1270) pi,not seen,,,0,,
+pi(1800),3^1S_0,light isovector,pi(1800) → pi rho,not seen,,,0,,
+pi_2(1670),1^1D_2,light isovector,pi_2(1670) → a_2(1320) pi,not seen,,,0,,
+pi_2(1670),1^1D_2,light isovector,pi_2(1670) → b_1(1235) pi,limit,,,0,,
+pi_2(1670),1^1D_2,light isovector,pi_2(1670) → eta pi,limit,,,0,,
+pi_2(1670),1^1D_2,light isovector,pi_2(1670) → f_1(1285) pi,possibly seen,,,0,,
+pi_2(1670),1^1D_2,light isovector,pi_2(1670) → f_2(1270) pi,value,144.94334008149744,9.533330879131775,1,,refused: no sp parent state
+pi_2(1670),1^1D_2,light isovector,pi_2(1670) → pi rho,value,79.37722871666539,10.571465964011981,0,55.45625378168471,ok
+pi_2(1670),1^1D_2,light isovector,pi_2(1670) → pi rho(1450),limit,,,0,,
+pi_2(1670),1^1D_2,light isovector,pi_2(1670) → pi sigma,value,24.640367813854567,10.67576647422617,1,66.49787554535386,ok
+rho(1450),2^3S_1,light isovector,rho(1450) → K K,ratio only,,,1,,ok
+rho(1450),2^3S_1,light isovector,rho(1450) → a_1(1260) pi,no entry,,,0,,
+rho(1450),2^3S_1,light isovector,rho(1450) → a_2(1320) pi,not seen,,,0,,
+rho(1450),2^3S_1,light isovector,rho(1450) → eta rho,seen,,,0,,
+rho(1450),2^3S_1,light isovector,rho(1450) → h_1(1170) pi,no entry,,,0,,
+rho(1450),2^3S_1,light isovector,rho(1450) → omega pi,no entry,,,0,,
+rho(1450),2^3S_1,light isovector,rho(1450) → pi pi,ratio only,,,1,,ok
+rho(1450),2^3S_1,light isovector,rho(1450) → pi pi(1300),no entry,,,0,,
+rho(1700),1^3D_1,light isovector,rho(1700) → K K,seen,,,0,,
+rho(1700),1^3D_1,light isovector,rho(1700) → a_1(1260) pi,seen,,,0,,
+rho(1700),1^3D_1,light isovector,rho(1700) → a_2(1320) pi,not seen,,,0,,
+rho(1700),1^3D_1,light isovector,rho(1700) → eta rho,seen,,,0,,
+rho(1700),1^3D_1,light isovector,rho(1700) → h_1(1170) pi,seen,,,0,,
+rho(1700),1^3D_1,light isovector,rho(1700) → omega pi,seen,,,0,,
+rho(1700),1^3D_1,light isovector,rho(1700) → pi pi,seen,,,0,,
+rho(1700),1^3D_1,light isovector,rho(1700) → pi pi(1300),seen,,,0,,
+rho(770),1^3S_1,light isovector,rho(770) → eta pi,limit,,,0,,
+rho(770),1^3S_1,light isovector,rho(770) → pi pi,value,147.3913338702872,0.8209632421126449,0,217.5874387754773,ok
+rho_3(1690),1^3D_3,light isovector,rho_3(1690) → K K,value,2.5341813894921303,0.44287635852454244,1,1.7216298521963018,ok
+rho_3(1690),1^3D_3,light isovector,rho_3(1690) → a_2(1320) pi,ratio only,,,1,,refused: no sp parent state
+rho_3(1690),1^3D_3,light isovector,rho_3(1690) → eta pi,no entry,,,0,,
+rho_3(1690),1^3D_3,light isovector,rho_3(1690) → eta rho(770),ratio only,,,1,,refused: no sp parent state
+rho_3(1690),1^3D_3,light isovector,rho_3(1690) → omega pi,value,25.246934566214556,9.828625046112105,0,11.34567682204255,ok
+rho_3(1690),1^3D_3,light isovector,rho_3(1690) → phi pi,no entry,,,0,,
+rho_3(1690),1^3D_3,light isovector,rho_3(1690) → pi pi,value,37.88856511159968,3.075128127296774,1,11.682993464006145,ok
